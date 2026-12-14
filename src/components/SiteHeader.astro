@@ -1,5 +1,6 @@
 ---
 import Icon from './Icon.astro';
+import Mascot from './Mascot.astro';
 ---
 
 <header class="sticky top-0 z-40 border-b-2 border-sky-100 bg-white/90 backdrop-blur">
@@ -8,11 +9,7 @@ import Icon from './Icon.astro';
       href="/"
       class="group flex items-center gap-2.5 rounded-2xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300"
     >
-      <span
-        class="grid h-11 w-11 place-items-center rounded-2xl bg-sky-600 text-white shadow-[0_4px_0_0_#075985] transition group-hover:-rotate-3"
-      >
-        <Icon name="book" class="h-6 w-6" />
-      </span>
+      <Mascot class="h-12 w-12 shrink-0 transition group-hover:-rotate-3" />
       <span>
         <span class="block font-display text-xl font-extrabold leading-none text-sky-950">
           Belajar Yuk!

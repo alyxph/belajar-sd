@@ -1,0 +1,37 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  value?: string;
+  id?: string;
+}
+
+const { value = '', id = 'search-input' } = Astro.props;
+---
+
+<form action="/cari" method="get" role="search" data-search-form class="w-full">
+  <div
+    class="flex w-full items-center gap-2 rounded-[1.4rem] border-2 border-sky-100 bg-white p-2 shadow-[0_16px_38px_-26px_rgba(2,132,199,0.6)]"
+  >
+    <div class="relative min-w-0 flex-1">
+      <label for={id} class="sr-only">Cari materi</label>
+      <span class="pointer-events-none absolute left-4 top-1/2 -translate-y-1/2 text-sky-600">
+        <Icon name="search" class="h-5 w-5" />
+      </span>
+      <input
+        id={id}
+        name="q"
+        type="search"
+        value={value}
+        autocomplete="off"
+        placeholder="Cari materi, misalnya: penjumlahan"
+        class="h-14 w-full rounded-2xl border-0 bg-transparent pl-12 pr-3 text-base font-bold text-slate-800 placeholder:font-semibold placeholder:text-slate-500 focus:outline-none"
+      />
+    </div>
+    <button type="submit" class="btn-primary h-14 shrink-0 px-4 text-sm sm:px-6 sm:text-base">
+      <span class="hidden sm:inline">Cari</span>
+      <Icon name="search" class="h-5 w-5 sm:hidden" />
+      <Icon name="arrow-right" class="hidden h-5 w-5 sm:block" />
+    </button>
+  </div>
+</form>

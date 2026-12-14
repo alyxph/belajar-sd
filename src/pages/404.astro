@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import Mascot from '@/components/Mascot.astro';
+---
+
+<BaseLayout
+  title="Halaman tidak ditemukan - Belajar Yuk!"
+  description="Halaman yang kamu cari tidak tersedia."
+>
+  <div class="card mx-auto mt-6 flex max-w-xl flex-col items-center px-6 py-10 text-center">
+    <Mascot class="w-40" />
+    <span class="chip mt-4 border border-sky-100 bg-sky-50 text-sky-700">Halaman 404</span>
+    <h1 class="mt-3 font-display text-3xl font-extrabold text-slate-900">
+      Halaman ini tidak ditemukan
+    </h1>
+    <p class="mt-2 max-w-sm text-sm font-semibold leading-relaxed text-slate-500">
+      Mungkin alamatnya salah atau materinya sudah dipindahkan. Yuk, kembali belajar dari
+      beranda.
+    </p>
+    <div class="mt-5 flex flex-wrap justify-center gap-3">
+      <a href="/" class="btn-primary">
+        <Icon name="home" class="h-5 w-5" />
+        Beranda
+      </a>
+      <a href="/cari" class="btn-ghost">
+        <Icon name="search" class="h-5 w-5" />
+        Cari materi
+      </a>
+    </div>
+  </div>
+</BaseLayout>

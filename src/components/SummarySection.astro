@@ -1,0 +1,116 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+
+interface Props {
+  blocks: CollectionEntry<'chapters'>['data']['summary'];
+}
+
+const { blocks } = Astro.props;
+---
+
+<section id="rangkuman" class="card scroll-mt-24 p-5 sm:p-7">
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <span class="grid h-11 w-11 place-items-center rounded-2xl bg-sky-100 text-sky-700">
+        <Icon name="notes" class="h-6 w-6" />
+      </span>
+      <div>
+        <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">Baca</p>
+        <h2 class="font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
+          Rangkuman Singkat
+        </h2>
+      </div>
+    </div>
+    <span class="chip border border-sky-100 bg-sky-50 text-sky-800">Baca dulu, ya</span>
+  </div>
+
+  <div class="mt-5 space-y-4">
+    {
+      blocks.map((block) => {
+        if (block.type === 'heading') {
+          return (
+            <h3 class="pt-2 font-display text-xl font-extrabold text-slate-900">
+              {block.text}
+            </h3>
+          );
+        }
+
+        if (block.type === 'paragraph') {
+          return (
+            <p class="text-base font-semibold leading-relaxed text-slate-600">
+              {block.text}
+            </p>
+          );
+        }
+
+        if (block.type === 'list') {
+          return (
+            <ul class="space-y-2.5">
+              {block.items.map((item) => (
+                <li class="flex items-start gap-2.5 text-base font-semibold leading-relaxed text-slate-600">
+                  <span class="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-sky-100 text-sky-700">
+                    <Icon name="check" class="h-4 w-4" strokeWidth={2.5} />
+                  </span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
+          );
+        }
+
+        if (block.type === 'example') {
+          return (
+            <div class="rounded-2xl border-2 border-slate-200 bg-slate-50 p-4 sm:p-5">
+              <p class="flex items-center gap-2 font-display text-base font-extrabold text-slate-900">
+                <Icon name="star" class="h-5 w-5 text-sky-600" />
+                {block.title}
+              </p>
+              <p class="mt-1.5 text-base font-semibold leading-relaxed text-slate-600">
+                {block.text}
+              </p>
+            </div>
+          );
+        }
+
+        if (block.type === 'tip') {
+          return (
+            <div class="flex items-start gap-3 rounded-2xl border-2 border-sky-200 bg-sky-50 p-4 sm:p-5">
+              <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-sky-200 text-sky-700">
+                <Icon name="bulb" class="h-5 w-5" />
+              </span>
+              <div>
+                <p class="font-display text-base font-extrabold text-sky-900">Ingat!</p>
+                <p class="mt-0.5 text-base font-semibold leading-relaxed text-sky-900/90">
+                  {block.text}
+                </p>
+              </div>
+            </div>
+          );
+        }
+
+        if (block.type === 'image') {
+          return (
+            <figure class="overflow-hidden rounded-2xl border-2 border-sky-100 bg-sky-50/60">
+              <img
+                src={block.src}
+                alt={block.alt}
+                width="800"
+                height="400"
+                loading="lazy"
+                class="w-full"
+              />
+              {block.caption && (
+                <figcaption class="border-t-2 border-sky-100 bg-white px-4 py-3 text-center text-sm font-bold text-slate-500">
+                  {block.caption}
+                </figcaption>
+              )}
+            </figure>
+          );
+        }
+
+        return null;
+      })
+    }
+  </div>
+</section>

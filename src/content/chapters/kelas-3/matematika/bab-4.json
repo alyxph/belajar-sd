@@ -1,0 +1,111 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-4",
+  "number": 4,
+  "title": "Kalimat Matematika",
+  "description": "Menemukan bilangan yang belum diketahui pada kalimat matematika penjumlahan dan pengurangan.",
+  "video": {
+    "youtubeId": "WjybpB99VM8",
+    "title": "Kalimat Matematika (Hal. 75–85)"
+  },
+  "videos": [
+    { "youtubeId": "WjybpB99VM8", "title": "Kalimat Matematika & Kunci Jawaban (Hal. 75–85)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "zqGwylbNhPI", "title": "Latihan Soal & Kunci Jawaban (Hal. 85–86)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "M140md7qPgI", "title": "Pengurangan Bilangan Cacah (Hal. 86–96)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "6mR0fllrHlc", "title": "Latihan Soal & Pembahasan (Hal. 97–98)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "nsci6R4SqrM", "title": "Asesmen & Pembahasan Lengkap (Hal. 99–101)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Kalimat matematika membantu kita menuliskan masalah sehari-hari menggunakan angka dan tanda hitung (+, −, =)."
+    },
+    {
+      "type": "example",
+      "title": "Contoh mencari bilangan yang hilang",
+      "text": "Jika 15 + ... = 25, kita bisa mencarinya dengan mengurangi: 25 − 15 = 10. Jadi bilangan yang hilang adalah 10."
+    },
+    {
+      "type": "tip",
+      "text": "Penjumlahan dan pengurangan saling berkebalikan. Gunakan kebalikannya untuk mencari angka yang kosong."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b2-q1",
+      "question": "Bilangan yang tepat untuk mengisi 12 + ... = 20 adalah...",
+      "options": ["6", "8", "10"],
+      "correctIndex": 1,
+      "explanation": "20 − 12 = 8, jadi 12 + 8 = 20."
+    },
+    {
+      "id": "k3b2-q2",
+      "question": "Bilangan yang tepat untuk mengisi ... + 25 = 60 adalah...",
+      "options": ["35", "45", "25"],
+      "correctIndex": 0,
+      "explanation": "60 − 25 = 35, jadi 35 + 25 = 60."
+    },
+    {
+      "id": "k3b2-q3",
+      "question": "Bilangan yang tepat untuk mengisi 45 − ... = 30 adalah...",
+      "options": ["10", "15", "20"],
+      "correctIndex": 1,
+      "explanation": "45 − 30 = 15, jadi 45 − 15 = 30."
+    },
+    {
+      "id": "k3b2-q4",
+      "question": "Bilangan yang tepat untuk mengisi ... − 14 = 26 adalah...",
+      "options": ["12", "30", "40"],
+      "correctIndex": 2,
+      "explanation": "26 + 14 = 40, jadi 40 − 14 = 26."
+    },
+    {
+      "id": "k3b2-q5",
+      "question": "Dina punya 18 stiker. Setelah diberi kakaknya, stikernya menjadi 30. Berapa stiker yang diberikan kakaknya?",
+      "options": ["12", "14", "16"],
+      "correctIndex": 0,
+      "explanation": "Kalimat matematikanya 18 + ... = 30. Maka 30 − 18 = 12 stiker."
+    },
+    {
+      "id": "k3b4n-q6",
+      "question": "Bilangan yang tepat untuk mengisi 25 + ... = 60 adalah...",
+      "options": ["25", "35", "45"],
+      "correctIndex": 1,
+      "explanation": "60 − 25 = 35, jadi 25 + 35 = 60."
+    },
+    {
+      "id": "k3b4n-q7",
+      "question": "Bilangan yang tepat untuk mengisi 72 − ... = 45 adalah...",
+      "options": ["17", "27", "37"],
+      "correctIndex": 1,
+      "explanation": "72 − 45 = 27, jadi 72 − 27 = 45."
+    },
+    {
+      "id": "k3b4n-q8",
+      "question": "Bilangan yang tepat untuk mengisi ... + 38 = 90 adalah...",
+      "options": ["42", "52", "62"],
+      "correctIndex": 1,
+      "explanation": "90 − 38 = 52, jadi 52 + 38 = 90."
+    },
+    {
+      "id": "k3b4n-q9",
+      "question": "Bilangan yang tepat untuk mengisi ... − 25 = 50 adalah...",
+      "options": ["25", "50", "75"],
+      "correctIndex": 2,
+      "explanation": "50 + 25 = 75, jadi 75 − 25 = 50."
+    },
+    {
+      "id": "k3b4n-q10",
+      "question": "Rudi punya 45 kelereng. Setelah diberikan kepada teman, sisanya 28 kelereng. Kelereng yang diberikan adalah...",
+      "options": ["13", "17", "23"],
+      "correctIndex": 1,
+      "explanation": "Kalimat matematikanya 45 − ... = 28. Maka 45 − 28 = 17 kelereng."
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "grade": 1,
+  "subjectId": "matematika",
+  "slug": "bab-1",
+  "number": 1,
+  "title": "Bilangan 1 sampai 10",
+  "description": "Mengenal, membilang, dan membandingkan bilangan 1 sampai 10.",
+  "video": {
+    "youtubeId": "Mex_17U669s",
+    "title": "Matematika Kelas 1 SD Bab 1 : Bilangan sampai dengan 10 (Kurikulum Merdeka)"
+  },
+  "book": {
+    "title": null,
+    "pdfPath": null
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bilangan adalah lambang untuk menyebut banyaknya benda. Kita mengenal bilangan 1, 2, 3, dan seterusnya sampai 10."
+    },
+    {
+      "type": "image",
+      "src": "/images/kelas-1/matematika/bilangan-1-10.svg",
+      "alt": "Sepuluh lingkaran warna-warni berisi angka 1 sampai 10 yang berurutan",
+      "caption": "Angka 1 sampai 10 punya urutan. Makin ke kanan, bilangannya makin besar."
+    },
+    {
+      "type": "heading",
+      "text": "Membilang benda"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat menghitung benda, tunjuk satu per satu sambil menyebut angkanya. Angka terakhir yang kamu ucapkan adalah banyaknya benda."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "Ada 4 bola. Saat dihitung: satu, dua, tiga, empat. Jadi, jumlah bolanya ada 4."
+    },
+    {
+      "type": "heading",
+      "text": "Membandingkan bilangan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bilangan yang lebih kecil letaknya di sebelah kiri pada garis bilangan.",
+        "Bilangan yang lebih besar letaknya di sebelah kanan.",
+        "Contoh: 2 lebih kecil daripada 5, dan 5 lebih besar daripada 2."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Semakin banyak bendanya, semakin besar bilangannya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b1-q1",
+      "question": "Berapa banyak jari pada satu tangan?",
+      "options": ["4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "Satu tangan memiliki lima jari. Yuk, hitung: satu, dua, tiga, empat, lima."
+    },
+    {
+      "id": "b1-q2",
+      "question": "Bilangan setelah 3 adalah ...",
+      "options": ["2", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "Urutan bilangannya: 1, 2, 3, 4. Jadi, setelah 3 adalah 4."
+    },
+    {
+      "id": "b1-q3",
+      "question": "Bilangan sebelum 7 adalah ...",
+      "options": ["5", "6", "8"],
+      "correctIndex": 1,
+      "explanation": "Saat membilang mundur dari 7, kita melewati 6 lebih dulu. Jadi, sebelum 7 adalah 6."
+    },
+    {
+      "id": "b1-q4",
+      "question": "Bilangan manakah yang paling kecil?",
+      "options": ["8", "2", "5"],
+      "correctIndex": 1,
+      "explanation": "Dari 8, 2, dan 5, bilangan yang paling kecil adalah 2."
+    },
+    {
+      "id": "b1-q5",
+      "question": "Bilangan manakah yang paling besar?",
+      "options": ["6", "9", "4"],
+      "correctIndex": 1,
+      "explanation": "Dari 6, 9, dan 4, bilangan yang paling besar adalah 9."
+    },
+    {
+      "id": "b1-q6",
+      "question": "Lambang bilangan dari kata \"tujuh\" adalah ...",
+      "options": ["6", "7", "8"],
+      "correctIndex": 1,
+      "explanation": "Kata \"tujuh\" ditulis dengan lambang bilangan 7."
+    },
+    {
+      "id": "b1-q7",
+      "question": "Urutan bilangan dari yang terkecil adalah ...",
+      "options": ["5, 3, 4", "3, 4, 5", "3, 5, 4"],
+      "correctIndex": 1,
+      "explanation": "Bilangan terkecil adalah 3, lalu 4, lalu 5. Urutannya 3, 4, 5."
+    },
+    {
+      "id": "b1-q8",
+      "question": "Dua ekor kucing memiliki ... kaki.",
+      "options": ["4", "6", "8"],
+      "correctIndex": 2,
+      "explanation": "Satu kucing punya 4 kaki. Dua kucing berarti 4 + 4 = 8 kaki."
+    },
+    {
+      "id": "b1-q9",
+      "question": "Bilangan setelah 9 adalah ...",
+      "options": ["8", "10", "11"],
+      "correctIndex": 1,
+      "explanation": "Setelah 9, bilangan berikutnya adalah 10."
+    },
+    {
+      "id": "b1-q10",
+      "question": "Bilangan 6 lebih besar daripada ...",
+      "options": ["5", "7", "8"],
+      "correctIndex": 0,
+      "explanation": "6 lebih besar daripada 5, tetapi lebih kecil daripada 7 dan 8."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "grade": 1,
+  "subjectId": "matematika",
+  "slug": "bab-2",
+  "number": 2,
+  "title": "Penjumlahan dan Pengurangan sampai 10",
+  "description": "Belajar menjumlahkan dan mengurangkan bilangan sampai 10 lewat cerita sehari-hari.",
+  "video": {
+    "youtubeId": "KjKPyO_T6pE",
+    "title": "Penjumlahan (1) Part 1"
+  },
+  "videos": [
+    {
+      "youtubeId": "KjKPyO_T6pE",
+      "title": "Penjumlahan (1) — Bagian 1",
+      "source": "Rajin Belajar"
+    },
+    {
+      "youtubeId": "2O48Nv87UTs",
+      "title": "Penjumlahan (1) — Bagian 2",
+      "source": "Rajin Belajar"
+    },
+    {
+      "youtubeId": "BnUIxIRiKbs",
+      "title": "Penjumlahan (1) — Bagian 3",
+      "source": "Rajin Belajar"
+    },
+    {
+      "youtubeId": "bh-BlepWDmA",
+      "title": "Pengurangan (1) — Bagian 1",
+      "source": "Rajin Belajar"
+    },
+    {
+      "youtubeId": "-bhz11BVEOg",
+      "title": "Pengurangan (1) — Bagian 2",
+      "source": "Rajin Belajar"
+    },
+    {
+      "youtubeId": "RxK70h0rqKI",
+      "title": "Pengurangan (1) — Bagian 3",
+      "source": "Rajin Belajar"
+    }
+  ],
+  "book": {
+    "title": null,
+    "pdfPath": null
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Penjumlahan artinya menggabungkan dua kelompok benda. Tandanya adalah + dan dibaca \"ditambah\"."
+    },
+    {
+      "type": "paragraph",
+      "text": "Pengurangan artinya mengambil sebagian benda dari suatu kelompok. Tandanya adalah − dan dibaca \"dikurangi\"."
+    },
+    {
+      "type": "image",
+      "src": "/images/kelas-1/matematika/penjumlahan-pengurangan.svg",
+      "alt": "Ilustrasi penjumlahan 2 ditambah 3 sama dengan 5 dan pengurangan 5 dikurangi 2 sama dengan 3",
+      "caption": "Ditambah berarti digabung. Dikurangi berarti diambil."
+    },
+    {
+      "type": "heading",
+      "text": "Penjumlahan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat menjumlahkan, hitung semua benda dari kedua kelompok. Hasilnya disebut jumlah."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "Ada 2 pensil. Kakak memberi 3 pensil lagi. Sekarang ada 2 + 3 = 5 pensil."
+    },
+    {
+      "type": "heading",
+      "text": "Pengurangan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Saat mengurangkan, ambil sejumlah benda lalu hitung benda yang masih tersisa."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "Ada 6 permen. Kamu memakan 2 permen. Sisa permen ada 6 − 2 = 4."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Penjumlahan membuat jumlah benda bertambah.",
+        "Pengurangan membuat jumlah benda berkurang.",
+        "Menjumlah atau mengurang dengan 0 tidak mengubah bilangan."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Gunakan jari atau gambar benda untuk membantu menghitung. Pelan-pelan saja, yang penting teliti."
+    }
+  ],
+  "questions": [
+    {
+      "id": "b2-q1",
+      "question": "2 + 3 = ...",
+      "options": ["4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "2 ditambah 3 artinya hitung 3 langkah setelah 2: 3, 4, 5. Hasilnya 5."
+    },
+    {
+      "id": "b2-q2",
+      "question": "4 + 1 = ...",
+      "options": ["3", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "4 ditambah 1 menjadi 5."
+    },
+    {
+      "id": "b2-q3",
+      "question": "5 − 2 = ...",
+      "options": ["2", "3", "4"],
+      "correctIndex": 1,
+      "explanation": "Mulai dari 5, mundur 2 langkah: 4 lalu 3. Hasilnya 3."
+    },
+    {
+      "id": "b2-q4",
+      "question": "7 − 3 = ...",
+      "options": ["3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "Dari 7, mundur 3 langkah: 6, 5, 4. Hasilnya 4."
+    },
+    {
+      "id": "b2-q5",
+      "question": "Andi punya 3 kelereng, lalu diberi 2 kelereng lagi. Jumlah kelereng Andi sekarang ...",
+      "options": ["4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "Karena diberi, kelereng bertambah. 3 + 2 = 5."
+    },
+    {
+      "id": "b2-q6",
+      "question": "Ada 6 kupu-kupu, lalu 2 kupu-kupu terbang pergi. Kupu-kupu yang tersisa ...",
+      "options": ["3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "Karena pergi, kupu-kupu berkurang. 6 − 2 = 4."
+    },
+    {
+      "id": "b2-q7",
+      "question": "1 + 2 + 3 = ...",
+      "options": ["5", "6", "7"],
+      "correctIndex": 1,
+      "explanation": "Hitung dari depan: 1 + 2 = 3, lalu 3 + 3 = 6. Hasilnya 6."
+    },
+    {
+      "id": "b2-q8",
+      "question": "8 − 4 − 2 = ...",
+      "options": ["2", "3", "4"],
+      "correctIndex": 0,
+      "explanation": "Hitung dari depan: 8 − 4 = 4, lalu 4 − 2 = 2. Hasilnya 2."
+    },
+    {
+      "id": "b2-q9",
+      "question": "Bilangan berapa yang jika ditambah 3 hasilnya 7?",
+      "options": ["3", "4", "5"],
+      "correctIndex": 1,
+      "explanation": "Coba 4. 4 + 3 = 7. Jadi, bilangan itu adalah 4."
+    },
+    {
+      "id": "b2-q10",
+      "question": "5 + 0 = ...",
+      "options": ["0", "5", "10"],
+      "correctIndex": 1,
+      "explanation": "Menambah dengan 0 tidak mengubah bilangan. Hasilnya tetap 5."
+    }
+  ]
+}

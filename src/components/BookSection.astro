@@ -1,0 +1,396 @@
+---
+import Icon from './Icon.astro';
+
+interface Props {
+  title: string | null;
+  pdfPath: string | null;
+  source?: string;
+}
+
+const { title, pdfPath, source } = Astro.props;
+const isExternalPdf = Boolean(pdfPath && /^https?:\/\//i.test(pdfPath));
+---
+
+<section
+  id="buku"
+  class="card scroll-mt-24 p-5 sm:p-7"
+  data-book-section
+  data-book-pdf={pdfPath ?? undefined}
+>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <span class="grid h-11 w-11 place-items-center rounded-2xl bg-sky-100 text-sky-700">
+        <Icon name="book-reader" class="h-6 w-6" />
+      </span>
+      <div>
+        <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">Baca</p>
+        <h2 class="font-display text-xl font-extrabold text-slate-900 sm:text-2xl">Buku</h2>
+      </div>
+    </div>
+    {
+      !pdfPath && (
+        <span class="chip border border-slate-200 bg-slate-100 text-slate-500">BELUM DIISI</span>
+      )
+    }
+  </div>
+
+  {
+    pdfPath ? (
+      <div class="mt-4" data-book-app>
+        <div class="flex flex-col gap-4 rounded-2xl border-2 border-slate-200 bg-slate-50 p-5 sm:flex-row sm:items-center sm:justify-between">
+          <div class="flex items-center gap-3">
+            <span class="grid h-14 w-14 shrink-0 place-items-center rounded-2xl bg-white text-sky-700 shadow-sm">
+              <Icon name="book" class="h-7 w-7" />
+            </span>
+            <div>
+              <p class="font-display text-lg font-extrabold text-slate-900">
+                {title ?? 'Buku bab ini'}
+              </p>
+              {source && <p class="text-sm font-bold text-slate-500">{source}</p>}
+              <p class="mt-0.5 text-sm font-semibold text-slate-500">
+                Buku dibaca langsung di dalam web ini, tanpa membuka tab baru.
+              </p>
+            </div>
+          </div>
+          <button
+            type="button"
+            data-book-open
+            aria-expanded="false"
+            aria-controls="book-reader"
+            class="btn-primary w-full shrink-0 sm:w-auto"
+          >
+            <Icon name="book-reader" class="h-5 w-5" />
+            <span data-book-open-label>Buka buku</span>
+          </button>
+        </div>
+
+        <div
+          id="book-reader"
+          hidden
+          data-book-reader
+          data-book-external={isExternalPdf ? 'true' : undefined}
+          class="mt-4 scroll-mt-24 overflow-hidden rounded-2xl border-2 border-slate-300 bg-slate-950"
+        >
+          <div
+            class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-slate-950 px-3 py-2.5 sm:px-4"
+          >
+            <div class="min-w-0">
+              <p class="truncate font-display text-sm font-extrabold text-white sm:text-base">
+                {title ?? 'Buku bab ini'}
+              </p>
+              <p class="truncate text-xs font-semibold text-slate-400">
+                {source ?? 'Buku pendamping'}
+              </p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button
+                type="button"
+                data-book-fullscreen
+                aria-label="Layar penuh"
+                class="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:scale-95"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M8 3H5a2 2 0 0 0-2 2v3" />
+                  <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+                  <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+                  <path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+                </svg>
+                <span class="hidden sm:inline">Layar penuh</span>
+              </button>
+              <button
+                type="button"
+                data-book-close
+                class="inline-flex min-h-11 items-center gap-1.5 rounded-xl bg-white/10 px-3 py-1.5 text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:scale-95"
+              >
+                <Icon name="x" class="h-4 w-4" />
+                Tutup
+              </button>
+            </div>
+          </div>
+
+          {
+            isExternalPdf ? (
+              <iframe
+                src={pdfPath}
+                title={title ?? 'Buku bab ini'}
+                class="h-[75vh] w-full bg-white"
+                loading="lazy"
+              />
+            ) : (
+              <>
+                <div class="relative flex min-h-52 justify-center bg-slate-950 p-2 sm:p-4" data-book-canvas-wrap>
+                  <p
+                    data-book-status
+                    aria-live="polite"
+                    class="px-4 py-16 text-center text-sm font-bold leading-relaxed text-slate-200"
+                  >
+                    Buku dimuat saat tombol Buka buku diklik.
+                  </p>
+                  <canvas
+                    data-book-canvas
+                    hidden
+                    class="h-auto max-w-full rounded-lg bg-white shadow-[0_20px_50px_-20px_rgba(0,0,0,0.7)]"
+                    aria-label="Halaman buku"
+                  ></canvas>
+                </div>
+
+                <div
+                  class="flex items-center justify-between gap-2 border-t border-slate-800 bg-slate-950 px-3 py-2.5 sm:px-4"
+                >
+                  <button
+                    type="button"
+                    data-book-prev
+                    disabled
+                    aria-label="Halaman sebelumnya"
+                    class="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl bg-white/10 px-3 py-2 text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    <Icon name="arrow-left" class="h-4 w-4" />
+                    <span class="hidden sm:inline">Sebelumnya</span>
+                  </button>
+                  <p class="text-sm font-extrabold text-slate-100" aria-live="polite">
+                    Halaman <span data-book-page>1</span> dari <span data-book-pages>–</span>
+                  </p>
+                  <button
+                    type="button"
+                    data-book-next
+                    disabled
+                    aria-label="Halaman berikutnya"
+                    class="inline-flex min-h-11 min-w-11 items-center justify-center gap-1.5 rounded-xl bg-white/10 px-3 py-2 text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:scale-95 disabled:cursor-not-allowed disabled:opacity-40"
+                  >
+                    <span class="hidden sm:inline">Berikutnya</span>
+                    <Icon name="arrow-right" class="h-4 w-4" />
+                  </button>
+                </div>
+              </>
+            )
+          }
+        </div>
+      </div>
+    ) : (
+      <div class="mt-4 flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-6 py-10 text-center">
+        <span class="grid h-16 w-16 place-items-center rounded-3xl bg-white text-slate-400 shadow-sm">
+          <Icon name="book-reader" class="h-8 w-8" />
+        </span>
+        <p class="mt-4 font-display text-lg font-extrabold text-slate-700">Buku belum diisi</p>
+        <p class="mt-1 max-w-sm text-sm font-semibold leading-relaxed text-slate-500">
+          Bukunya sedang disiapkan. Kamu tetap bisa belajar dari rangkuman dan latihan soal.
+        </p>
+      </div>
+    )
+  }
+</section>
+
+<style>
+  [data-book-reader]:fullscreen {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    border-radius: 0;
+    border-width: 0;
+  }
+
+  [data-book-reader]:fullscreen iframe,
+  [data-book-reader]:fullscreen [data-book-canvas-wrap] {
+    flex: 1 1 0%;
+    min-height: 0;
+    height: auto;
+  }
+</style>
+
+<script>
+  import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
+
+  type PdfDocument = import('pdfjs-dist').PDFDocumentProxy;
+
+  document.querySelectorAll<HTMLElement>('[data-book-section]').forEach((section) => {
+    const pdfPath = section.dataset.bookPdf;
+    const openButton = section.querySelector<HTMLButtonElement>('[data-book-open]');
+    const openLabel = section.querySelector<HTMLElement>('[data-book-open-label]');
+    const reader = section.querySelector<HTMLElement>('[data-book-reader]');
+    const fullscreenButton = section.querySelector<HTMLButtonElement>('[data-book-fullscreen]');
+    const closeButton = section.querySelector<HTMLButtonElement>('[data-book-close]');
+
+    if (fullscreenButton && reader) {
+      fullscreenButton.addEventListener('click', () => {
+        if (document.fullscreenElement === reader) {
+          void document.exitFullscreen();
+        } else {
+          void reader.requestFullscreen?.();
+        }
+      });
+    }
+
+    if (reader?.dataset.bookExternal === 'true' && openButton && closeButton) {
+      openButton.addEventListener('click', () => {
+        const isOpen = !reader.hidden;
+        reader.hidden = isOpen;
+        openButton.setAttribute('aria-expanded', isOpen ? 'false' : 'true');
+        if (openLabel) openLabel.textContent = isOpen ? 'Buka buku' : 'Tutup buku';
+        if (!isOpen) reader.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+      closeButton.addEventListener('click', () => {
+        reader.hidden = true;
+        openButton.setAttribute('aria-expanded', 'false');
+        if (openLabel) openLabel.textContent = 'Buka buku';
+      });
+      return;
+    }
+
+    const canvas = section.querySelector<HTMLCanvasElement>('[data-book-canvas]');
+    const canvasWrap = section.querySelector<HTMLElement>('[data-book-canvas-wrap]');
+    const status = section.querySelector<HTMLElement>('[data-book-status]');
+    const pageLabel = section.querySelector<HTMLElement>('[data-book-page]');
+    const pagesLabel = section.querySelector<HTMLElement>('[data-book-pages]');
+    const prevButton = section.querySelector<HTMLButtonElement>('[data-book-prev]');
+    const nextButton = section.querySelector<HTMLButtonElement>('[data-book-next]');
+
+    if (
+      !pdfPath ||
+      !openButton ||
+      !openLabel ||
+      !reader ||
+      !closeButton ||
+      !canvas ||
+      !canvasWrap ||
+      !status ||
+      !pageLabel ||
+      !pagesLabel ||
+      !prevButton ||
+      !nextButton
+    ) {
+      return;
+    }
+
+    let pdf: PdfDocument | null = null;
+    let loadPromise: Promise<PdfDocument> | null = null;
+    let pageNumber = 1;
+    let rendering = false;
+    let queuedPage: number | null = null;
+    let resizeTimer: number | undefined;
+
+    const setStatus = (message: string): void => {
+      status.textContent = message;
+      status.hidden = false;
+    };
+
+    const updateControls = (): void => {
+      pageLabel.textContent = String(pageNumber);
+      const total = pdf?.numPages ?? 0;
+      pagesLabel.textContent = total > 0 ? String(total) : '–';
+      prevButton.disabled = !pdf || pageNumber <= 1;
+      nextButton.disabled = !pdf || pageNumber >= total;
+    };
+
+    const renderPage = async (targetPage: number): Promise<void> => {
+      if (!pdf) return;
+      if (rendering) {
+        queuedPage = targetPage;
+        return;
+      }
+
+      rendering = true;
+      const page = Math.min(Math.max(1, targetPage), pdf.numPages);
+      pageNumber = page;
+      updateControls();
+      setStatus(`Memuat halaman ${page}...`);
+      canvas.hidden = true;
+
+      try {
+        const pdfPage = await pdf.getPage(page);
+        const baseViewport = pdfPage.getViewport({ scale: 1 });
+        const availableWidth = Math.max(240, canvasWrap.clientWidth - 16);
+        const scale = Math.min(availableWidth / baseViewport.width, 2.5);
+        const viewport = pdfPage.getViewport({ scale });
+        const pixelRatio = Math.min(window.devicePixelRatio || 1, 2);
+        const context = canvas.getContext('2d');
+
+        if (!context) {
+          throw new Error('Canvas tidak tersedia');
+        }
+
+        canvas.width = Math.floor(viewport.width * pixelRatio);
+        canvas.height = Math.floor(viewport.height * pixelRatio);
+        canvas.style.width = '100%';
+        canvas.style.height = 'auto';
+        canvas.setAttribute('aria-label', `Halaman ${page} dari ${pdf.numPages}`);
+
+        await pdfPage.render({
+          canvasContext: context,
+          viewport,
+          transform:
+            pixelRatio !== 1 ? [pixelRatio, 0, 0, pixelRatio, 0, 0] : undefined,
+        }).promise;
+
+        canvas.hidden = false;
+        status.hidden = true;
+      } catch {
+        setStatus('Halaman gagal dimuat. Coba pindah halaman lagi, ya.');
+      } finally {
+        rendering = false;
+        updateControls();
+
+        if (queuedPage !== null) {
+          const nextPage = queuedPage;
+          queuedPage = null;
+          void renderPage(nextPage);
+        }
+      }
+    };
+
+    const openBook = async (): Promise<void> => {
+      reader.hidden = false;
+      openButton.setAttribute('aria-expanded', 'true');
+      canvas.hidden = true;
+      setStatus('Memuat buku...');
+      reader.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+      try {
+        if (!loadPromise) {
+          loadPromise = (async () => {
+            const pdfjs = await import('pdfjs-dist');
+            pdfjs.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
+            return await pdfjs.getDocument(pdfPath).promise;
+          })();
+        }
+
+        pdf = await loadPromise;
+        openLabel.textContent = 'Buka buku';
+        await renderPage(Math.min(pageNumber, pdf.numPages));
+      } catch {
+        loadPromise = null;
+        pdf = null;
+        openLabel.textContent = 'Coba lagi';
+        setStatus('Buku belum bisa dimuat. Periksa sambungan, lalu coba lagi.');
+      }
+    };
+
+    openButton.addEventListener('click', () => {
+      void openBook();
+    });
+
+    closeButton.addEventListener('click', () => {
+      reader.hidden = true;
+      openButton.setAttribute('aria-expanded', 'false');
+      openButton.focus({ preventScroll: true });
+    });
+
+    prevButton.addEventListener('click', () => {
+      void renderPage(pageNumber - 1);
+    });
+
+    nextButton.addEventListener('click', () => {
+      void renderPage(pageNumber + 1);
+    });
+
+    window.addEventListener('resize', () => {
+      if (!pdf || reader.hidden) return;
+      window.clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        void renderPage(pageNumber);
+      }, 180);
+    });
+
+    updateControls();
+  });
+</script>

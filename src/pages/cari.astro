@@ -1,0 +1,187 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import Mascot from '@/components/Mascot.astro';
+import SearchForm from '@/components/SearchForm.astro';
+import ChapterCard from '@/components/ChapterCard.astro';
+import { SUBJECTS } from '@/data/curriculum';
+import { allChapters, chapterUrl } from '@/data/lessons';
+
+const chapters = await allChapters();
+const entries = chapters.map((chapter) => {
+  const data = chapter.data;
+  const subject = SUBJECTS[data.subjectId];
+  return {
+    chapter,
+    searchText: [
+      data.title,
+      data.description,
+      subject.name,
+      `kelas ${data.grade}`,
+      `bab ${data.number}`,
+    ]
+      .join(' ')
+      .toLowerCase(),
+  };
+});
+
+const suggestions = ['penjumlahan', 'bilangan', 'pengurangan'];
+---
+
+<BaseLayout
+  title="Cari materi - Belajar Yuk!"
+  description="Cari materi pelajaran SD dengan cepat."
+>
+  <header class="text-center">
+    <span class="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-sky-100 text-sky-600">
+      <Icon name="search" class="h-7 w-7" />
+    </span>
+    <h1 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl">
+      Cari materi
+    </h1>
+    <p class="mt-1.5 text-sm font-semibold text-slate-500 sm:text-base">
+      Temukan bab yang ingin kamu pelajari.
+    </p>
+  </header>
+
+  <div class="mx-auto mt-5 max-w-2xl">
+    <SearchForm />
+  </div>
+
+  <noscript>
+    <p class="mx-auto mt-4 max-w-2xl rounded-2xl border-2 border-amber-200 bg-amber-50 p-4 text-center text-sm font-bold text-amber-900">
+      Pencarian langsung butuh JavaScript. Kamu tetap bisa membuka kelas dari beranda.
+    </p>
+  </noscript>
+
+  <div
+    data-search-hint
+    class="mx-auto mt-7 max-w-2xl rounded-3xl border-2 border-white bg-white/80 p-6 text-center shadow-[0_16px_40px_-32px_rgba(2,132,199,0.6)]"
+  >
+    <span class="mx-auto grid h-12 w-12 place-items-center rounded-2xl bg-sky-50 text-sky-700">
+      <Icon name="sparkles" class="h-6 w-6" />
+    </span>
+    <p class="mt-3 font-display text-lg font-extrabold text-slate-800">
+      Tulis kata kunci di kotak pencarian
+    </p>
+    <p class="mt-1 text-sm font-semibold text-slate-500">
+      Misalnya nama bab atau pelajaran. Coba juga kata ini:
+    </p>
+    <div class="mt-3 flex flex-wrap justify-center gap-2">
+      {
+        suggestions.map((suggestion) => (
+          <a
+            href={`/cari?q=${suggestion}`}
+            class="chip border border-sky-100 bg-sky-50 text-sky-700 transition hover:bg-sky-100"
+          >
+            {suggestion}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="mx-auto mt-6 max-w-2xl">
+    <p
+      data-search-count
+      hidden
+      class="text-sm font-bold text-slate-500"
+    >
+      <span data-search-count-text>0</span> materi ditemukan untuk
+      &ldquo;<span data-search-query class="text-sky-700"></span>&rdquo;.
+    </p>
+
+    <div data-search-results hidden class="mt-3 grid gap-3">
+      {
+        entries.map(({ chapter, searchText }) => (
+          <div data-search-item data-search-text={searchText} hidden>
+            <ChapterCard chapter={chapter} showSubject />
+          </div>
+        ))
+      }
+    </div>
+
+    <div
+      data-search-empty
+      hidden
+      class="mt-5 flex flex-col items-center rounded-3xl border-2 border-dashed border-sky-200 bg-white/80 px-6 py-10 text-center"
+    >
+      <Mascot class="w-32" />
+      <p class="mt-4 font-display text-xl font-extrabold text-slate-900">
+        Belum ada materi untuk
+        &ldquo;<span data-search-query class="text-sky-700"></span>&rdquo;
+      </p>
+      <p class="mt-1 max-w-sm text-sm font-semibold leading-relaxed text-slate-500">
+        Coba kata lain, atau pilih kelas dan pelajaran langsung dari beranda.
+      </p>
+      <div class="mt-4 flex flex-wrap justify-center gap-2">
+        <a href="/" class="btn-primary">
+          <Icon name="home" class="h-5 w-5" />
+          Ke beranda
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>('[data-search-form]');
+    const input = form?.querySelector<HTMLInputElement>('input[name="q"]');
+    const hint = document.querySelector<HTMLElement>('[data-search-hint]');
+    const results = document.querySelector<HTMLElement>('[data-search-results]');
+    const empty = document.querySelector<HTMLElement>('[data-search-empty]');
+    const count = document.querySelector<HTMLElement>('[data-search-count]');
+    const countText = document.querySelector<HTMLElement>('[data-search-count-text]');
+    const queryLabels = document.querySelectorAll<HTMLElement>('[data-search-query]');
+    const items = Array.from(document.querySelectorAll<HTMLElement>('[data-search-item]'));
+
+    if (form && input && hint && results && empty && count && countText) {
+      const normalize = (value: string): string => value.trim().toLowerCase();
+
+      const apply = (rawValue: string): void => {
+        const query = normalize(rawValue);
+        let matches = 0;
+
+        for (const item of items) {
+          const isMatch =
+            query.length > 0 && (item.dataset.searchText ?? '').includes(query);
+          item.hidden = !isMatch;
+          if (isMatch) matches += 1;
+        }
+
+        const hasQuery = query.length > 0;
+        hint.hidden = hasQuery;
+        results.hidden = !hasQuery;
+        count.hidden = !hasQuery;
+        empty.hidden = !hasQuery || matches > 0;
+
+        countText.textContent = String(matches);
+        for (const label of queryLabels) {
+          label.textContent = rawValue.trim();
+        }
+
+        const url = new URL(window.location.href);
+        if (hasQuery) {
+          url.searchParams.set('q', rawValue.trim());
+        } else {
+          url.searchParams.delete('q');
+        }
+        window.history.replaceState({}, '', url);
+      };
+
+      const initialQuery = new URLSearchParams(window.location.search).get('q') ?? '';
+      input.value = initialQuery;
+      apply(initialQuery);
+
+      let timer: number | undefined;
+      input.addEventListener('input', () => {
+        window.clearTimeout(timer);
+        timer = window.setTimeout(() => apply(input.value), 120);
+      });
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        apply(input.value);
+      });
+    }
+  </script>
+</BaseLayout>

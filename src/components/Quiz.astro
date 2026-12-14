@@ -1,0 +1,385 @@
+---
+import Icon from './Icon.astro';
+import type { QuizQuestion } from '@/data/curriculum';
+
+interface Props {
+  questions: QuizQuestion[];
+}
+
+const { questions } = Astro.props;
+const total = questions.length;
+---
+
+<section id="latihan" class="card scroll-mt-24 overflow-hidden">
+  <div class="border-b-2 border-sky-100 bg-sky-50/60 p-5 sm:p-7">
+    <div class="flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <span class="grid h-11 w-11 place-items-center rounded-2xl bg-sky-100 text-sky-700">
+          <Icon name="quiz" class="h-6 w-6" />
+        </span>
+        <div>
+          <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">
+            Uji pemahaman
+          </p>
+          <h2 class="font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
+            Latihan Soal
+          </h2>
+        </div>
+      </div>
+      {
+        total > 0 && (
+          <div class="flex flex-wrap gap-1.5">
+            <span class="chip border border-slate-200 bg-white text-slate-600">
+              {total} soal
+            </span>
+            <span class="chip border border-sky-100 bg-white text-sky-800">Dinilai otomatis</span>
+          </div>
+        )
+      }
+    </div>
+  </div>
+
+  <div class="p-5 sm:p-7">
+    {
+      total > 0 ? (
+        <div data-quiz-root>
+          <noscript>
+            <p class="rounded-2xl bg-amber-50 p-4 text-sm font-bold text-amber-900">
+              Latihan soal butuh JavaScript. Aktifkan JavaScript di browser, ya.
+            </p>
+          </noscript>
+
+          <div data-quiz-progress-wrap>
+            <div class="flex items-center justify-between gap-3 text-sm font-extrabold">
+              <p class="text-sky-800">
+                Soal <span data-quiz-current>1</span> dari {total}
+              </p>
+              <p class="text-slate-500">Pilih satu jawaban</p>
+            </div>
+            <div
+              class="mt-2 h-3 overflow-hidden rounded-full bg-sky-100"
+              role="progressbar"
+              aria-label="Kemajuan latihan"
+              aria-valuemin="1"
+              aria-valuemax={total}
+              aria-valuenow="1"
+              data-quiz-progress
+            >
+              <div
+                class="h-full rounded-full bg-sky-600 transition-all"
+                style={`width: ${100 / total}%`}
+                data-quiz-progress-bar
+              >
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-5" data-quiz-question>
+            <div data-quiz-stage></div>
+            <div data-quiz-feedback hidden aria-live="polite"></div>
+            <div class="mt-4 flex justify-end">
+              <button type="button" class="btn-primary" data-quiz-next hidden>
+                <span data-quiz-next-label>Lanjut</span>
+                <Icon name="arrow-right" class="h-5 w-5" />
+              </button>
+            </div>
+          </div>
+
+          <div class="mt-2 text-center" data-quiz-result hidden aria-live="polite">
+            <div
+              class="mx-auto grid h-28 w-28 place-items-center rounded-full bg-sky-100 text-sky-900 shadow-[inset_0_-7px_0_rgba(3,105,161,0.18)]"
+            >
+              <div class="text-center leading-none">
+                <span class="font-display text-4xl font-extrabold" data-quiz-score>0</span>
+                <span class="mt-1 block text-sm font-extrabold">dari {total}</span>
+              </div>
+            </div>
+            <p class="mt-4 font-display text-2xl font-extrabold text-slate-900" data-quiz-message>
+              Selesai!
+            </p>
+            <p class="mt-1 text-sm font-semibold text-slate-500" data-quiz-sub></p>
+            <div class="mt-5 flex flex-wrap justify-center gap-3">
+              <button type="button" class="btn-primary" data-quiz-retry>
+                <Icon name="refresh" class="h-5 w-5" />
+                Coba lagi
+              </button>
+            </div>
+          </div>
+
+          <script
+            type="application/json"
+            data-quiz-data
+            set:html={JSON.stringify(questions).replace(/</g, '\\u003c')}
+          />
+        </div>
+      ) : (
+        <div class="flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-6 py-10 text-center">
+          <span class="grid h-16 w-16 place-items-center rounded-3xl bg-white text-slate-400 shadow-sm">
+            <Icon name="quiz" class="h-8 w-8" />
+          </span>
+          <p class="mt-4 font-display text-lg font-extrabold text-slate-700">
+            Latihan soal belum diisi
+          </p>
+          <p class="mt-1 max-w-sm text-sm font-semibold leading-relaxed text-slate-500">
+            Soal untuk bab ini sedang disiapkan. Coba baca rangkuman dulu, ya.
+          </p>
+          <span class="chip mt-3 border border-slate-200 bg-slate-100 text-slate-500">
+            BELUM DIISI
+          </span>
+        </div>
+      )
+    }
+  </div>
+</section>
+
+<script>
+  interface QuizOptionData {
+    id: string;
+    question: string;
+    options: string[];
+    correctIndex: number;
+    explanation: string;
+  }
+
+  const letters = ['A', 'B', 'C', 'D'];
+
+  const checkIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="m5 12 5 5L20 7"/></svg>`;
+  const wrongIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>`;
+  const bulbIcon = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2Z"/></svg>`;
+
+  const escapeHtml = (value: string): string =>
+    value.replace(/[&<>"']/g, (character) => {
+      const replacements: Record<string, string> = {
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;',
+      };
+      return replacements[character] ?? character;
+    });
+
+  document.querySelectorAll<HTMLElement>('[data-quiz-root]').forEach((root) => {
+    const dataElement = root.querySelector<HTMLScriptElement>('[data-quiz-data]');
+    if (!dataElement?.textContent) return;
+
+    let questions: QuizOptionData[] = [];
+    try {
+      questions = JSON.parse(dataElement.textContent) as QuizOptionData[];
+    } catch {
+      return;
+    }
+    if (!Array.isArray(questions) || questions.length === 0) return;
+
+    const stage = root.querySelector<HTMLElement>('[data-quiz-stage]');
+    const feedback = root.querySelector<HTMLElement>('[data-quiz-feedback]');
+    const nextButton = root.querySelector<HTMLButtonElement>('[data-quiz-next]');
+    const nextLabel = root.querySelector<HTMLElement>('[data-quiz-next-label]');
+    const progressWrap = root.querySelector<HTMLElement>('[data-quiz-progress-wrap]');
+    const progress = root.querySelector<HTMLElement>('[data-quiz-progress]');
+    const progressBar = root.querySelector<HTMLElement>('[data-quiz-progress-bar]');
+    const currentLabel = root.querySelector<HTMLElement>('[data-quiz-current]');
+    const questionWrap = root.querySelector<HTMLElement>('[data-quiz-question]');
+    const resultWrap = root.querySelector<HTMLElement>('[data-quiz-result]');
+    const scoreLabel = root.querySelector<HTMLElement>('[data-quiz-score]');
+    const messageLabel = root.querySelector<HTMLElement>('[data-quiz-message]');
+    const subLabel = root.querySelector<HTMLElement>('[data-quiz-sub]');
+    const retryButton = root.querySelector<HTMLButtonElement>('[data-quiz-retry]');
+
+    if (
+      !stage ||
+      !feedback ||
+      !nextButton ||
+      !nextLabel ||
+      !progressWrap ||
+      !progress ||
+      !progressBar ||
+      !currentLabel ||
+      !questionWrap ||
+      !resultWrap ||
+      !scoreLabel ||
+      !messageLabel ||
+      !subLabel ||
+      !retryButton
+    ) {
+      return;
+    }
+
+    const total = questions.length;
+    let currentIndex = 0;
+    let score = 0;
+    let answered = false;
+
+    const optionBase =
+      'group flex w-full items-center gap-3 rounded-2xl border-2 p-3.5 text-left transition disabled:pointer-events-none focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 sm:p-4';
+    const badgeBase =
+      'grid h-9 w-9 shrink-0 place-items-center rounded-xl font-display text-base font-extrabold';
+
+    const updateProgress = (): void => {
+      currentLabel.textContent = String(currentIndex + 1);
+      const percent = ((currentIndex + 1) / total) * 100;
+      progressBar.style.width = `${percent}%`;
+      progress.setAttribute('aria-valuenow', String(currentIndex + 1));
+    };
+
+    const renderQuestion = (): void => {
+      const question = questions[currentIndex];
+      answered = false;
+      feedback.hidden = true;
+      feedback.innerHTML = '';
+      feedback.className = '';
+      nextButton.hidden = true;
+      nextLabel.textContent = currentIndex === total - 1 ? 'Lihat hasil' : 'Lanjut';
+      updateProgress();
+
+      stage.innerHTML = `
+        <p class="font-display text-xs font-extrabold uppercase tracking-widest text-sky-700">Pertanyaan</p>
+        <h3 class="mt-1.5 font-display text-xl font-extrabold leading-snug text-slate-900 sm:text-2xl">${escapeHtml(question.question)}</h3>
+        <div class="mt-4 grid gap-2.5" role="group" aria-label="Pilihan jawaban">
+          ${question.options
+            .map(
+              (option, index) => `
+                <button type="button" data-quiz-option="${index}" class="${optionBase} border-sky-100 bg-white hover:border-sky-300 hover:bg-sky-50 active:scale-[0.99]">
+                  <span class="${badgeBase} bg-sky-100 text-sky-700">${letters[index]}</span>
+                  <span class="text-base font-bold text-slate-700">${escapeHtml(option)}</span>
+                  <span class="ml-auto grid h-7 w-7 shrink-0 place-items-center rounded-full" data-quiz-mark hidden></span>
+                </button>
+              `,
+            )
+            .join('')}
+        </div>
+      `;
+    };
+
+    const selectAnswer = (selectedIndex: number): void => {
+      if (answered) return;
+      answered = true;
+
+      const question = questions[currentIndex];
+      const isCorrect = selectedIndex === question.correctIndex;
+      if (isCorrect) score += 1;
+
+      const optionButtons =
+        stage.querySelectorAll<HTMLButtonElement>('[data-quiz-option]');
+
+      optionButtons.forEach((button, index) => {
+        button.disabled = true;
+        const letterBadge = button.querySelector<HTMLElement>(':scope > span:first-child');
+        const mark = button.querySelector<HTMLElement>('[data-quiz-mark]');
+
+        if (index === question.correctIndex) {
+          button.className = `${optionBase} border-emerald-300 bg-emerald-50`;
+          if (letterBadge) {
+            letterBadge.className = `${badgeBase} bg-emerald-600 text-white`;
+          }
+          if (mark) {
+            mark.hidden = false;
+            mark.className =
+              'ml-auto grid h-7 w-7 shrink-0 place-items-center rounded-full bg-emerald-600 text-white';
+            mark.innerHTML = checkIcon;
+          }
+        } else if (index === selectedIndex) {
+          button.className = `${optionBase} border-rose-300 bg-rose-50`;
+          if (letterBadge) {
+            letterBadge.className = `${badgeBase} bg-rose-600 text-white`;
+          }
+          if (mark) {
+            mark.hidden = false;
+            mark.className =
+              'ml-auto grid h-7 w-7 shrink-0 place-items-center rounded-full bg-rose-600 text-white';
+            mark.innerHTML = wrongIcon;
+          }
+        } else {
+          button.className = `${optionBase} border-slate-100 bg-white opacity-60`;
+        }
+      });
+
+      feedback.hidden = false;
+      feedback.className = `mt-4 flex items-start gap-3 rounded-2xl border-2 p-4 ${
+        isCorrect ? 'border-emerald-200 bg-emerald-50' : 'border-rose-200 bg-rose-50'
+      }`;
+      feedback.innerHTML = `
+        <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full ${
+          isCorrect ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'
+        }">
+          ${isCorrect ? checkIcon : bulbIcon}
+        </span>
+        <div class="min-w-0">
+          <p class="font-display text-lg font-extrabold ${
+            isCorrect ? 'text-emerald-900' : 'text-rose-900'
+          }">${isCorrect ? 'Benar sekali!' : 'Belum tepat'}</p>
+          ${
+            !isCorrect
+              ? `<p class="mt-0.5 text-sm font-bold text-rose-900">Jawaban yang benar: ${
+                  letters[question.correctIndex]
+                }. ${escapeHtml(question.options[question.correctIndex])}</p>`
+              : ''
+          }
+          <p class="mt-1 text-sm font-semibold leading-relaxed ${
+            isCorrect ? 'text-emerald-900/90' : 'text-rose-900/90'
+          }">${escapeHtml(question.explanation)}</p>
+        </div>
+      `;
+
+      nextButton.hidden = false;
+    };
+
+    const showResult = (): void => {
+      const percentage = Math.round((score / total) * 100);
+      let message = 'Tidak apa-apa!';
+      let submessage = 'Belajar sedikit-sedikit itu hebat. Ayo coba lagi, ya.';
+
+      if (percentage === 100) {
+        message = 'Luar biasa!';
+        submessage = 'Semua jawabanmu benar. Kamu hebat!';
+      } else if (percentage >= 80) {
+        message = 'Hebat sekali!';
+        submessage = 'Hampir sempurna. Terus semangat belajar!';
+      } else if (percentage >= 60) {
+        message = 'Bagus!';
+        submessage = 'Kamu sudah paham banyak hal. Coba lagi supaya makin jago.';
+      }
+
+      progressWrap.hidden = true;
+      questionWrap.hidden = true;
+      resultWrap.hidden = false;
+      scoreLabel.textContent = String(score);
+      messageLabel.textContent = message;
+      subLabel.textContent = submessage;
+    };
+
+    const resetQuiz = (): void => {
+      currentIndex = 0;
+      score = 0;
+      answered = false;
+      resultWrap.hidden = true;
+      questionWrap.hidden = false;
+      progressWrap.hidden = false;
+      renderQuestion();
+      stage.querySelector<HTMLButtonElement>('[data-quiz-option]')?.focus();
+    };
+
+    stage.addEventListener('click', (event) => {
+      const target = (event.target as HTMLElement).closest('[data-quiz-option]');
+      if (!(target instanceof HTMLButtonElement)) return;
+      const value = Number(target.dataset.quizOption);
+      if (Number.isInteger(value)) selectAnswer(value);
+    });
+
+    nextButton.addEventListener('click', () => {
+      if (!answered) return;
+      if (currentIndex + 1 < total) {
+        currentIndex += 1;
+        renderQuestion();
+        nextButton.hidden = true;
+        stage.querySelector<HTMLButtonElement>('[data-quiz-option]')?.focus();
+      } else {
+        showResult();
+      }
+    });
+
+    retryButton.addEventListener('click', resetQuiz);
+
+    renderQuestion();
+  });
+</script>

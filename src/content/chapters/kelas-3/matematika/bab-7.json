@@ -1,0 +1,109 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-7",
+  "number": 7,
+  "title": "Penyajian Data dalam Tabel",
+  "description": "Mengurutkan, membandingkan, dan menyajikan data sederhana ke dalam bentuk tabel.",
+  "video": {
+    "youtubeId": "Mqo75sMqO7k",
+    "title": "Mengurutkan dan Membandingkan Data (Hal. 195–200)"
+  },
+  "videos": [
+    { "youtubeId": "Mqo75sMqO7k", "title": "Mengurutkan & Membandingkan Data (Hal. 195–200)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "MFYx5HNXick", "title": "Menyajikan Data dalam Bentuk Tabel (Hal. 201–206)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "OazA28cekvo", "title": "Ayo Berlatih (Hal. 206–207)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "9TruH8dWmFw", "title": "Asesmen (Hal. 208–211)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Data adalah informasi yang dikumpulkan dari pengamatan atau survei, misalnya buah kesukaan teman sekelas."
+    },
+    {
+      "type": "paragraph",
+      "text": "Agar mudah dibaca dan dibandingkan, data dapat disajikan dalam bentuk tabel yang berisi nama kelompok dan banyaknya."
+    },
+    {
+      "type": "tip",
+      "text": "Hitung dengan teliti menggunakan turus (garis lurus) sebelum menuliskan angkanya ke dalam tabel."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b5-q1",
+      "question": "Tujuan menyajikan data dalam bentuk tabel adalah supaya data...",
+      "options": ["Lebih sulit dibaca", "Lebih rapi dan mudah dibaca", "Menjadi lebih sedikit"],
+      "correctIndex": 1,
+      "explanation": "Tabel membuat data tersusun rapi sehingga mudah dibaca dan dibandingkan."
+    },
+    {
+      "id": "k3b5-q2",
+      "question": "Dalam tabel buah kesukaan: Apel (6 siswa), Jeruk (9 siswa), Mangga (5 siswa). Buah yang paling banyak disukai adalah...",
+      "options": ["Apel", "Jeruk", "Mangga"],
+      "correctIndex": 1,
+      "explanation": "Jeruk disukai 9 siswa, paling banyak dibanding Apel (6) dan Mangga (5)."
+    },
+    {
+      "id": "k3b5-q3",
+      "question": "Dari data Apel (6), Jeruk (9), Mangga (5), berapa jumlah seluruh siswa yang didata?",
+      "options": ["18 siswa", "20 siswa", "21 siswa"],
+      "correctIndex": 1,
+      "explanation": "6 + 9 + 5 = 20 siswa."
+    },
+    {
+      "id": "k3b5-q4",
+      "question": "Selisih siswa yang suka Jeruk (9) dan Mangga (5) adalah...",
+      "options": ["3 siswa", "4 siswa", "5 siswa"],
+      "correctIndex": 1,
+      "explanation": "9 − 5 = 4 siswa."
+    },
+    {
+      "id": "k3b5-q5",
+      "question": "Jika dihitung dengan turus, satu ikat turus yang dicoret miring bernilai...",
+      "options": ["4", "5", "10"],
+      "correctIndex": 1,
+      "explanation": "Empat garis tegak lalu satu garis miring melintang bernilai 5."
+    },
+    {
+      "id": "k3b7n-q6",
+      "question": "Data olahraga favorit: Sepak bola 8 siswa, Bulu tangkis 6 siswa, Renang 4 siswa. Olahraga yang paling sedikit disukai adalah...",
+      "options": ["Sepak bola", "Bulu tangkis", "Renang"],
+      "correctIndex": 2,
+      "explanation": "Renang disukai 4 siswa, paling sedikit dibanding sepak bola (8) dan bulu tangkis (6)."
+    },
+    {
+      "id": "k3b7n-q7",
+      "question": "Dari data olahraga favorit tersebut, jumlah seluruh siswa yang didata adalah...",
+      "options": ["16 siswa", "18 siswa", "20 siswa"],
+      "correctIndex": 1,
+      "explanation": "8 + 6 + 4 = 18 siswa."
+    },
+    {
+      "id": "k3b7n-q8",
+      "question": "Data tinggi badan (cm): 120, 125, 118, 122. Urutan dari yang terkecil adalah...",
+      "options": ["118, 120, 122, 125", "120, 118, 122, 125", "125, 122, 120, 118"],
+      "correctIndex": 0,
+      "explanation": "Urutan dari terkecil ke terbesar adalah 118, 120, 122, 125."
+    },
+    {
+      "id": "k3b7n-q9",
+      "question": "Data banyak buku yang dibaca: 3, 5, 4, 5, 6. Banyak buku yang paling sering muncul adalah...",
+      "options": ["4", "5", "6"],
+      "correctIndex": 1,
+      "explanation": "Angka 5 muncul dua kali, lebih sering daripada angka lainnya."
+    },
+    {
+      "id": "k3b7n-q10",
+      "question": "Dari data olahraga favorit, selisih siswa yang menyukai sepak bola (8) dan renang (4) adalah...",
+      "options": ["2 siswa", "4 siswa", "6 siswa"],
+      "correctIndex": 1,
+      "explanation": "8 − 4 = 4 siswa."
+    }
+  ]
+}

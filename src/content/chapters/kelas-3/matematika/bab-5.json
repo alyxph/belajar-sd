@@ -1,0 +1,120 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-5",
+  "number": 5,
+  "title": "Pengukuran Panjang dan Berat",
+  "description": "Mengukur panjang dengan satuan cm dan m, serta mengukur berat dengan satuan gram dan kilogram.",
+  "video": {
+    "youtubeId": "Q1RbnR2ZN_k",
+    "title": "Pengukuran Panjang dengan Satuan Baku (Hal. 103–110)"
+  },
+  "videos": [
+    { "youtubeId": "Q1RbnR2ZN_k", "title": "Pengukuran Panjang dengan Satuan Baku (Hal. 103–110)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "unsD6lIIyUM", "title": "Latihan Soal (Hal. 111–114)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "REuW_0GWEck", "title": "Ayo Mengamati (Hal. 115–116)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "YVPV9I3ZyiQ", "title": "Ayo Berlatih (Hal. 117–119)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "T2cIrdf44-Y", "title": "Hubungan Antarsatuan Baku Panjang (Hal. 119–121)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "ET8n25oK_hg", "title": "Ayo Berlatih (Hal. 121–123)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "d2JwYKx8N28", "title": "Pengukuran Berat dengan Satuan Baku (Hal. 124–127)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "etSO7SsiRns", "title": "Ayo Berlatih (Hal. 128–129)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "0PkVYmxMJEg", "title": "Pengukuran Panjang dan Berat (Hal. 130–134)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "TecYmvPCf0A", "title": "Hubungan Antarsatuan Baku Berat (Hal. 135–139)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "xtix53Vq5LA", "title": "Ayo Berlatih (Hal. 139–140)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "W1aAMuUzyKg", "title": "Asesmen & Kunci Jawaban (Hal. 141–142)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Untuk mengukur panjang benda, kita menggunakan penggaris atau meteran dengan satuan sentimeter (cm) dan meter (m)."
+    },
+    {
+      "type": "list",
+      "items": [
+        "1 meter (m) = 100 sentimeter (cm).",
+        "1 kilogram (kg) = 1.000 gram (g)."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Saat mengukur dengan penggaris, selalu mulai dari angka 0, bukan dari ujung kayu atau plastik penggarisnya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b3-q1",
+      "question": "Alat yang paling tepat untuk mengukur panjang pensil adalah...",
+      "options": ["Timbangan", "Penggaris", "Jam dinding"],
+      "correctIndex": 1,
+      "explanation": "Penggaris digunakan untuk mengukur panjang benda yang pendek seperti pensil."
+    },
+    {
+      "id": "k3b3-q2",
+      "question": "2 meter sama dengan berapa sentimeter?",
+      "options": ["20 cm", "200 cm", "2.000 cm"],
+      "correctIndex": 1,
+      "explanation": "1 meter = 100 cm, jadi 2 meter = 2 × 100 = 200 cm."
+    },
+    {
+      "id": "k3b3-q3",
+      "question": "300 cm sama dengan berapa meter?",
+      "options": ["3 m", "30 m", "300 m"],
+      "correctIndex": 0,
+      "explanation": "100 cm = 1 m, jadi 300 cm = 3 m."
+    },
+    {
+      "id": "k3b3-q4",
+      "question": "2 kilogram (kg) sama dengan berapa gram?",
+      "options": ["200 gram", "2.000 gram", "20.000 gram"],
+      "correctIndex": 1,
+      "explanation": "1 kg = 1.000 gram, jadi 2 kg = 2.000 gram."
+    },
+    {
+      "id": "k3b3-q5",
+      "question": "Berat sekarung beras biasanya diukur dengan satuan...",
+      "options": ["Sentimeter", "Kilogram", "Meter"],
+      "correctIndex": 1,
+      "explanation": "Kilogram (kg) adalah satuan untuk mengukur berat benda."
+    },
+    {
+      "id": "k3b5n-q6",
+      "question": "5 meter sama dengan berapa sentimeter?",
+      "options": ["50 cm", "500 cm", "5.000 cm"],
+      "correctIndex": 1,
+      "explanation": "1 meter = 100 cm, jadi 5 meter = 5 × 100 = 500 cm."
+    },
+    {
+      "id": "k3b5n-q7",
+      "question": "1 kilogram sama dengan berapa gram?",
+      "options": ["10 gram", "100 gram", "1.000 gram"],
+      "correctIndex": 2,
+      "explanation": "1 kilogram (kg) = 1.000 gram (g)."
+    },
+    {
+      "id": "k3b5n-q8",
+      "question": "Panjang pita 150 cm. Panjang pita itu sama dengan...",
+      "options": ["1 m 5 cm", "1 m 50 cm", "15 m"],
+      "correctIndex": 1,
+      "explanation": "150 cm = 100 cm + 50 cm = 1 m 50 cm."
+    },
+    {
+      "id": "k3b5n-q9",
+      "question": "Berat 3 kg gula sama dengan...",
+      "options": ["300 gram", "3.000 gram", "30.000 gram"],
+      "correctIndex": 1,
+      "explanation": "1 kg = 1.000 gram, jadi 3 kg = 3 × 1.000 = 3.000 gram."
+    },
+    {
+      "id": "k3b5n-q10",
+      "question": "500 gram + 500 gram = ...",
+      "options": ["1 kg", "2 kg", "10 kg"],
+      "correctIndex": 0,
+      "explanation": "500 gram + 500 gram = 1.000 gram = 1 kg."
+    }
+  ]
+}

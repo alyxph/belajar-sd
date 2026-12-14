@@ -1,0 +1,105 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-2",
+  "number": 2,
+  "title": "Penjumlahan dan Pengurangan sampai 1.000",
+  "description": "Menghitung penjumlahan dan pengurangan bilangan cacah sampai 1.000 dengan cara bersusun.",
+  "video": {
+    "youtubeId": "lBby_wH0Tc8",
+    "title": "Penjumlahan Bilangan Cacah (Hal. 34–42)"
+  },
+  "videos": [
+    { "youtubeId": "lBby_wH0Tc8", "title": "Penjumlahan Bilangan Cacah (Hal. 34–42)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "ijPNNj-T6kw", "title": "Latihan Soal & Pembahasan (Hal. 43–45)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "TlROMdf_XLI", "title": "Pengurangan Bilangan Cacah (Hal. 45–55)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "MuKckfKgnR4", "title": "Latihan Soal & Pembahasan (Hal. 56–57)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Penjumlahan dan pengurangan bilangan ratusan lebih mudah dihitung dengan cara bersusun."
+    },
+    {
+      "type": "tip",
+      "text": "Selalu sejajarkan satuan dengan satuan, puluhan dengan puluhan, dan ratusan dengan ratusan, lalu hitung mulai dari satuan (paling kanan)."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b2n-q1",
+      "question": "Hasil dari 235 + 142 adalah...",
+      "options": ["377", "367", "387"],
+      "correctIndex": 0,
+      "explanation": "200+100 = 300, 30+40 = 70, 5+2 = 7. Jadi hasilnya 377."
+    },
+    {
+      "id": "k3b2n-q2",
+      "question": "Hasil dari 480 − 150 adalah...",
+      "options": ["320", "330", "340"],
+      "correctIndex": 1,
+      "explanation": "480 dikurangi 150 sama dengan 330."
+    },
+    {
+      "id": "k3b2n-q3",
+      "question": "Hasil dari 168 + 125 adalah...",
+      "options": ["283", "293", "303"],
+      "correctIndex": 1,
+      "explanation": "8+5 = 13 (tulis 3, simpan 1), 1+6+2 = 9, 1+1 = 2. Jadi 293."
+    },
+    {
+      "id": "k3b2n-q4",
+      "question": "Hasil dari 500 − 240 adalah...",
+      "options": ["240", "260", "360"],
+      "correctIndex": 1,
+      "explanation": "500 − 240 = 260."
+    },
+    {
+      "id": "k3b2n-q5",
+      "question": "Di perpustakaan ada 320 buku cerita dan 145 buku pelajaran. Jumlah seluruh buku ada...",
+      "options": ["455", "465", "475"],
+      "correctIndex": 1,
+      "explanation": "320 + 145 = 465 buku."
+    },
+    {
+      "id": "k3b2n-q6",
+      "question": "Hasil dari 275 + 348 adalah...",
+      "options": ["613", "623", "633"],
+      "correctIndex": 1,
+      "explanation": "5 + 8 = 13 (tulis 3, simpan 1), 7 + 4 + 1 = 12 (tulis 2, simpan 1), lalu 2 + 3 + 1 = 6. Jadi hasilnya 623."
+    },
+    {
+      "id": "k3b2n-q7",
+      "question": "Hasil dari 600 − 275 adalah...",
+      "options": ["325", "335", "425"],
+      "correctIndex": 0,
+      "explanation": "600 − 275 = 325. Kita meminjam dari ratusan saat mengurangkan."
+    },
+    {
+      "id": "k3b2n-q8",
+      "question": "Hasil dari 154 + 289 adalah...",
+      "options": ["433", "443", "453"],
+      "correctIndex": 1,
+      "explanation": "4 + 9 = 13 (tulis 3, simpan 1), 5 + 8 + 1 = 14 (tulis 4, simpan 1), lalu 1 + 2 + 1 = 4. Jadi hasilnya 443."
+    },
+    {
+      "id": "k3b2n-q9",
+      "question": "Hasil dari 732 − 468 adalah...",
+      "options": ["264", "274", "364"],
+      "correctIndex": 0,
+      "explanation": "732 − 468 = 264. Hitung dengan cara bersusun dan pinjam dari puluhan serta ratusan."
+    },
+    {
+      "id": "k3b2n-q10",
+      "question": "Sekolah memiliki 500 kursi. Sebanyak 265 kursi sedang dipakai. Kursi yang tidak dipakai ada...",
+      "options": ["225", "235", "245"],
+      "correctIndex": 1,
+      "explanation": "500 − 265 = 235 kursi."
+    }
+  ]
+}

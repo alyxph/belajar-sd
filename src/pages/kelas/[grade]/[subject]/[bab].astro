@@ -1,0 +1,332 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import VideoSection from '@/components/VideoSection.astro';
+import SummarySection from '@/components/SummarySection.astro';
+import BookSection from '@/components/BookSection.astro';
+import Quiz from '@/components/Quiz.astro';
+import { SUBJECTS } from '@/data/curriculum';
+import {
+  allChapters,
+  chapterUrl,
+  subjectUrl,
+  type ChapterEntry,
+} from '@/data/lessons';
+
+export async function getStaticPaths() {
+  const entries = await allChapters();
+  return entries.map((entry) => ({
+    params: {
+      grade: String(entry.data.grade),
+      subject: entry.data.subjectId,
+      bab: entry.data.slug,
+    },
+    props: { entry },
+  }));
+}
+
+interface Props {
+  entry: ChapterEntry;
+}
+
+const { entry } = Astro.props;
+const data = entry.data;
+const subject = SUBJECTS[data.subjectId];
+
+const siblings = (await allChapters()).filter(
+  (item) =>
+    item.data.grade === data.grade && item.data.subjectId === data.subjectId,
+);
+const position = siblings.findIndex((item) => item.id === entry.id);
+const previous = position > 0 ? siblings[position - 1] : null;
+const next = position >= 0 && position < siblings.length - 1 ? siblings[position + 1] : null;
+
+const tabs = [
+  {
+    id: 'video',
+    label: 'Video',
+    icon: 'video',
+    available: Boolean(data.video.youtubeId || (data.videos && data.videos.length > 0)),
+  },
+  {
+    id: 'rangkuman',
+    label: 'Rangkuman',
+    icon: 'notes',
+    available: data.summary.length > 0,
+  },
+  {
+    id: 'buku',
+    label: 'Buku',
+    icon: 'book-reader',
+    available: Boolean(data.book.pdfPath),
+  },
+  {
+    id: 'latihan',
+    label: 'Latihan',
+    icon: 'quiz',
+    available: data.questions.length > 0,
+  },
+] as const;
+
+const defaultTab = (tabs.find((tab) => tab.available) ?? tabs[0]).id;
+---
+
+<BaseLayout
+  title={`${data.title} - ${subject.name} Kelas ${data.grade} - Belajar Yuk!`}
+  description={data.description}
+>
+  <nav aria-label="Jejak halaman" class="flex flex-wrap items-center gap-x-1 gap-y-0.5">
+    <a href="/" class="link-soft px-1.5">Beranda</a>
+    <Icon name="chevron-right" class="h-3.5 w-3.5 text-slate-300" />
+    <a href={`/kelas/${data.grade}`} class="link-soft px-1.5">Kelas {data.grade}</a>
+    <Icon name="chevron-right" class="h-3.5 w-3.5 text-slate-300" />
+    <a href={subjectUrl(data.grade, data.subjectId)} class="link-soft px-1.5">
+      {subject.name}
+    </a>
+    <Icon name="chevron-right" class="h-3.5 w-3.5 text-slate-300" />
+    <span aria-current="page" class="px-1.5 text-sm font-extrabold text-slate-700">
+      Bab {data.number}
+    </span>
+  </nav>
+
+  <header class="mt-3">
+    <div class="flex flex-wrap items-center gap-1.5">
+      <span class="chip border border-sky-100 bg-sky-50 text-sky-800">
+        <Icon name={subject.icon} class="h-3.5 w-3.5" />
+        {subject.name}
+      </span>
+      <span class="chip border border-slate-200 bg-white text-slate-600">Kelas {data.grade}</span>
+      <span class="chip border border-slate-200 bg-white text-slate-600">Bab {data.number}</span>
+    </div>
+    <h1
+      class="mt-3 font-display text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl"
+    >
+      {data.title}
+    </h1>
+    <p class="mt-2 max-w-2xl text-base font-semibold leading-relaxed text-slate-500">
+      {data.description}
+    </p>
+  </header>
+
+  <div class="mt-5" data-chapter-tabs>
+    <div role="tablist" aria-label="Pilih bagian bab" class="grid grid-cols-2 gap-2 sm:grid-cols-4">
+      {
+        tabs.map((tab) => (
+          <a
+            id={`tab-${tab.id}`}
+            href={`#${tab.id}`}
+            role="tab"
+            aria-selected={defaultTab === tab.id ? 'true' : 'false'}
+            aria-controls={`panel-${tab.id}`}
+            aria-label={tab.available ? tab.label : `${tab.label} (belum diisi)`}
+            tabindex={defaultTab === tab.id ? 0 : -1}
+            data-chapter-tab={tab.id}
+            class="group flex min-h-14 items-center gap-2.5 rounded-2xl border-2 border-slate-200 bg-white/70 px-3 py-2.5 text-left font-display text-sm font-extrabold text-slate-600 transition hover:border-sky-300 hover:bg-white hover:text-slate-900 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:scale-95 aria-selected:border-sky-300 aria-selected:bg-white aria-selected:text-sky-900 aria-selected:shadow-[0_5px_0_0_#bae6fd]"
+          >
+            <span
+              class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-sky-50 text-sky-700 transition group-aria-selected:scale-110 group-aria-selected:bg-sky-700 group-aria-selected:text-white"
+            >
+              <Icon name={tab.icon} class="h-5 w-5" />
+            </span>
+            <span class="min-w-0 truncate">{tab.label}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+
+  <div class="mt-4">
+    <div
+      id="panel-video"
+      role="tabpanel"
+      aria-labelledby="tab-video"
+      data-chapter-panel="video"
+      hidden={defaultTab !== 'video'}
+    >
+      <VideoSection
+        youtubeId={data.video.youtubeId}
+        title={data.video.title ?? data.title}
+        videos={data.videos}
+      />
+    </div>
+
+    <div
+      id="panel-rangkuman"
+      role="tabpanel"
+      aria-labelledby="tab-rangkuman"
+      data-chapter-panel="rangkuman"
+      hidden={defaultTab !== 'rangkuman'}
+    >
+      <SummarySection blocks={data.summary} />
+    </div>
+
+    <div
+      id="panel-buku"
+      role="tabpanel"
+      aria-labelledby="tab-buku"
+      data-chapter-panel="buku"
+      hidden={defaultTab !== 'buku'}
+    >
+      <BookSection
+        title={data.book.title}
+        pdfPath={data.book.pdfPath}
+        source={data.book.source}
+      />
+    </div>
+
+    <div
+      id="panel-latihan"
+      role="tabpanel"
+      aria-labelledby="tab-latihan"
+      data-chapter-panel="latihan"
+      hidden={defaultTab !== 'latihan'}
+    >
+      <Quiz questions={data.questions} />
+    </div>
+  </div>
+
+  <nav aria-label="Navigasi bab" class="mt-8 flex flex-col gap-3 sm:flex-row">
+    {
+      previous && (
+        <a
+          href={chapterUrl(previous)}
+          class="group flex flex-1 items-center gap-3 rounded-2xl border-2 border-slate-200 bg-white p-4 transition hover:border-sky-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300"
+        >
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-sky-50 text-sky-700 transition group-hover:bg-sky-700 group-hover:text-white">
+            <Icon name="arrow-left" class="h-4 w-4" />
+          </span>
+          <span class="min-w-0">
+            <span class="block text-[11px] font-extrabold uppercase tracking-widest text-slate-500">
+              Bab sebelumnya
+            </span>
+            <span class="block truncate font-display text-base font-extrabold text-slate-800">
+              {previous.data.title}
+            </span>
+          </span>
+        </a>
+      )
+    }
+    {
+      next && (
+        <a
+          href={chapterUrl(next)}
+          class="group flex flex-1 items-center justify-end gap-3 rounded-2xl border-2 border-slate-200 bg-white p-4 text-right transition hover:border-sky-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300"
+        >
+          <span class="min-w-0">
+            <span class="block text-[11px] font-extrabold uppercase tracking-widest text-slate-500">
+              Bab berikutnya
+            </span>
+            <span class="block truncate font-display text-base font-extrabold text-slate-800">
+              {next.data.title}
+            </span>
+          </span>
+          <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-sky-50 text-sky-700 transition group-hover:bg-sky-700 group-hover:text-white">
+            <Icon name="arrow-right" class="h-4 w-4" />
+          </span>
+        </a>
+      )
+    }
+  </nav>
+
+  <div class="mt-6 text-center">
+    <a href={subjectUrl(data.grade, data.subjectId)} class="btn-ghost">
+      <Icon name="book" class="h-5 w-5" />
+      Kembali ke daftar bab
+    </a>
+  </div>
+
+  <script>
+    const tabs = Array.from(
+      document.querySelectorAll<HTMLAnchorElement>('[data-chapter-tab]'),
+    );
+    const panels = Array.from(
+      document.querySelectorAll<HTMLElement>('[data-chapter-panel]'),
+    );
+
+    if (tabs.length > 0 && panels.length > 0) {
+      const byId = new Map(
+        tabs.map((tab) => [tab.dataset.chapterTab ?? '', tab]),
+      );
+      let current =
+        tabs.find((tab) => tab.getAttribute('aria-selected') === 'true')?.dataset
+          .chapterTab ??
+        tabs[0].dataset.chapterTab ??
+        '';
+
+      const pauseVideo = (): void => {
+        const frame = document.querySelector<HTMLIFrameElement>('#video iframe');
+        frame?.contentWindow?.postMessage(
+          JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }),
+          '*',
+        );
+      };
+
+      const activate = (id: string, options: { scroll: boolean }): void => {
+        if (!byId.has(id)) return;
+
+        const wasVideo = current === 'video';
+        current = id;
+
+        tabs.forEach((tab) => {
+          const selected = tab.dataset.chapterTab === id;
+          tab.setAttribute('aria-selected', String(selected));
+          tab.tabIndex = selected ? 0 : -1;
+        });
+
+        panels.forEach((panel) => {
+          panel.hidden = panel.dataset.chapterPanel !== id;
+        });
+
+        if (wasVideo && id !== 'video') pauseVideo();
+
+        if (options.scroll) {
+          document
+            .getElementById(id)
+            ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      };
+
+      const select = (id: string, options: { scroll: boolean; updateHash: boolean }): void => {
+        activate(id, options);
+        if (options.updateHash) {
+          history.replaceState(null, '', `#${id}`);
+        }
+      };
+
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', (event) => {
+          event.preventDefault();
+          select(tab.dataset.chapterTab ?? '', { scroll: false, updateHash: true });
+        });
+
+        tab.addEventListener('keydown', (event) => {
+          let nextIndex: number | null = null;
+
+          if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+          else if (event.key === 'ArrowLeft') {
+            nextIndex = (index - 1 + tabs.length) % tabs.length;
+          } else if (event.key === 'Home') nextIndex = 0;
+          else if (event.key === 'End') nextIndex = tabs.length - 1;
+
+          if (nextIndex === null) return;
+          event.preventDefault();
+          const next = tabs[nextIndex];
+          next.focus();
+          select(next.dataset.chapterTab ?? '', { scroll: false, updateHash: true });
+        });
+      });
+
+      window.addEventListener('hashchange', () => {
+        const id = window.location.hash.replace('#', '');
+        if (byId.has(id)) activate(id, { scroll: true });
+      });
+
+      const initialHash = window.location.hash.replace('#', '');
+      if (byId.has(initialHash)) {
+        activate(initialHash, { scroll: true });
+      } else {
+        select(current, { scroll: false, updateHash: false });
+      }
+    }
+  </script>
+</BaseLayout>

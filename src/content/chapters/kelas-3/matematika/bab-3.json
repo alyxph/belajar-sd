@@ -1,0 +1,107 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-3",
+  "number": 3,
+  "title": "Perkalian dan Pembagian Bilangan Cacah",
+  "description": "Belajar perkalian sebagai penjumlahan berulang dan pembagian sebagai pengurangan berulang.",
+  "video": {
+    "youtubeId": "cJKXHX-VdaY",
+    "title": "Perkalian Bilangan Cacah (Hal. 58–61)"
+  },
+  "videos": [
+    { "youtubeId": "cJKXHX-VdaY", "title": "Perkalian Bilangan Cacah (Hal. 58–61)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "1mTqw7QSHP8", "title": "Latihan Soal & Kunci Jawaban (Hal. 61–63)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "eRgWrhkVt3A", "title": "Pembagian Bilangan Cacah (Hal. 63–69)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "kulZJ5xFMRM", "title": "Latihan Soal & Kunci Jawaban (Hal. 70–71)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "Ji2m794ihVE", "title": "Asesmen & Kunci Jawaban (Hal. 71–73)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Perkalian adalah penjumlahan berulang dari bilangan yang sama, sedangkan pembagian adalah pengurangan berulang sampai habis."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "4 × 3 = 3 + 3 + 3 + 3 = 12. Sebaliknya, 12 ÷ 3 = 4."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b3n-q1",
+      "question": "Hasil dari 6 × 4 adalah...",
+      "options": ["20", "24", "28"],
+      "correctIndex": 1,
+      "explanation": "6 × 4 = 4 + 4 + 4 + 4 + 4 + 4 = 24."
+    },
+    {
+      "id": "k3b3n-q2",
+      "question": "Hasil dari 35 ÷ 5 adalah...",
+      "options": ["6", "7", "8"],
+      "correctIndex": 1,
+      "explanation": "5 × 7 = 35, jadi 35 ÷ 5 = 7."
+    },
+    {
+      "id": "k3b3n-q3",
+      "question": "Bentuk perkalian dari 8 + 8 + 8 adalah...",
+      "options": ["3 × 8", "8 × 8", "3 + 8"],
+      "correctIndex": 0,
+      "explanation": "Ada 3 kelompok angka 8, sehingga ditulis 3 × 8."
+    },
+    {
+      "id": "k3b3n-q4",
+      "question": "24 permen dibagikan sama rata kepada 4 anak. Setiap anak mendapat...",
+      "options": ["5 permen", "6 permen", "8 permen"],
+      "correctIndex": 1,
+      "explanation": "24 ÷ 4 = 6 permen."
+    },
+    {
+      "id": "k3b3n-q5",
+      "question": "Hasil dari 9 × 3 adalah...",
+      "options": ["24", "27", "30"],
+      "correctIndex": 1,
+      "explanation": "9 × 3 = 27."
+    },
+    {
+      "id": "k3b3n-q6",
+      "question": "Hasil dari 7 × 8 adalah...",
+      "options": ["48", "56", "64"],
+      "correctIndex": 1,
+      "explanation": "7 × 8 = 56."
+    },
+    {
+      "id": "k3b3n-q7",
+      "question": "Hasil dari 48 ÷ 6 adalah...",
+      "options": ["6", "7", "8"],
+      "correctIndex": 2,
+      "explanation": "6 × 8 = 48, jadi 48 ÷ 6 = 8."
+    },
+    {
+      "id": "k3b3n-q8",
+      "question": "Ada 6 kotak. Setiap kotak berisi 8 pensil. Jumlah pensil seluruhnya adalah...",
+      "options": ["42", "48", "54"],
+      "correctIndex": 1,
+      "explanation": "6 × 8 = 48 pensil."
+    },
+    {
+      "id": "k3b3n-q9",
+      "question": "Hasil dari 36 ÷ 4 adalah...",
+      "options": ["7", "8", "9"],
+      "correctIndex": 2,
+      "explanation": "4 × 9 = 36, jadi 36 ÷ 4 = 9."
+    },
+    {
+      "id": "k3b3n-q10",
+      "question": "Ibu membuat 54 kue. Kue itu dimasukkan ke dalam 6 kotak sama banyak. Setiap kotak berisi ... kue.",
+      "options": ["8", "9", "10"],
+      "correctIndex": 1,
+      "explanation": "54 ÷ 6 = 9 kue."
+    }
+  ]
+}

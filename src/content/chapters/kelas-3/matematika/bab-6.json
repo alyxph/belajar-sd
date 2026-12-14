@@ -1,0 +1,120 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-6",
+  "number": 6,
+  "title": "Unsur-Unsur Bangun Datar",
+  "description": "Mengenal sisi, sudut, garis tegak lurus, dan garis sejajar pada bangun datar.",
+  "video": {
+    "youtubeId": "nYztkCYcfVY",
+    "title": "Sisi pada Bangun Datar (Hal. 143–151)"
+  },
+  "videos": [
+    { "youtubeId": "nYztkCYcfVY", "title": "Sisi pada Bangun Datar (Hal. 143–151)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "n7bjKZ_xnAY", "title": "Ayo Berlatih (Hal. 152–153)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "jJbYpkclBm8", "title": "Sudut pada Bidang Datar (Hal. 154–158)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "t-LKrm8UW5o", "title": "Membentuk Sudut Siku-Siku (Hal. 158–163)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "q4SZYNgveVc", "title": "Mengukur Sudut (Hal. 163–169)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "ONDXBcRlw0Q", "title": "Ayo Berlatih & Kunci Jawaban (Hal. 170–173)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "iLZX3Iwf0-c", "title": "Garis Tegak Lurus dan Sejajar (Hal. 173–185)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "dGUgoXZnTHg", "title": "Ayo Berlatih (Hal. 186–188)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "lOTj5CqyVGg", "title": "Bangun Datar Sederhana (Hal. 189–191)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "aIqtThxOLKw", "title": "Ayo Berlatih (Hal. 191–192)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "Na-IeSHEhnI", "title": "Asesmen (Hal. 193–194)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bangun datar memiliki unsur-unsur penting seperti sisi (ruas garis pembatas) dan sudut (pertemuan dua sisi)."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Garis tegak lurus: dua garis yang berpotongan membentuk sudut siku-siku.",
+        "Garis sejajar: dua garis yang jaraknya selalu sama dan tidak pernah bertemu."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh pada persegi",
+      "text": "Persegi mempunyai 4 sisi yang sama panjang dan 4 sudut siku-siku."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b4-q1",
+      "question": "Banyaknya sisi pada bangun datar segitiga adalah...",
+      "options": ["3", "4", "5"],
+      "correctIndex": 0,
+      "explanation": "Segitiga dibatasi oleh 3 ruas garis (sisi)."
+    },
+    {
+      "id": "k3b4-q2",
+      "question": "Sudut yang besarnya seperti pojok buku atau penggaris siku disebut sudut...",
+      "options": ["Lancip", "Siku-siku", "Tumpul"],
+      "correctIndex": 1,
+      "explanation": "Sudut siku-siku memiliki besar tepat 90 derajat, seperti pojok buku."
+    },
+    {
+      "id": "k3b4-q3",
+      "question": "Dua garis yang tidak akan pernah bertemu walaupun diperpanjang disebut garis...",
+      "options": ["Sejajar", "Tegak lurus", "Berpotongan"],
+      "correctIndex": 0,
+      "explanation": "Garis sejajar selalu memiliki jarak yang sama dan tidak pernah berpotongan."
+    },
+    {
+      "id": "k3b4-q4",
+      "question": "Berapa banyak sudut siku-siku pada persegi panjang?",
+      "options": ["2", "3", "4"],
+      "correctIndex": 2,
+      "explanation": "Keempat sudut pada persegi panjang adalah sudut siku-siku."
+    },
+    {
+      "id": "k3b4-q5",
+      "question": "Contoh benda yang memiliki garis sejajar adalah...",
+      "options": ["Rel kereta api", "Jarum jam pukul 3", "Atap segitiga"],
+      "correctIndex": 0,
+      "explanation": "Dua batang rel kereta api selalu sejajar dan jaraknya tetap sama."
+    },
+    {
+      "id": "k3b6n-q6",
+      "question": "Bangun datar yang memiliki 4 sisi sama panjang dan 4 sudut siku-siku adalah...",
+      "options": ["Persegi panjang", "Persegi", "Segitiga"],
+      "correctIndex": 1,
+      "explanation": "Persegi memiliki 4 sisi yang sama panjang dan 4 sudut siku-siku."
+    },
+    {
+      "id": "k3b6n-q7",
+      "question": "Sudut yang besarnya lebih dari sudut siku-siku disebut sudut...",
+      "options": ["Lancip", "Tumpul", "Siku-siku"],
+      "correctIndex": 1,
+      "explanation": "Sudut tumpul besarnya lebih dari 90 derajat."
+    },
+    {
+      "id": "k3b6n-q8",
+      "question": "Sudut yang besarnya kurang dari sudut siku-siku disebut sudut...",
+      "options": ["Lancip", "Tumpul", "Siku-siku"],
+      "correctIndex": 0,
+      "explanation": "Sudut lancip besarnya kurang dari 90 derajat."
+    },
+    {
+      "id": "k3b6n-q9",
+      "question": "Dua garis yang berpotongan dan membentuk sudut siku-siku disebut garis...",
+      "options": ["Sejajar", "Tegak lurus", "Melengkung"],
+      "correctIndex": 1,
+      "explanation": "Garis tegak lurus berpotongan dan membentuk sudut siku-siku."
+    },
+    {
+      "id": "k3b6n-q10",
+      "question": "Tanda sama dengan (=) memiliki dua garis mendatar yang tidak pernah bertemu. Garis itu disebut garis...",
+      "options": ["Sejajar", "Tegak lurus", "Berpotongan"],
+      "correctIndex": 0,
+      "explanation": "Kedua garis mendatar pada tanda sama dengan tidak akan bertemu, sehingga disebut garis sejajar."
+    }
+  ]
+}

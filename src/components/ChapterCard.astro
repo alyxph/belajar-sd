@@ -1,0 +1,67 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import Icon from './Icon.astro';
+import { SUBJECTS } from '@/data/curriculum';
+import { chapterUrl } from '@/data/lessons';
+
+interface Props {
+  chapter: CollectionEntry<'chapters'>;
+  showSubject?: boolean;
+}
+
+const { chapter, showSubject = false } = Astro.props;
+const data = chapter.data;
+const subject = SUBJECTS[data.subjectId];
+const hasVideo = Boolean(data.video.youtubeId || (data.videos && data.videos.length > 0));
+const hasBook = Boolean(data.book.pdfPath);
+const questionCount = data.questions.length;
+
+const missing = [
+  !hasVideo ? 'Video' : null,
+  !hasBook ? 'Buku' : null,
+].filter((item): item is string => item !== null);
+
+const meta = [
+  questionCount > 0 ? `${questionCount} soal` : null,
+  missing.length > 0 ? `${missing.join(' & ')} belum diisi` : null,
+]
+  .filter((item): item is string => item !== null)
+  .join(' • ');
+---
+
+<a
+  href={chapterUrl(chapter)}
+  class="group flex items-start gap-3 rounded-3xl border-2 border-slate-200 bg-white p-4 shadow-[0_16px_40px_-32px_rgba(2,132,199,0.4)] transition hover:-translate-y-0.5 hover:border-sky-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 sm:gap-4 sm:p-5"
+>
+  <span
+    class="grid h-13 w-13 shrink-0 place-items-center rounded-2xl bg-sky-50 pt-0.5 font-display text-2xl font-extrabold text-sky-800 sm:h-14 sm:w-14"
+  >
+    {data.number}
+  </span>
+
+  <div class="min-w-0 flex-1">
+    {
+      showSubject && (
+        <p class="mb-0.5 text-xs font-extrabold text-slate-500">
+          {subject.name} • Kelas {data.grade}
+        </p>
+      )
+    }
+    <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">
+      Bab {data.number}
+    </p>
+    <h3 class="mt-0.5 font-display text-lg font-extrabold leading-snug text-slate-900 sm:text-xl">
+      {data.title}
+    </h3>
+    <p class="mt-1 line-clamp-2 text-sm font-semibold leading-relaxed text-slate-500">
+      {data.description}
+    </p>
+    {meta && <p class="mt-2.5 text-xs font-bold text-slate-500">{meta}</p>}
+  </div>
+
+  <span
+    class="mt-1 grid h-10 w-10 shrink-0 place-items-center rounded-full bg-slate-50 text-slate-500 transition group-hover:bg-sky-700 group-hover:text-white"
+  >
+    <Icon name="chevron-right" class="h-5 w-5" />
+  </span>
+</a>

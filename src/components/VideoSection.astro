@@ -1,0 +1,820 @@
+---
+import Icon from './Icon.astro';
+
+interface VideoItem {
+  youtubeId: string;
+  title: string;
+  source?: string;
+}
+
+interface Props {
+  youtubeId: string | null;
+  title?: string;
+  videos?: VideoItem[];
+}
+
+const { youtubeId, title = 'Video pembelajaran', videos = [] } = Astro.props;
+
+const videoList: (VideoItem & { embedSrc: string })[] = [];
+const seenIds = new Set<string>();
+
+for (const item of videos) {
+  if (!item.youtubeId || seenIds.has(item.youtubeId)) continue;
+  seenIds.add(item.youtubeId);
+  videoList.push({
+    ...item,
+    embedSrc: `https://www.youtube-nocookie.com/embed/${item.youtubeId}?rel=0&modestbranding=1&playsinline=1`,
+  });
+}
+
+if (youtubeId && !seenIds.has(youtubeId)) {
+  seenIds.add(youtubeId);
+  videoList.unshift({
+    youtubeId,
+    title,
+    embedSrc: `https://www.youtube-nocookie.com/embed/${youtubeId}?rel=0&modestbranding=1&playsinline=1`,
+  });
+}
+---
+
+<section id="video" class="card scroll-mt-24 p-5 sm:p-7">
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-3">
+      <span class="grid h-11 w-11 place-items-center rounded-2xl bg-sky-100 text-sky-700">
+        <Icon name="video" class="h-6 w-6" />
+      </span>
+      <div>
+        <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">Tonton</p>
+        <h2 class="font-display text-xl font-extrabold text-slate-900 sm:text-2xl">Video</h2>
+      </div>
+    </div>
+    {
+      videoList.length === 0 ? (
+        <span class="chip border border-slate-200 bg-slate-100 text-slate-500">BELUM DIISI</span>
+      ) : (
+        videoList.length > 1 && (
+          <span class="chip border border-sky-100 bg-sky-50 text-sky-800">
+            {videoList.length} video
+          </span>
+        )
+      )
+    }
+  </div>
+
+  {
+    videoList.length > 0 ? (
+      <div class="mt-4 space-y-6">
+        {videoList.map((videoItem, index) => (
+          <div>
+            {videoList.length > 1 && (
+              <div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+                <h3 class="font-display text-base font-extrabold text-slate-800 sm:text-lg">
+                  {index + 1}. {videoItem.title}
+                </h3>
+                {videoItem.source && (
+                  <span class="chip border border-sky-100 bg-sky-50 text-sky-800">
+                    {videoItem.source}
+                  </span>
+                )}
+              </div>
+            )}
+            <div
+              class="flex flex-col overflow-hidden rounded-2xl border-2 border-sky-100 bg-sky-950"
+              data-video-player
+              data-video-src={videoItem.embedSrc}
+              data-video-title={videoItem.title}
+            >
+              <div class="relative aspect-video w-full overflow-hidden bg-sky-950" data-video-stage>
+                <div
+                  class="flex h-full flex-col items-center justify-center gap-4 bg-[radial-gradient(circle_at_50%_20%,#0c4a6e_0%,#082f49_70%)] px-6 text-center"
+                  data-video-poster
+                >
+                  <div>
+                    <p class="font-display text-xl font-extrabold text-white">
+                      {videoList.length > 1 ? videoItem.title : 'Tonton video bab ini'}
+                    </p>
+                    <p class="mt-1 text-sm font-semibold text-sky-200">
+                      Videonya dimuat hanya saat kamu klik.
+                    </p>
+                  </div>
+                  <button
+                    type="button"
+                    data-video-load
+                    class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-amber-400 px-6 py-2.5 font-display text-base font-bold text-amber-950 shadow-[0_5px_0_0_#b45309] transition hover:bg-amber-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-200 active:translate-y-[2px] active:shadow-none"
+                  >
+                    <Icon name="play" class="h-5 w-5" />
+                    Putar video
+                  </button>
+                </div>
+
+                <div
+                  data-video-shield
+                  hidden
+                  aria-hidden="true"
+                  class="absolute inset-0 z-10 cursor-pointer"
+                />
+
+                <div
+                  data-video-loading
+                  hidden
+                  class="absolute inset-0 z-20 grid place-items-center bg-sky-950 px-6 text-center"
+                >
+                  <p class="animate-pulse font-display text-base font-extrabold text-sky-100">
+                    Memuat video...
+                  </p>
+                </div>
+
+                <div
+                  data-video-overlay
+                  hidden
+                  role="group"
+                  aria-labelledby={`video-overlay-title-${index}`}
+                  class="absolute inset-0 z-30 flex flex-col items-center justify-center gap-2 bg-[radial-gradient(circle_at_50%_15%,#0c4a6e_0%,#082f49_75%)] px-3 py-2 text-center sm:gap-4 sm:px-8 sm:py-4"
+                >
+                  <span
+                    data-video-overlay-icon-ended
+                    hidden
+                    class="hidden h-16 w-16 place-items-center rounded-full bg-white/95 text-sky-700 shadow-[0_10px_30px_-10px_rgba(255,255,255,0.5)] sm:grid"
+                  >
+                    <Icon name="trophy" class="h-8 w-8" />
+                  </span>
+                  <div>
+                    <p
+                      id={`video-overlay-title-${index}`}
+                      data-video-overlay-title
+                      class="font-display text-xl font-extrabold text-white sm:text-2xl"
+                    >
+                      Video dijeda
+                    </p>
+                    <p
+                      data-video-overlay-text
+                      class="mx-auto mt-1 hidden max-w-sm text-sm font-semibold leading-relaxed text-sky-200 sm:block"
+                    >
+                      Videonya berhenti sebentar. Mau lanjut menonton atau mengulang?
+                    </p>
+                  </div>
+                  <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5">
+                    <button
+                      type="button"
+                      data-video-continue
+                      class="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-2xl bg-amber-400 px-3 py-2 font-display text-sm font-bold text-amber-950 shadow-[0_4px_0_0_#b45309] transition hover:bg-amber-300 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-amber-200 active:translate-y-[2px] active:shadow-none sm:min-h-12 sm:gap-2 sm:px-5 sm:py-2.5 sm:text-base"
+                    >
+                      <Icon name="arrow-right" class="hidden h-5 w-5 sm:block" />
+                      Lanjut
+                    </button>
+                    <button
+                      type="button"
+                      data-video-replay
+                      class="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-2xl border-2 border-sky-200 bg-white px-3 py-2 font-display text-sm font-bold text-sky-800 transition hover:bg-sky-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:translate-y-[2px] sm:min-h-12 sm:gap-2 sm:px-5 sm:py-2.5 sm:text-base"
+                    >
+                      <Icon name="refresh" class="hidden h-5 w-5 sm:block" />
+                      Ulangi
+                    </button>
+                    <a
+                      href="#latihan"
+                      data-video-quiz
+                      class="inline-flex min-h-11 items-center justify-center gap-1.5 rounded-2xl border-2 border-white/30 bg-white/10 px-3 py-2 font-display text-sm font-bold text-white transition hover:bg-white/20 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:translate-y-[2px] sm:min-h-12 sm:gap-2 sm:px-5 sm:py-2.5 sm:text-base"
+                    >
+                      <Icon name="quiz" class="hidden h-5 w-5 sm:block" />
+                      Latihan soal
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                data-video-controls
+                hidden
+                class="relative flex shrink-0 flex-wrap items-center gap-2 border-t border-sky-900 bg-sky-950 px-3 py-2.5 text-white sm:flex-nowrap sm:gap-3 sm:px-4"
+              >
+                <button
+                  type="button"
+                  data-video-toggle
+                  aria-label="Jeda video"
+                  class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-amber-400 text-amber-950 transition hover:bg-amber-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-200 active:scale-95"
+                >
+                  <svg data-icon-pause viewBox="0 0 24 24" class="h-5 w-5 fill-current" aria-hidden="true">
+                    <rect x="6" y="5" width="4" height="14" rx="1" />
+                    <rect x="14" y="5" width="4" height="14" rx="1" />
+                  </svg>
+                  <svg data-icon-play viewBox="0 0 24 24" class="hidden h-5 w-5 fill-current" aria-hidden="true">
+                    <path d="M8 5.5v13a1 1 0 0 0 1.5.9l10.5-6.5a1 1 0 0 0 0-1.8L9.5 4.6A1 1 0 0 0 8 5.5Z" />
+                  </svg>
+                </button>
+
+                <input
+                  type="range"
+                  min="0"
+                  max="1000"
+                  value="0"
+                  aria-label="Posisi video"
+                  data-video-seek
+                  class="h-2 min-w-24 flex-1 cursor-pointer accent-amber-400"
+                />
+
+                <span
+                  data-video-time
+                  class="shrink-0 font-mono text-xs font-bold tabular-nums text-sky-100 sm:text-sm"
+                >
+                  0:00 / 0:00
+                </span>
+
+                <button
+                  type="button"
+                  data-video-mute
+                  aria-label="Bisukan suara"
+                  class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-sky-900 text-sky-100 transition hover:bg-sky-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 active:scale-95"
+                >
+                  <svg data-icon-vol-on viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                    <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                  </svg>
+                  <svg data-icon-vol-off viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden h-5 w-5" aria-hidden="true">
+                    <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                    <line x1="22" y1="9" x2="16" y2="15" />
+                    <line x1="16" y1="9" x2="22" y2="15" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  data-video-settings-btn
+                  aria-label="Pengaturan kecepatan video"
+                  aria-expanded="false"
+                  class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-sky-900 text-sky-100 transition hover:bg-sky-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 active:scale-95"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3" />
+                    <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+                  </svg>
+                </button>
+
+                <button
+                  type="button"
+                  data-video-fullscreen
+                  aria-label="Layar penuh"
+                  class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-sky-900 text-sky-100 transition hover:bg-sky-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300 active:scale-95"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                    <path d="M8 3H5a2 2 0 0 0-2 2v3" />
+                    <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+                    <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+                    <path d="M16 21h3a2 2 0 0 0 2-2v-3" />
+                  </svg>
+                </button>
+
+                <div
+                  data-video-settings-menu
+                  hidden
+                  role="dialog"
+                  aria-label="Pengaturan kecepatan video"
+                  class="absolute bottom-full right-3 z-40 mb-2 w-60 rounded-2xl border border-sky-800 bg-sky-950/95 p-3 text-left shadow-xl backdrop-blur"
+                >
+                  <div>
+                    <p class="text-[11px] font-extrabold uppercase tracking-wider text-sky-300">
+                      Kecepatan putar
+                    </p>
+                    <div class="mt-1.5 flex flex-wrap gap-1.5" data-video-speed-list>
+                      {[
+                        { value: '0.5', label: '0.5x' },
+                        { value: '0.75', label: '0.75x' },
+                        { value: '1', label: 'Normal' },
+                        { value: '1.25', label: '1.25x' },
+                        { value: '1.5', label: '1.5x' },
+                        { value: '2', label: '2x' },
+                      ].map((s) => (
+                        <button
+                          type="button"
+                          data-video-speed={s.value}
+                          class:list={[
+                            'rounded-lg px-2.5 py-1 text-xs font-bold transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-200',
+                            s.value === '1'
+                              ? 'bg-amber-400 text-amber-950'
+                              : 'bg-sky-900 text-sky-100 hover:bg-sky-800',
+                          ]}
+                        >
+                          {s.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    ) : (
+      <div class="mt-4 flex flex-col items-center justify-center rounded-2xl border-2 border-dashed border-slate-300 bg-slate-50 px-6 py-10 text-center">
+        <span class="grid h-16 w-16 place-items-center rounded-3xl bg-white text-slate-400 shadow-sm">
+          <Icon name="video" class="h-8 w-8" />
+        </span>
+        <p class="mt-4 font-display text-lg font-extrabold text-slate-700">
+          Video belum diisi
+        </p>
+        <p class="mt-1 max-w-sm text-sm font-semibold leading-relaxed text-slate-500">
+          Videonya sedang disiapkan. Sementara itu, kamu bisa membaca rangkuman dan mencoba latihan soal.
+        </p>
+      </div>
+    )
+  }
+</section>
+
+<style>
+  [data-video-player]:fullscreen {
+    border-radius: 0;
+    border-width: 0;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  [data-video-player]:fullscreen [data-video-stage] {
+    flex: 1 1 0%;
+    min-height: 0;
+    aspect-ratio: auto;
+  }
+</style>
+
+<script>
+  interface YouTubePlayer {
+    playVideo: () => void;
+    pauseVideo: () => void;
+    seekTo: (seconds: number, allowSeekAhead: boolean) => void;
+    getCurrentTime: () => number;
+    getDuration: () => number;
+    mute: () => void;
+    unMute: () => void;
+    isMuted: () => boolean;
+    setPlaybackRate: (suggestedRate: number) => void;
+  }
+
+  interface YouTubePlayerEvent {
+    data: number;
+  }
+
+  interface YouTubeNamespace {
+    Player: new (
+      element: HTMLIFrameElement,
+      options: {
+        events?: {
+          onReady?: () => void;
+          onStateChange?: (event: YouTubePlayerEvent) => void;
+        };
+      },
+    ) => YouTubePlayer;
+  }
+
+  interface YouTubeWindow extends Window {
+    YT?: YouTubeNamespace;
+    onYouTubeIframeAPIReady?: () => void;
+  }
+
+  type OverlayState = 'paused' | 'ended';
+
+  let apiPromise: Promise<YouTubeNamespace | null> | null = null;
+
+  const loadYouTubeApi = (): Promise<YouTubeNamespace | null> => {
+    const youtubeWindow = window as YouTubeWindow;
+    if (youtubeWindow.YT?.Player) return Promise.resolve(youtubeWindow.YT);
+    if (apiPromise) return apiPromise;
+
+    apiPromise = new Promise((resolve) => {
+      const previousReady = youtubeWindow.onYouTubeIframeAPIReady;
+      youtubeWindow.onYouTubeIframeAPIReady = () => {
+        previousReady?.();
+        resolve(youtubeWindow.YT ?? null);
+      };
+
+      const existing = document.querySelector<HTMLScriptElement>(
+        'script[src="https://www.youtube.com/iframe_api"]',
+      );
+
+      if (existing) {
+        window.setTimeout(() => resolve(youtubeWindow.YT ?? null), 4000);
+        return;
+      }
+
+      const script = document.createElement('script');
+      script.src = 'https://www.youtube.com/iframe_api';
+      script.async = true;
+      script.addEventListener(
+        'error',
+        () => resolve(null),
+        { once: true },
+      );
+      document.head.appendChild(script);
+    });
+
+    return apiPromise;
+  };
+
+  const buildEmbedUrl = (source: string): string => {
+    const url = new URL(source, window.location.href);
+    url.searchParams.set('enablejsapi', '1');
+    url.searchParams.set('autoplay', '1');
+    url.searchParams.set('controls', '0');
+    url.searchParams.set('disablekb', '1');
+    url.searchParams.set('iv_load_policy', '3');
+    url.searchParams.set('fs', '0');
+    url.searchParams.set('origin', window.location.origin);
+    return url.toString();
+  };
+
+  const formatTime = (seconds: number): string => {
+    if (!Number.isFinite(seconds) || seconds < 0) return '0:00';
+    const total = Math.floor(seconds);
+    const mins = Math.floor(total / 60);
+    const secs = total % 60;
+    return `${mins}:${secs.toString().padStart(2, '0')}`;
+  };
+
+  document.querySelectorAll<HTMLElement>('[data-video-player]').forEach((player, playerIndex) => {
+    const stage = player.querySelector<HTMLElement>('[data-video-stage]');
+    const loadButton = player.querySelector<HTMLButtonElement>('[data-video-load]');
+    const poster = player.querySelector<HTMLElement>('[data-video-poster]');
+    const shield = player.querySelector<HTMLElement>('[data-video-shield]');
+    const loading = player.querySelector<HTMLElement>('[data-video-loading]');
+    const overlay = player.querySelector<HTMLElement>('[data-video-overlay]');
+    const overlayTitle = player.querySelector<HTMLElement>('[data-video-overlay-title]');
+    const overlayText = player.querySelector<HTMLElement>('[data-video-overlay-text]');
+    const endedIcon = player.querySelector<HTMLElement>('[data-video-overlay-icon-ended]');
+    const continueButton = player.querySelector<HTMLButtonElement>('[data-video-continue]');
+    const replayButton = player.querySelector<HTMLButtonElement>('[data-video-replay]');
+    const controlsBar = player.querySelector<HTMLElement>('[data-video-controls]');
+    const toggleButton = player.querySelector<HTMLButtonElement>('[data-video-toggle]');
+    const pauseIcon = player.querySelector<SVGElement>('[data-icon-pause]');
+    const playIcon = player.querySelector<SVGElement>('[data-icon-play]');
+    const seekInput = player.querySelector<HTMLInputElement>('[data-video-seek]');
+    const timeLabel = player.querySelector<HTMLElement>('[data-video-time]');
+    const muteButton = player.querySelector<HTMLButtonElement>('[data-video-mute]');
+    const volOnIcon = player.querySelector<SVGElement>('[data-icon-vol-on]');
+    const volOffIcon = player.querySelector<SVGElement>('[data-icon-vol-off]');
+    const settingsButton = player.querySelector<HTMLButtonElement>('[data-video-settings-btn]');
+    const settingsMenu = player.querySelector<HTMLElement>('[data-video-settings-menu]');
+    const speedButtons = player.querySelectorAll<HTMLButtonElement>('[data-video-speed]');
+    const fullscreenButton = player.querySelector<HTMLButtonElement>('[data-video-fullscreen]');
+    const source = player.dataset.videoSrc;
+
+    if (
+      !stage ||
+      !loadButton ||
+      !poster ||
+      !shield ||
+      !loading ||
+      !overlay ||
+      !overlayTitle ||
+      !overlayText ||
+      !endedIcon ||
+      !continueButton ||
+      !replayButton ||
+      !controlsBar ||
+      !toggleButton ||
+      !pauseIcon ||
+      !playIcon ||
+      !seekInput ||
+      !timeLabel ||
+      !muteButton ||
+      !volOnIcon ||
+      !volOffIcon ||
+      !settingsButton ||
+      !settingsMenu ||
+      !fullscreenButton ||
+      !source
+    ) {
+      return;
+    }
+
+    let iframe: HTMLIFrameElement | null = null;
+    let youtubePlayer: YouTubePlayer | null = null;
+    let isPlayerReady = false;
+    let overlayState: OverlayState | null = null;
+    let isPlaying = false;
+    let isMuted = false;
+    let isSeeking = false;
+    let knownDuration = 0;
+    let progressTimer: number | null = null;
+
+    const sendCommand = (func: string, args: unknown[] = []): void => {
+      if (youtubePlayer && isPlayerReady) {
+        if (func === 'playVideo' && typeof youtubePlayer.playVideo === 'function') {
+          youtubePlayer.playVideo();
+          return;
+        }
+        if (func === 'pauseVideo' && typeof youtubePlayer.pauseVideo === 'function') {
+          youtubePlayer.pauseVideo();
+          return;
+        }
+        if (func === 'seekTo' && typeof youtubePlayer.seekTo === 'function') {
+          youtubePlayer.seekTo(Number(args[0] ?? 0), Boolean(args[1]));
+          return;
+        }
+        if (func === 'mute' && typeof youtubePlayer.mute === 'function') {
+          youtubePlayer.mute();
+          return;
+        }
+        if (func === 'unMute' && typeof youtubePlayer.unMute === 'function') {
+          youtubePlayer.unMute();
+          return;
+        }
+        if (func === 'setPlaybackRate' && typeof youtubePlayer.setPlaybackRate === 'function') {
+          youtubePlayer.setPlaybackRate(Number(args[0] ?? 1));
+          return;
+        }
+      }
+
+      iframe?.contentWindow?.postMessage(
+        JSON.stringify({ event: 'command', func, args }),
+        '*',
+      );
+    };
+
+    const updateToggleIcon = (playing: boolean): void => {
+      isPlaying = playing;
+      pauseIcon.classList.toggle('hidden', !playing);
+      playIcon.classList.toggle('hidden', playing);
+      toggleButton.setAttribute('aria-label', playing ? 'Jeda video' : 'Putar video');
+    };
+
+    const updateMuteIcon = (muted: boolean): void => {
+      isMuted = muted;
+      volOnIcon.classList.toggle('hidden', muted);
+      volOffIcon.classList.toggle('hidden', !muted);
+      muteButton.setAttribute('aria-label', muted ? 'Nyalakan suara' : 'Bisukan suara');
+    };
+
+    const updateProgressUi = (current: number, duration: number): void => {
+      if (duration > 0) knownDuration = duration;
+      const total = knownDuration;
+      timeLabel.textContent = `${formatTime(current)} / ${formatTime(total)}`;
+      if (!isSeeking && total > 0) {
+        seekInput.value = String(Math.round((current / total) * 1000));
+      }
+    };
+
+    const stopProgressLoop = (): void => {
+      if (progressTimer !== null) {
+        window.clearInterval(progressTimer);
+        progressTimer = null;
+      }
+    };
+
+    const startProgressLoop = (): void => {
+      stopProgressLoop();
+      progressTimer = window.setInterval(() => {
+        if (!youtubePlayer || typeof youtubePlayer.getCurrentTime !== 'function') return;
+        const current = youtubePlayer.getCurrentTime();
+        const duration = youtubePlayer.getDuration();
+        updateProgressUi(current, duration);
+      }, 250);
+    };
+
+    const hideOverlay = (): void => {
+      overlay.hidden = true;
+      overlayState = null;
+      if (iframe) {
+        iframe.removeAttribute('inert');
+        iframe.removeAttribute('aria-hidden');
+      }
+    };
+
+    const showOverlay = (state: OverlayState): void => {
+      if (!iframe) return;
+
+      overlayState = state;
+      const isEnded = state === 'ended';
+
+      overlayTitle.textContent = isEnded ? 'Video selesai' : 'Video dijeda';
+      overlayText.textContent = isEnded
+        ? 'Kamu sudah menonton sampai habis. Lanjut belajar atau ulangi videonya, ya.'
+        : 'Videonya berhenti sebentar. Mau lanjut menonton atau mengulang?';
+      endedIcon.hidden = !isEnded;
+
+      overlay.hidden = false;
+      iframe.setAttribute('inert', '');
+      iframe.setAttribute('aria-hidden', 'true');
+      continueButton.focus({ preventScroll: true });
+    };
+
+    const handleState = (state: number): void => {
+      if (state === 0) {
+        updateToggleIcon(false);
+        stopProgressLoop();
+        showOverlay('ended');
+      } else if (state === 2) {
+        updateToggleIcon(false);
+        stopProgressLoop();
+        showOverlay('paused');
+      } else if (state === 1) {
+        updateToggleIcon(true);
+        hideOverlay();
+        startProgressLoop();
+      }
+    };
+
+    window.addEventListener('message', (event) => {
+      if (!iframe || event.source !== iframe.contentWindow) return;
+      if (!/^https:\/\/(www\.)?(youtube\.com|youtube-nocookie\.com)$/.test(event.origin)) {
+        return;
+      }
+
+      let payload: unknown = event.data;
+      if (typeof payload === 'string') {
+        try {
+          payload = JSON.parse(payload);
+        } catch {
+          return;
+        }
+      }
+
+      if (!payload || typeof payload !== 'object') return;
+      const record = payload as Record<string, unknown>;
+
+      if (record.event === 'onStateChange' && typeof record.info === 'number') {
+        handleState(record.info);
+      }
+
+      if (record.event === 'infoDelivery' && record.info && typeof record.info === 'object') {
+        const info = record.info as Record<string, unknown>;
+        if (typeof info.playerState === 'number') {
+          handleState(info.playerState);
+        }
+        if (typeof info.currentTime === 'number' || typeof info.duration === 'number') {
+          const curr = typeof info.currentTime === 'number' ? info.currentTime : 0;
+          const dur = typeof info.duration === 'number' ? info.duration : knownDuration;
+          updateProgressUi(curr, dur);
+        }
+      }
+    });
+
+    shield.addEventListener('click', () => {
+      if (isPlaying) {
+        sendCommand('pauseVideo');
+      } else {
+        hideOverlay();
+        sendCommand('playVideo');
+      }
+    });
+
+    toggleButton.addEventListener('click', () => {
+      if (isPlaying) {
+        sendCommand('pauseVideo');
+      } else {
+        hideOverlay();
+        sendCommand('playVideo');
+      }
+    });
+
+    seekInput.addEventListener('input', () => {
+      isSeeking = true;
+      if (knownDuration > 0) {
+        const target = (Number(seekInput.value) / 1000) * knownDuration;
+        timeLabel.textContent = `${formatTime(target)} / ${formatTime(knownDuration)}`;
+      }
+    });
+
+    seekInput.addEventListener('change', () => {
+      isSeeking = false;
+      if (knownDuration > 0) {
+        const target = (Number(seekInput.value) / 1000) * knownDuration;
+        hideOverlay();
+        sendCommand('seekTo', [target, true]);
+        sendCommand('playVideo');
+      }
+    });
+
+    muteButton.addEventListener('click', () => {
+      if (isMuted) {
+        sendCommand('unMute');
+        updateMuteIcon(false);
+      } else {
+        sendCommand('mute');
+        updateMuteIcon(true);
+      }
+    });
+
+    fullscreenButton.addEventListener('click', () => {
+      if (document.fullscreenElement === player) {
+        void document.exitFullscreen();
+      } else {
+        void player.requestFullscreen?.();
+      }
+    });
+
+    const closeSettingsMenu = (): void => {
+      settingsMenu.hidden = true;
+      settingsButton.setAttribute('aria-expanded', 'false');
+    };
+
+    const setActiveChip = (buttons: NodeListOf<HTMLButtonElement>, activeBtn: HTMLButtonElement): void => {
+      buttons.forEach((btn) => {
+        const isActive = btn === activeBtn;
+        btn.classList.toggle('bg-amber-400', isActive);
+        btn.classList.toggle('text-amber-950', isActive);
+        btn.classList.toggle('bg-sky-900', !isActive);
+        btn.classList.toggle('text-sky-100', !isActive);
+        btn.classList.toggle('hover:bg-sky-800', !isActive);
+      });
+    };
+
+    settingsButton.addEventListener('click', (event) => {
+      event.stopPropagation();
+      const willOpen = settingsMenu.hidden;
+      settingsMenu.hidden = !willOpen;
+      settingsButton.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
+    });
+
+    settingsMenu.addEventListener('click', (event) => {
+      event.stopPropagation();
+    });
+
+    document.addEventListener('click', () => {
+      if (!settingsMenu.hidden) closeSettingsMenu();
+    });
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !settingsMenu.hidden) closeSettingsMenu();
+    });
+
+    speedButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const rate = Number(btn.dataset.videoSpeed ?? '1');
+        setActiveChip(speedButtons, btn);
+        sendCommand('setPlaybackRate', [rate]);
+        closeSettingsMenu();
+      });
+    });
+
+    continueButton.addEventListener('click', () => {
+      if (overlayState === 'ended') {
+        window.location.hash = 'rangkuman';
+        return;
+      }
+
+      hideOverlay();
+      sendCommand('playVideo');
+    });
+
+    replayButton.addEventListener('click', () => {
+      hideOverlay();
+      sendCommand('seekTo', [0, true]);
+      sendCommand('playVideo');
+    });
+
+    loadButton.addEventListener('click', () => {
+      if (iframe) return;
+
+      loadButton.disabled = true;
+      loading.hidden = false;
+
+      const frame = document.createElement('iframe');
+      frame.id = `youtube-video-${playerIndex}`;
+      frame.title = player.dataset.videoTitle ?? 'Video pembelajaran';
+      frame.className = 'pointer-events-none absolute inset-0 h-full w-full';
+      frame.setAttribute(
+        'sandbox',
+        'allow-scripts allow-same-origin allow-presentation',
+      );
+      frame.setAttribute(
+        'allow',
+        'autoplay; encrypted-media; picture-in-picture; fullscreen',
+      );
+      frame.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+      frame.setAttribute('allowfullscreen', '');
+
+      const frameReady = new Promise<void>((resolve) => {
+        frame.addEventListener('load', () => resolve(), { once: true });
+      });
+
+      frame.addEventListener(
+        'load',
+        () => {
+          loading.hidden = true;
+        },
+        { once: true },
+      );
+      window.setTimeout(() => {
+        loading.hidden = true;
+      }, 12000);
+
+      iframe = frame;
+      stage.insertBefore(frame, shield);
+      poster.remove();
+      shield.hidden = false;
+      controlsBar.hidden = false;
+      frame.src = buildEmbedUrl(source);
+
+      void Promise.all([loadYouTubeApi(), frameReady]).then(([api]) => {
+        if (!api || !iframe) return;
+        youtubePlayer = new api.Player(iframe, {
+          events: {
+            onReady: () => {
+              isPlayerReady = true;
+            },
+            onStateChange: (event) => handleState(event.data),
+          },
+        });
+      });
+    });
+  });
+</script>

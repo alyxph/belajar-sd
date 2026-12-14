@@ -1,0 +1,116 @@
+{
+  "grade": 3,
+  "subjectId": "matematika",
+  "slug": "bab-1",
+  "number": 1,
+  "title": "Mengenal Bilangan sampai 1.000",
+  "description": "Membaca, menulis, menentukan nilai tempat, membandingkan, dan mengurutkan bilangan cacah sampai 1.000.",
+  "video": {
+    "youtubeId": "Q56f0dWsbkI",
+    "title": "Bilangan Cacah sampai 1000 (Hal. 01–14)"
+  },
+  "videos": [
+    { "youtubeId": "Q56f0dWsbkI", "title": "Bilangan Cacah sampai 1000 (Hal. 01–14)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "UBvUV9pIwxU", "title": "Latihan Soal & Kunci Jawaban (Hal. 15–18)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "e6HyBtN4XaI", "title": "Nilai Tempat Bilangan Cacah (Hal. 18–21)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "h_pG5m0EEx8", "title": "Latihan Soal & Pembahasan (Hal. 22–24)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "iTrdH5NT8ns", "title": "Membandingkan Bilangan Cacah (Hal. 24–31)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "URkXc0s0svc", "title": "Latihan Soal & Pembahasan (Hal. 32–34)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas III (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_III.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bilangan cacah sampai 1.000 terdiri dari angka ratusan, puluhan, dan satuan. Setiap tempat angka memiliki nilai yang berbeda."
+    },
+    {
+      "type": "example",
+      "title": "Contoh nilai tempat",
+      "text": "Pada bilangan 345: angka 3 menempati ratusan (300), angka 4 menempati puluhan (40), dan angka 5 menempati satuan (5)."
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bandingkan angka ratusan terlebih dahulu.",
+        "Jika ratusannya sama, bandingkan angka puluhan.",
+        "Jika puluhannya juga sama, bandingkan angka satuan."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "k3b1-q1",
+      "question": "Bilangan \"empat ratus dua puluh tujuh\" ditulis dengan angka...",
+      "options": ["427", "472", "247"],
+      "correctIndex": 0,
+      "explanation": "Empat ratus (400), dua puluh (20), dan tujuh (7) ditulis 427."
+    },
+    {
+      "id": "k3b1-q2",
+      "question": "Pada bilangan 683, angka 8 menempati nilai tempat...",
+      "options": ["Ratusan", "Puluhan", "Satuan"],
+      "correctIndex": 1,
+      "explanation": "Angka 6 adalah ratusan, angka 8 adalah puluhan (80), dan angka 3 adalah satuan."
+    },
+    {
+      "id": "k3b1-q3",
+      "question": "Manakah bilangan yang lebih besar: 549 atau 594?",
+      "options": ["549", "594", "Sama besar"],
+      "correctIndex": 1,
+      "explanation": "Ratusannya sama (5), tetapi puluhannya 9 lebih besar daripada 4, jadi 594 lebih besar."
+    },
+    {
+      "id": "k3b1-q4",
+      "question": "Urutan bilangan dari yang terkecil: 312, 298, 305 adalah...",
+      "options": ["298, 305, 312", "305, 298, 312", "312, 305, 298"],
+      "correctIndex": 0,
+      "explanation": "298 paling kecil, diikuti 305, lalu 312."
+    },
+    {
+      "id": "k3b1-q5",
+      "question": "7 ratusan + 0 puluhan + 9 satuan sama dengan...",
+      "options": ["79", "709", "790"],
+      "correctIndex": 1,
+      "explanation": "700 + 0 + 9 = 709."
+    },
+    {
+      "id": "k3b1-q6",
+      "question": "Nilai angka 5 pada bilangan 752 adalah...",
+      "options": ["5", "50", "500"],
+      "correctIndex": 1,
+      "explanation": "Pada 752, angka 7 adalah ratusan (700), angka 5 adalah puluhan (50), dan angka 2 adalah satuan (2)."
+    },
+    {
+      "id": "k3b1-q7",
+      "question": "Bilangan yang tepat setelah 499 adalah...",
+      "options": ["498", "500", "501"],
+      "correctIndex": 1,
+      "explanation": "Setelah 499, bilangan berikutnya adalah 500."
+    },
+    {
+      "id": "k3b1-q8",
+      "question": "Bentuk panjang dari bilangan 604 adalah...",
+      "options": ["600 + 4", "60 + 4", "600 + 40"],
+      "correctIndex": 0,
+      "explanation": "604 terdiri dari 6 ratusan, 0 puluhan, dan 4 satuan, sehingga 604 = 600 + 4."
+    },
+    {
+      "id": "k3b1-q9",
+      "question": "Urutan bilangan dari yang terbesar adalah...",
+      "options": ["670, 706, 760", "760, 706, 670", "706, 760, 670"],
+      "correctIndex": 1,
+      "explanation": "760 paling besar, lalu 706, lalu 670. Jadi urutannya 760, 706, 670."
+    },
+    {
+      "id": "k3b1-q10",
+      "question": "Bilangan 399 lebih kecil daripada...",
+      "options": ["390", "398", "400"],
+      "correctIndex": 2,
+      "explanation": "399 berada tepat sebelum 400, jadi 399 lebih kecil daripada 400."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", "Nunito", ui-rounded, "Segoe UI", system-ui, sans-serif;
+  --font-body: "Nunito", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply min-h-screen bg-sky-50 font-body text-slate-800 antialiased;
+  }
+
+  ::selection {
+    background-color: #bae6fd;
+    color: #0c4a6e;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    ::before,
+    ::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-sky-700 px-5 py-2.5 font-display text-base font-bold text-white shadow-[0_5px_0_0_#0c4a6e] transition hover:bg-sky-800 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:translate-y-[2px] active:shadow-none;
+  }
+
+  .btn-ghost {
+    @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border-2 border-sky-200 bg-white px-5 py-2.5 font-display text-base font-bold text-sky-800 transition hover:bg-sky-50 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-300 active:translate-y-[2px];
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-extrabold;
+  }
+
+  .card {
+    @apply rounded-[1.75rem] border-2 border-sky-100 bg-white shadow-[0_18px_44px_-30px_rgba(2,132,199,0.35)];
+  }
+
+  .link-soft {
+    @apply inline-flex min-h-10 items-center gap-1.5 rounded-xl px-2 text-sm font-bold text-slate-600 transition hover:bg-white hover:text-sky-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky-300;
+  }
+}
+
+.is-last {
+  box-shadow: 0 0 0 4px #7dd3fc;
+}

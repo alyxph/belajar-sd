@@ -1,0 +1,126 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Icon from '@/components/Icon.astro';
+import Mascot from '@/components/Mascot.astro';
+import ChapterCard from '@/components/ChapterCard.astro';
+import BookSection from '@/components/BookSection.astro';
+import {
+  GRADES,
+  SUBJECTS,
+  getGrade,
+  type GradeNumber,
+  type SubjectId,
+} from '@/data/curriculum';
+import { chaptersFor } from '@/data/lessons';
+
+export function getStaticPaths() {
+  return GRADES.flatMap((grade) =>
+    grade.subjects.map((subjectId) => ({
+      params: { grade: String(grade.grade), subject: subjectId },
+    })),
+  );
+}
+
+const grade = Number(Astro.params.grade) as GradeNumber;
+const subjectId = Astro.params.subject as SubjectId;
+const subject = SUBJECTS[subjectId];
+const gradeInfo = getGrade(grade);
+const chapters = await chaptersFor(grade, subjectId);
+const subjectBook = chapters.find((chapter) => chapter.data.book.pdfPath)?.data.book;
+---
+
+<BaseLayout
+  title={`${subject.name} Kelas ${grade} - Belajar Yuk!`}
+  description={`Daftar bab ${subject.name} Kelas ${grade}.`}
+>
+  <a href={`/kelas/${grade}`} class="link-soft -ml-2">
+    <Icon name="arrow-left" class="h-4 w-4" />
+    Kelas {grade}
+  </a>
+
+  <section class="relative mt-3 overflow-hidden rounded-[2rem] border-2 border-sky-200 bg-sky-50 p-6 sm:p-8">
+    <div
+      class="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-white/60"
+      aria-hidden="true"
+    >
+    </div>
+    <div class="relative flex flex-col gap-5 sm:flex-row sm:items-center">
+      <span class="grid h-20 w-20 shrink-0 place-items-center rounded-[1.75rem] bg-sky-100 text-sky-800 shadow-sm">
+        <Icon name={subject.icon} class="h-10 w-10" />
+      </span>
+      <div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="chip bg-white/80 text-slate-700">Kelas {grade}</span>
+          <span class="chip bg-sky-100 text-sky-800">
+            {chapters.length > 0 ? `${chapters.length} bab` : 'Belum ada bab'}
+          </span>
+        </div>
+        <h1 class="mt-2.5 font-display text-3xl font-extrabold tracking-tight text-sky-950 sm:text-4xl">
+          {subject.name}
+        </h1>
+        <p class="mt-1.5 max-w-xl text-sm font-semibold leading-relaxed text-slate-600 sm:text-base">
+          {subject.description}
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {
+    subjectBook?.pdfPath && (
+      <div class="mt-6">
+        <BookSection
+          title={subjectBook.title}
+          pdfPath={subjectBook.pdfPath}
+          source={subjectBook.source}
+        />
+      </div>
+    )
+  }
+
+  {
+    chapters.length > 0 ? (
+      <section class="mt-7" aria-labelledby="daftar-bab">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <p class="text-[11px] font-extrabold uppercase tracking-widest text-sky-700">
+              Daftar bab
+            </p>
+            <h2
+              id="daftar-bab"
+              class="mt-1 font-display text-2xl font-extrabold text-slate-900 sm:text-3xl"
+            >
+              Pilih bab untuk mulai belajar
+            </h2>
+          </div>
+          <p class="text-sm font-bold text-slate-500">{gradeInfo.label}</p>
+        </div>
+
+        <div class="mt-4 grid gap-3">
+          {chapters.map((chapter) => (
+            <ChapterCard chapter={chapter} />
+          ))}
+        </div>
+      </section>
+    ) : (
+      <section class="mt-7">
+        <div class="card flex flex-col items-center px-6 py-10 text-center">
+          <Mascot class="w-36" />
+          <h2 class="mt-4 font-display text-2xl font-extrabold text-slate-900">
+            Materi belum tersedia
+          </h2>
+          <p class="mt-2 max-w-md text-sm font-semibold leading-relaxed text-slate-500">
+            Bab untuk {subject.name} Kelas {grade} belum ditambahkan. Pilih pelajaran lain
+            dulu, ya.
+          </p>
+          <div class="mt-5 flex flex-wrap justify-center gap-3">
+            <a href={`/kelas/${grade}`} class="btn-primary">
+              <Icon name="arrow-left" class="h-5 w-5" />
+              Pilih pelajaran lain
+            </a>
+            <a href="/" class="btn-ghost">Beranda</a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+</BaseLayout>

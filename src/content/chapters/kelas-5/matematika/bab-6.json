@@ -1,0 +1,134 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-6",
+  "number": 6,
+  "title": "Sudut",
+  "description": "Mengenal jenis-jenis sudut, mengukur sudut dengan busur derajat, membandingkan, dan melukis sudut.",
+  "video": {
+    "youtubeId": "4CL99DNmGj8",
+    "title": "Bagian 1: Sudut Siku-Siku"
+  },
+  "videos": [
+    { "youtubeId": "4CL99DNmGj8", "title": "Bagian 1: Sudut Siku-Siku", "source": "Rajin Belajar" },
+    { "youtubeId": "veHBltnaVKg", "title": "Bagian 2: Pengertian Sudut", "source": "Rajin Belajar" },
+    { "youtubeId": "wxGgzYPTMEY", "title": "Bagian 3: Mengukur dan Membandingkan Sudut", "source": "Rajin Belajar" },
+    { "youtubeId": "ehLyYT7HA38", "title": "Bagian 4: Melukis Sudut", "source": "Rajin Belajar" },
+    { "youtubeId": "sE1REndbtXU", "title": "Bagian 5: Uji Kompetensi", "source": "Rajin Belajar" },
+    { "youtubeId": "uTKOBiik9so", "title": "Latihan Soal Sudut", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Sudut terbentuk dari dua sinar garis yang bertemu pada satu titik. Besar sudut diukur dalam satuan derajat (o) menggunakan busur derajat."
+    },
+    {
+      "type": "heading",
+      "text": "Jenis-Jenis Sudut"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Sudut lancip: kurang dari 90o.",
+        "Sudut siku-siku: tepat 90o.",
+        "Sudut tumpul: lebih dari 90o dan kurang dari 180o.",
+        "Sudut lurus: tepat 180o.",
+        "Sudut refleks: lebih dari 180o dan kurang dari 360o."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "Sudut 45o adalah sudut lancip, sudut 90o adalah sudut siku-siku, dan sudut 120o adalah sudut tumpul."
+    },
+    {
+      "type": "heading",
+      "text": "Mengukur dan Melukis Sudut"
+    },
+    {
+      "type": "paragraph",
+      "text": "Letakkan titik pusat busur derajat pada titik sudut dan garis alas busur berimpit dengan salah satu kaki sudut. Baca angka derajat pada kaki sudut yang lain. Untuk melukis sudut, gunakan busur derajat sebagai panduan."
+    },
+    {
+      "type": "tip",
+      "text": "Perhatikan skala dalam dan skala luar pada busur derajat agar tidak salah membaca besar sudut."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b6-q1",
+      "question": "Sudut yang besarnya tepat 90o disebut sudut...",
+      "options": ["siku-siku", "lancip", "tumpul"],
+      "correctIndex": 0,
+      "explanation": "Sudut siku-siku besarnya tepat 90o."
+    },
+    {
+      "id": "k5b6-q2",
+      "question": "Sudut 45o termasuk jenis sudut...",
+      "options": ["lancip", "siku-siku", "tumpul"],
+      "correctIndex": 0,
+      "explanation": "Sudut lancip besarnya kurang dari 90o."
+    },
+    {
+      "id": "k5b6-q3",
+      "question": "Sudut 120o termasuk jenis sudut...",
+      "options": ["tumpul", "lancip", "siku-siku"],
+      "correctIndex": 0,
+      "explanation": "Sudut tumpul besarnya lebih dari 90o dan kurang dari 180o."
+    },
+    {
+      "id": "k5b6-q4",
+      "question": "Sudut yang besarnya tepat 180o disebut sudut...",
+      "options": ["lurus", "refleks", "lancip"],
+      "correctIndex": 0,
+      "explanation": "Sudut lurus besarnya tepat 180o."
+    },
+    {
+      "id": "k5b6-q5",
+      "question": "Alat yang digunakan untuk mengukur besar sudut adalah...",
+      "options": ["busur derajat", "penggaris", "jangka"],
+      "correctIndex": 0,
+      "explanation": "Busur derajat digunakan untuk mengukur besar sudut dalam derajat."
+    },
+    {
+      "id": "k5b6-q6",
+      "question": "Besar sudut satu putaran penuh adalah...",
+      "options": ["360o", "180o", "90o"],
+      "correctIndex": 0,
+      "explanation": "Satu putaran penuh besarnya 360o."
+    },
+    {
+      "id": "k5b6-q7",
+      "question": "Sudut 30o termasuk jenis sudut...",
+      "options": ["lancip", "tumpul", "lurus"],
+      "correctIndex": 0,
+      "explanation": "30o kurang dari 90o, sehingga termasuk sudut lancip."
+    },
+    {
+      "id": "k5b6-q8",
+      "question": "Sudut 150o termasuk jenis sudut...",
+      "options": ["tumpul", "lancip", "siku-siku"],
+      "correctIndex": 0,
+      "explanation": "150o lebih dari 90o dan kurang dari 180o, sehingga tumpul."
+    },
+    {
+      "id": "k5b6-q9",
+      "question": "Sudut 270o termasuk jenis sudut...",
+      "options": ["refleks", "lurus", "lancip"],
+      "correctIndex": 0,
+      "explanation": "Sudut refleks besarnya lebih dari 180o dan kurang dari 360o."
+    },
+    {
+      "id": "k5b6-q10",
+      "question": "Dua sudut saling berpelurus berjumlah 180o. Jika salah satu sudut 65o, besar sudut lainnya adalah...",
+      "options": ["115o", "25o", "125o"],
+      "correctIndex": 0,
+      "explanation": "180o - 65o = 115o."
+    }
+  ]
+}

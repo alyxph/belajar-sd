@@ -1,0 +1,130 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-2",
+  "number": 2,
+  "title": "KPK dan FPB",
+  "description": "Menentukan kelipatan, faktor, kelipatan persekutuan terkecil (KPK), dan faktor persekutuan terbesar (FPB).",
+  "video": {
+    "youtubeId": "e0uxAP9fX3E",
+    "title": "Bagian 1: Kelipatan (Hal. 29-37)"
+  },
+  "videos": [
+    { "youtubeId": "e0uxAP9fX3E", "title": "Bagian 1: Kelipatan (Hal. 29-37)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "pSI2wt9dv9o", "title": "Bagian 2: Kelipatan Persekutuan (Hal. 38-42)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "TYRgbbCpf_M", "title": "Bagian 3: Faktor (Hal. 43-46)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "xhRR3L-Iv_8", "title": "Bagian 4: Faktor Persekutuan (Hal. 46-53)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "k1bnp6MqhdI", "title": "Bagian 5: KPK dan FPB (Hal. 53-60)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "m-WnN-hlCPU", "title": "Uji Kompetensi dan Kunci Jawaban (Hal. 61-62)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Kelipatan suatu bilangan diperoleh dengan mengalikan bilangan tersebut dengan bilangan asli. Faktor suatu bilangan adalah bilangan yang membagi habis bilangan tersebut."
+    },
+    {
+      "type": "heading",
+      "text": "KPK dan FPB"
+    },
+    {
+      "type": "list",
+      "items": [
+        "KPK adalah kelipatan persekutuan terkecil dari dua bilangan atau lebih.",
+        "FPB adalah faktor persekutuan terbesar dari dua bilangan atau lebih.",
+        "KPK dapat dicari dengan kelipatan persekutuan atau faktorisasi prima.",
+        "FPB dapat dicari dengan faktor persekutuan atau faktorisasi prima."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh KPK",
+      "text": "Kelipatan 4: 4, 8, 12, 16, ... Kelipatan 6: 6, 12, 18, ... Kelipatan persekutuan terkecilnya adalah 12, sehingga KPK(4, 6) = 12."
+    },
+    {
+      "type": "example",
+      "title": "Contoh FPB",
+      "text": "Faktor 12: 1, 2, 3, 4, 6, 12. Faktor 18: 1, 2, 3, 6, 9, 18. Faktor persekutuan terbesarnya adalah 6, sehingga FPB(12, 18) = 6."
+    },
+    {
+      "type": "tip",
+      "text": "Gunakan KPK untuk masalah kejadian yang berulang bersamaan, dan FPB untuk masalah membagi benda menjadi kelompok sama banyak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b2-q1",
+      "question": "Kelipatan 6 yang kurang dari 30 adalah...",
+      "options": ["6, 12, 18, 24", "6, 10, 14, 18", "6, 12, 16, 24"],
+      "correctIndex": 0,
+      "explanation": "Kelipatan 6: 6, 12, 18, 24, 30, ... Yang kurang dari 30 adalah 6, 12, 18, 24."
+    },
+    {
+      "id": "k5b2-q2",
+      "question": "Faktor dari 18 adalah...",
+      "options": ["1, 2, 3, 6, 9, 18", "1, 2, 4, 6, 9, 18", "1, 3, 5, 6, 9, 18"],
+      "correctIndex": 0,
+      "explanation": "18 habis dibagi oleh 1, 2, 3, 6, 9, dan 18."
+    },
+    {
+      "id": "k5b2-q3",
+      "question": "KPK dari 4 dan 6 adalah...",
+      "options": ["12", "24", "6"],
+      "correctIndex": 0,
+      "explanation": "Kelipatan persekutuan terkecil dari 4 dan 6 adalah 12."
+    },
+    {
+      "id": "k5b2-q4",
+      "question": "FPB dari 12 dan 18 adalah...",
+      "options": ["6", "12", "3"],
+      "correctIndex": 0,
+      "explanation": "Faktor persekutuan terbesar dari 12 dan 18 adalah 6."
+    },
+    {
+      "id": "k5b2-q5",
+      "question": "KPK dari 8 dan 12 adalah...",
+      "options": ["24", "48", "12"],
+      "correctIndex": 0,
+      "explanation": "Kelipatan 8: 8, 16, 24, ... Kelipatan 12: 12, 24, ... KPK-nya 24."
+    },
+    {
+      "id": "k5b2-q6",
+      "question": "FPB dari 20 dan 30 adalah...",
+      "options": ["10", "20", "5"],
+      "correctIndex": 0,
+      "explanation": "Faktor persekutuan terbesar dari 20 dan 30 adalah 10."
+    },
+    {
+      "id": "k5b2-q7",
+      "question": "KPK dari 5 dan 7 adalah...",
+      "options": ["35", "12", "70"],
+      "correctIndex": 0,
+      "explanation": "5 dan 7 adalah bilangan prima yang berbeda, sehingga KPK-nya 5 x 7 = 35."
+    },
+    {
+      "id": "k5b2-q8",
+      "question": "FPB dari 24 dan 36 adalah...",
+      "options": ["12", "6", "24"],
+      "correctIndex": 0,
+      "explanation": "Faktor persekutuan terbesar dari 24 dan 36 adalah 12."
+    },
+    {
+      "id": "k5b2-q9",
+      "question": "Lampu A menyala setiap 4 detik dan lampu B setiap 6 detik. Keduanya menyala bersamaan setiap...",
+      "options": ["12 detik", "24 detik", "10 detik"],
+      "correctIndex": 0,
+      "explanation": "Waktu bersamaan ditentukan oleh KPK 4 dan 6, yaitu 12 detik."
+    },
+    {
+      "id": "k5b2-q10",
+      "question": "18 kue dan 24 permen dibagikan sama rata kepada sejumlah anak. Paling banyak anak yang dapat menerima adalah...",
+      "options": ["6 anak", "12 anak", "3 anak"],
+      "correctIndex": 0,
+      "explanation": "Banyak anak ditentukan oleh FPB 18 dan 24, yaitu 6."
+    }
+  ]
+}

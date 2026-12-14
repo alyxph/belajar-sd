@@ -1,0 +1,140 @@
+{
+  "grade": 6,
+  "subjectId": "matematika",
+  "slug": "bab-2",
+  "number": 2,
+  "title": "Rasio",
+  "description": "Memahami konsep rasio, kesamaan rasio, rasio satuan, dan penerapan rasio dalam kehidupan sehari-hari.",
+  "video": {
+    "youtubeId": "jVU7pZQofAc",
+    "title": "Konsep Rasio dan Pembahasan (Hal. 45-53)"
+  },
+  "videos": [
+    { "youtubeId": "jVU7pZQofAc", "title": "Konsep Rasio dan Pembahasan (Hal. 45-53)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "oxwPMcL6rO8", "title": "Latihan Soal dan Pembahasan (Hal. 54-55)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "vhW2Lp7izAc", "title": "Konsep Kesamaan Rasio (Hal. 56-60)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "yLNcd3Ul8ok", "title": "Rasio Satuan (Hal. 60-63)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "naRBMzeYR5w", "title": "Latihan Soal dan Pembahasan (Hal. 64-65)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "qYgQIWl4h3k", "title": "Penerapan Rasio (Hal. 66-68)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "Qm-kbs2sBEs", "title": "Rasio pada Durasi Waktu (Hal. 68-70)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "YAnxQ5UgXBA", "title": "Latihan Soal dan Pembahasan (Hal. 71-72)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "iwZ0-7rNiKw", "title": "Uji Kompetensi dan Pembahasan (Hal. 72-73)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas VI (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_VI.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Rasio atau perbandingan menyatakan hubungan antara dua besaran atau lebih. Rasio dapat ditulis sebagai a : b atau a/b."
+    },
+    {
+      "type": "heading",
+      "text": "Kesamaan Rasio"
+    },
+    {
+      "type": "paragraph",
+      "text": "Dua rasio disebut sama jika nilai perbandingannya sama. Rasio tetap sama jika kedua bilangan dikalikan atau dibagi dengan bilangan yang sama."
+    },
+    {
+      "type": "example",
+      "title": "Contoh kesamaan rasio",
+      "text": "2 : 3 = 4 : 6 = 6 : 9. Semua pasangan tersebut memiliki nilai perbandingan yang sama."
+    },
+    {
+      "type": "heading",
+      "text": "Rasio Satuan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Rasio satuan adalah rasio yang salah satu bilangannya 1. Rasio satuan berguna untuk menyatakan banyaknya suatu besaran per satu satuan, misalnya 30 km per jam."
+    },
+    {
+      "type": "heading",
+      "text": "Penerapan Rasio"
+    },
+    {
+      "type": "example",
+      "title": "Contoh penerapan",
+      "text": "Rasio apel dan jeruk adalah 3 : 5. Jika ada 12 apel, maka banyak jeruk adalah 12 x 5/3 = 20 jeruk."
+    },
+    {
+      "type": "tip",
+      "text": "Tentukan dahulu nilai satu bagian dengan membagi jumlah yang diketahui oleh angka rasionya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k6b2-q1",
+      "question": "Rasio 6 apel dan 8 jeruk jika disederhanakan adalah...",
+      "options": ["3 : 4", "6 : 8", "4 : 3"],
+      "correctIndex": 0,
+      "explanation": "6 : 8 dibagi 2 menjadi 3 : 4."
+    },
+    {
+      "id": "k6b2-q2",
+      "question": "Rasio yang senilai dengan 2 : 3 adalah...",
+      "options": ["4 : 6", "3 : 2", "2 : 5"],
+      "correctIndex": 0,
+      "explanation": "2 : 3 = 4 : 6 karena kedua bilangan dikalikan 2."
+    },
+    {
+      "id": "k6b2-q3",
+      "question": "Rasio dua bilangan 5 : 7. Jika bilangan pertama 15, bilangan kedua adalah...",
+      "options": ["21", "20", "25"],
+      "correctIndex": 0,
+      "explanation": "15 : 5 = 3, sehingga bilangan kedua 7 x 3 = 21."
+    },
+    {
+      "id": "k6b2-q4",
+      "question": "Rasio 12 : 18 jika disederhanakan adalah...",
+      "options": ["2 : 3", "3 : 2", "6 : 9"],
+      "correctIndex": 0,
+      "explanation": "12 : 18 dibagi 6 menjadi 2 : 3."
+    },
+    {
+      "id": "k6b2-q5",
+      "question": "Rasio dua bilangan 3 : 4 dan jumlahnya 28. Bilangan pertama adalah...",
+      "options": ["12", "16", "21"],
+      "correctIndex": 0,
+      "explanation": "Jumlah bagian 3 + 4 = 7. Satu bagian = 28 : 7 = 4. Bilangan pertama 3 x 4 = 12."
+    },
+    {
+      "id": "k6b2-q6",
+      "question": "Rasio dua bilangan 1 : 2 dan jumlahnya 30. Bilangan kedua adalah...",
+      "options": ["20", "10", "15"],
+      "correctIndex": 0,
+      "explanation": "Jumlah bagian 3. Satu bagian = 10, sehingga bilangan kedua 2 x 10 = 20."
+    },
+    {
+      "id": "k6b2-q7",
+      "question": "Rasio dua bilangan 4 : 5 dan selisihnya 3. Jumlah kedua bilangan adalah...",
+      "options": ["27", "9", "36"],
+      "correctIndex": 0,
+      "explanation": "Selisih bagian 5 - 4 = 1. Satu bagian = 3. Jumlah bagian 9, sehingga jumlahnya 9 x 3 = 27."
+    },
+    {
+      "id": "k6b2-q8",
+      "question": "Sebuah mobil menempuh 60 km dalam 2 jam. Rasio satuan kecepatannya adalah...",
+      "options": ["30 km/jam", "60 km/jam", "120 km/jam"],
+      "correctIndex": 0,
+      "explanation": "60 km : 2 jam = 30 km per jam."
+    },
+    {
+      "id": "k6b2-q9",
+      "question": "Rasio 2 : 5 senilai dengan...",
+      "options": ["8 : 20", "4 : 15", "5 : 2"],
+      "correctIndex": 0,
+      "explanation": "2 : 5 dikalikan 4 menjadi 8 : 20."
+    },
+    {
+      "id": "k6b2-q10",
+      "question": "Rasio dua bilangan 5 : 3. Jika bilangan kedua 12, bilangan pertama adalah...",
+      "options": ["20", "15", "24"],
+      "correctIndex": 0,
+      "explanation": "12 : 3 = 4, sehingga bilangan pertama 5 x 4 = 20."
+    }
+  ]
+}

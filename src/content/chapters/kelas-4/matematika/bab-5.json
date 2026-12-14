@@ -1,0 +1,137 @@
+{
+  "grade": 4,
+  "subjectId": "matematika",
+  "slug": "bab-5",
+  "number": 5,
+  "title": "Bangun Datar",
+  "description": "Mengenal ciri-ciri bangun datar serta menyusun dan menguraikan bangun datar menjadi bentuk lain.",
+  "video": {
+    "youtubeId": "JDfxpAT5lQ0",
+    "title": "Bagian 1: Bangun Datar (Hal. 139-147)"
+  },
+  "videos": [
+    { "youtubeId": "JDfxpAT5lQ0", "title": "Bagian 1: Bangun Datar (Hal. 139-147)", "source": "Rajin Belajar" },
+    { "youtubeId": "Nl4pagSicys", "title": "Bagian 2: Bangun Datar (Hal. 147-157)", "source": "Rajin Belajar" },
+    { "youtubeId": "FRM9rji1oTU", "title": "Bagian 3: Bangun Datar (Hal. 158-165)", "source": "Rajin Belajar" },
+    { "youtubeId": "ah4e4ZPcDCQ", "title": "Bagian 4: Bangun Datar (Hal. 165-166)", "source": "Rajin Belajar" },
+    { "youtubeId": "DDgTZkxZV5Q", "title": "Bagian 5: Bangun Datar (Hal. 166-173)", "source": "Rajin Belajar" },
+    { "youtubeId": "dYBSz-6tbc8", "title": "Bagian 6: Bangun Datar (Hal. 174-176)", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas IV (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-IV.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bangun datar adalah bangun dua dimensi yang memiliki sisi dan sudut. Setiap bangun datar memiliki ciri-ciri tertentu yang membedakannya dari bangun lain."
+    },
+    {
+      "type": "heading",
+      "text": "Ciri-Ciri Bangun Datar"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Segitiga memiliki 3 sisi dan 3 sudut.",
+        "Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku.",
+        "Persegi panjang memiliki 4 sisi, sisi berhadapan sama panjang, dan 4 sudut siku-siku.",
+        "Jajar genjang memiliki 4 sisi dengan sisi berhadapan sejajar dan sama panjang.",
+        "Trapesium memiliki sepasang sisi sejajar.",
+        "Belah ketupat memiliki 4 sisi sama panjang.",
+        "Layang-layang memiliki 2 pasang sisi berdekatan yang sama panjang.",
+        "Lingkaran tidak memiliki titik sudut."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Komposisi dan Dekomposisi"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bangun datar dapat disusun dari bangun lain atau diuraikan menjadi beberapa bangun. Misalnya, persegi panjang dapat dibagi menjadi dua segitiga."
+    },
+    {
+      "type": "example",
+      "title": "Contoh dekomposisi",
+      "text": "Sebuah persegi dipotong sepanjang diagonalnya akan menghasilkan 2 segitiga siku-siku yang sama besar."
+    },
+    {
+      "type": "tip",
+      "text": "Hitung jumlah sisi dan perhatikan panjang sisi serta besar sudut untuk mengenali jenis bangun datar."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k4b5-q1",
+      "question": "Banyak sisi pada segitiga adalah...",
+      "options": ["3", "4", "5"],
+      "correctIndex": 0,
+      "explanation": "Segitiga memiliki 3 sisi dan 3 sudut."
+    },
+    {
+      "id": "k4b5-q2",
+      "question": "Bangun datar yang memiliki 4 sisi sama panjang dan 4 sudut siku-siku adalah...",
+      "options": ["persegi", "persegi panjang", "jajar genjang"],
+      "correctIndex": 0,
+      "explanation": "Persegi memiliki 4 sisi sama panjang dan keempat sudutnya siku-siku."
+    },
+    {
+      "id": "k4b5-q3",
+      "question": "Persegi panjang memiliki... pasang sisi yang sama panjang.",
+      "options": ["2", "3", "4"],
+      "correctIndex": 0,
+      "explanation": "Sisi yang berhadapan pada persegi panjang sama panjang, sehingga ada 2 pasang."
+    },
+    {
+      "id": "k4b5-q4",
+      "question": "Segitiga sama sisi memiliki... sisi yang sama panjang.",
+      "options": ["3", "2", "1"],
+      "correctIndex": 0,
+      "explanation": "Segitiga sama sisi memiliki tiga sisi yang sama panjang."
+    },
+    {
+      "id": "k4b5-q5",
+      "question": "Bangun datar yang tidak memiliki titik sudut adalah...",
+      "options": ["lingkaran", "segitiga", "trapesium"],
+      "correctIndex": 0,
+      "explanation": "Lingkaran tidak memiliki titik sudut."
+    },
+    {
+      "id": "k4b5-q6",
+      "question": "Jajar genjang memiliki... sisi.",
+      "options": ["4", "3", "5"],
+      "correctIndex": 0,
+      "explanation": "Jajar genjang adalah segi empat, sehingga memiliki 4 sisi."
+    },
+    {
+      "id": "k4b5-q7",
+      "question": "Trapesium memiliki sepasang sisi yang...",
+      "options": ["sejajar", "sama panjang semua", "melengkung"],
+      "correctIndex": 0,
+      "explanation": "Ciri khas trapesium adalah memiliki sepasang sisi sejajar."
+    },
+    {
+      "id": "k4b5-q8",
+      "question": "Belah ketupat memiliki... sisi sama panjang.",
+      "options": ["4", "2", "3"],
+      "correctIndex": 0,
+      "explanation": "Semua sisi belah ketupat sama panjang, yaitu 4 sisi."
+    },
+    {
+      "id": "k4b5-q9",
+      "question": "Layang-layang memiliki... pasang sisi berdekatan yang sama panjang.",
+      "options": ["2", "1", "4"],
+      "correctIndex": 0,
+      "explanation": "Layang-layang memiliki dua pasang sisi berdekatan yang sama panjang."
+    },
+    {
+      "id": "k4b5-q10",
+      "question": "Persegi yang dipotong sepanjang diagonalnya menghasilkan... segitiga.",
+      "options": ["2", "3", "4"],
+      "correctIndex": 0,
+      "explanation": "Satu diagonal membagi persegi menjadi 2 segitiga."
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "grade": 4,
+  "subjectId": "matematika",
+  "slug": "bab-4",
+  "number": 4,
+  "title": "Pengukuran Luas dan Volume",
+  "description": "Mengukur luas dengan satuan persegi dan volume dengan satuan kubus, serta menyelesaikan masalah luas dan volume.",
+  "video": {
+    "youtubeId": "kfaq7XNfOVY",
+    "title": "Bagian 1: Pengukuran Luas dan Volume (Hal. 103-121)"
+  },
+  "videos": [
+    { "youtubeId": "kfaq7XNfOVY", "title": "Bagian 1: Pengukuran Luas dan Volume (Hal. 103-121)", "source": "Rajin Belajar" },
+    { "youtubeId": "YywmMoqreBM", "title": "Bagian 2: Pengukuran Luas dan Volume (Hal. 122-132)", "source": "Rajin Belajar" },
+    { "youtubeId": "r31cRYUJvIA", "title": "Bagian 3: Pengukuran Luas dan Volume (Hal. 133-138)", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas IV (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-IV.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Luas adalah besar daerah yang ditempati suatu bangun. Luas diukur dengan satuan persegi, misalnya cm2 dan m2. Volume adalah besar ruang yang ditempati bangun ruang, diukur dengan satuan kubus, misalnya cm3 dan liter."
+    },
+    {
+      "type": "heading",
+      "text": "Luas"
+    },
+    {
+      "type": "example",
+      "title": "Contoh luas",
+      "text": "Luas persegi panjang = panjang x lebar. Luas persegi = sisi x sisi. Contoh: persegi panjang 8 cm x 5 cm memiliki luas 40 cm2."
+    },
+    {
+      "type": "list",
+      "items": [
+        "1 m2 = 10.000 cm2.",
+        "1 dm2 = 100 cm2.",
+        "Samakan satuan sebelum menghitung."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Volume"
+    },
+    {
+      "type": "example",
+      "title": "Contoh volume",
+      "text": "Volume balok = panjang x lebar x tinggi. Volume kubus = sisi x sisi x sisi. Contoh: balok 6 cm x 4 cm x 3 cm memiliki volume 72 cm3."
+    },
+    {
+      "type": "list",
+      "items": [
+        "1 liter = 1.000 ml.",
+        "1 liter = 1.000 cm3.",
+        "1 m3 = 1.000 liter."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Tuliskan satuan pada setiap hasil hitung agar tidak tertukar antara satuan luas dan volume."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k4b4-q1",
+      "question": "Luas persegi panjang dengan panjang 8 cm dan lebar 5 cm adalah...",
+      "options": ["40 cm2", "26 cm2", "13 cm2"],
+      "correctIndex": 0,
+      "explanation": "Luas persegi panjang = panjang x lebar = 8 x 5 = 40 cm2."
+    },
+    {
+      "id": "k4b4-q2",
+      "question": "Luas persegi dengan panjang sisi 7 cm adalah...",
+      "options": ["49 cm2", "28 cm2", "14 cm2"],
+      "correctIndex": 0,
+      "explanation": "Luas persegi = sisi x sisi = 7 x 7 = 49 cm2."
+    },
+    {
+      "id": "k4b4-q3",
+      "question": "1 m2 sama dengan...",
+      "options": ["10.000 cm2", "1.000 cm2", "100 cm2"],
+      "correctIndex": 0,
+      "explanation": "1 m = 100 cm, sehingga 1 m2 = 100 cm x 100 cm = 10.000 cm2."
+    },
+    {
+      "id": "k4b4-q4",
+      "question": "Volume balok dengan ukuran 6 cm x 4 cm x 3 cm adalah...",
+      "options": ["72 cm3", "36 cm3", "24 cm3"],
+      "correctIndex": 0,
+      "explanation": "Volume balok = 6 x 4 x 3 = 72 cm3."
+    },
+    {
+      "id": "k4b4-q5",
+      "question": "Volume kubus dengan panjang sisi 5 cm adalah...",
+      "options": ["125 cm3", "25 cm3", "15 cm3"],
+      "correctIndex": 0,
+      "explanation": "Volume kubus = 5 x 5 x 5 = 125 cm3."
+    },
+    {
+      "id": "k4b4-q6",
+      "question": "2 liter sama dengan...",
+      "options": ["2.000 cm3", "200 cm3", "20 cm3"],
+      "correctIndex": 0,
+      "explanation": "1 liter = 1.000 cm3, sehingga 2 liter = 2.000 cm3."
+    },
+    {
+      "id": "k4b4-q7",
+      "question": "Luas persegi panjang dengan panjang 12 cm dan lebar 4 cm adalah...",
+      "options": ["48 cm2", "32 cm2", "16 cm2"],
+      "correctIndex": 0,
+      "explanation": "12 x 4 = 48 cm2."
+    },
+    {
+      "id": "k4b4-q8",
+      "question": "Volume balok 10 cm x 5 cm x 2 cm adalah...",
+      "options": ["100 cm3", "50 cm3", "20 cm3"],
+      "correctIndex": 0,
+      "explanation": "10 x 5 x 2 = 100 cm3."
+    },
+    {
+      "id": "k4b4-q9",
+      "question": "1 liter sama dengan...",
+      "options": ["1.000 ml", "100 ml", "10 ml"],
+      "correctIndex": 0,
+      "explanation": "1 liter = 1.000 mililiter."
+    },
+    {
+      "id": "k4b4-q10",
+      "question": "Sebuah persegi memiliki luas 64 cm2. Panjang sisinya adalah...",
+      "options": ["8 cm", "16 cm", "32 cm"],
+      "correctIndex": 0,
+      "explanation": "Sisi x sisi = 64, dan 8 x 8 = 64, sehingga panjang sisinya 8 cm."
+    }
+  ]
+}

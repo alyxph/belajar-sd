@@ -1,0 +1,147 @@
+{
+  "grade": 6,
+  "subjectId": "matematika",
+  "slug": "bab-3",
+  "number": 3,
+  "title": "Kubus dan Balok",
+  "description": "Mengenal ciri-ciri kubus dan balok, jaring-jaring, volume, dan luas permukaan.",
+  "video": {
+    "youtubeId": "ZwuBBdz0iaI",
+    "title": "Kubus dan Balok serta Pembahasan (Hal. 75-83)"
+  },
+  "videos": [
+    { "youtubeId": "ZwuBBdz0iaI", "title": "Kubus dan Balok serta Pembahasan (Hal. 75-83)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "rL1Sgshs1tM", "title": "Latihan Soal dan Pembahasan (Hal. 83-85)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "lTbXFDnbQ84", "title": "Visualisasi Spasial dan Pembahasan (Hal. 85-87)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "7dRxRN6R91M", "title": "Latihan Soal dan Pembahasan (Hal. 88-90)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "xvyW8YAHSzw", "title": "Latihan Soal dan Pembahasan (Hal. 95-96)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "BcnIu8EpkVA", "title": "Uji Kompetensi dan Pembahasan (Hal. 97-98)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas VI (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_VI.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Kubus dan balok adalah bangun ruang yang memiliki 6 sisi, 12 rusuk, dan 8 titik sudut."
+    },
+    {
+      "type": "heading",
+      "text": "Ciri-Ciri Kubus"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Memiliki 6 sisi berbentuk persegi yang sama besar.",
+        "Memiliki 12 rusuk yang sama panjang.",
+        "Memiliki 8 titik sudut.",
+        "Semua sudutnya siku-siku."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Ciri-Ciri Balok"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Memiliki 6 sisi berbentuk persegi panjang.",
+        "Sisi berhadapan sama besar.",
+        "Memiliki 12 rusuk yang terbagi menjadi 3 kelompok, masing-masing 4 rusuk sama panjang.",
+        "Memiliki 8 titik sudut."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Volume dan Luas Permukaan"
+    },
+    {
+      "type": "example",
+      "title": "Rumus",
+      "text": "Volume kubus = sisi x sisi x sisi. Volume balok = panjang x lebar x tinggi. Luas permukaan kubus = 6 x sisi x sisi. Luas permukaan balok = 2 x (panjang x lebar + panjang x tinggi + lebar x tinggi)."
+    },
+    {
+      "type": "example",
+      "title": "Contoh",
+      "text": "Kubus dengan sisi 6 cm memiliki volume 6 x 6 x 6 = 216 cm3. Balok 8 cm x 5 cm x 4 cm memiliki volume 160 cm3."
+    },
+    {
+      "type": "tip",
+      "text": "Jaring-jaring kubus terdiri dari 6 persegi, sedangkan jaring-jaring balok terdiri dari 6 persegi panjang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k6b3-q1",
+      "question": "Kubus memiliki... sisi.",
+      "options": ["6", "8", "12"],
+      "correctIndex": 0,
+      "explanation": "Kubus memiliki 6 sisi berbentuk persegi."
+    },
+    {
+      "id": "k6b3-q2",
+      "question": "Kubus memiliki... rusuk.",
+      "options": ["12", "6", "8"],
+      "correctIndex": 0,
+      "explanation": "Kubus memiliki 12 rusuk yang sama panjang."
+    },
+    {
+      "id": "k6b3-q3",
+      "question": "Balok memiliki... titik sudut.",
+      "options": ["8", "6", "12"],
+      "correctIndex": 0,
+      "explanation": "Balok memiliki 8 titik sudut."
+    },
+    {
+      "id": "k6b3-q4",
+      "question": "Volume kubus dengan panjang sisi 6 cm adalah...",
+      "options": ["216 cm3", "36 cm3", "72 cm3"],
+      "correctIndex": 0,
+      "explanation": "Volume kubus = 6 x 6 x 6 = 216 cm3."
+    },
+    {
+      "id": "k6b3-q5",
+      "question": "Volume balok dengan ukuran 8 cm x 5 cm x 4 cm adalah...",
+      "options": ["160 cm3", "80 cm3", "17 cm3"],
+      "correctIndex": 0,
+      "explanation": "Volume balok = 8 x 5 x 4 = 160 cm3."
+    },
+    {
+      "id": "k6b3-q6",
+      "question": "Luas permukaan kubus dengan panjang sisi 5 cm adalah...",
+      "options": ["150 cm2", "25 cm2", "125 cm2"],
+      "correctIndex": 0,
+      "explanation": "Luas permukaan kubus = 6 x 5 x 5 = 150 cm2."
+    },
+    {
+      "id": "k6b3-q7",
+      "question": "Luas permukaan balok 6 cm x 4 cm x 3 cm adalah...",
+      "options": ["108 cm2", "72 cm2", "54 cm2"],
+      "correctIndex": 0,
+      "explanation": "Luas permukaan = 2 x ((6x4) + (6x3) + (4x3)) = 2 x (24 + 18 + 12) = 2 x 54 = 108 cm2."
+    },
+    {
+      "id": "k6b3-q8",
+      "question": "Jaring-jaring kubus terdiri dari... persegi.",
+      "options": ["6", "4", "8"],
+      "correctIndex": 0,
+      "explanation": "Jaring-jaring kubus terdiri dari 6 persegi yang sama besar."
+    },
+    {
+      "id": "k6b3-q9",
+      "question": "Volume sebuah kubus 64 cm3. Panjang sisinya adalah...",
+      "options": ["4 cm", "8 cm", "16 cm"],
+      "correctIndex": 0,
+      "explanation": "Sisi x sisi x sisi = 64, dan 4 x 4 x 4 = 64, sehingga sisinya 4 cm."
+    },
+    {
+      "id": "k6b3-q10",
+      "question": "Volume balok 240 cm3 dengan panjang 10 cm dan lebar 6 cm. Tingginya adalah...",
+      "options": ["4 cm", "5 cm", "6 cm"],
+      "correctIndex": 0,
+      "explanation": "240 = 10 x 6 x t, sehingga 240 = 60 x t dan t = 4 cm."
+    }
+  ]
+}

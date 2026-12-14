@@ -1,0 +1,140 @@
+{
+  "grade": 4,
+  "subjectId": "matematika",
+  "slug": "bab-1",
+  "number": 1,
+  "title": "Bilangan Cacah sampai 10.000",
+  "description": "Membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan operasi hitung bilangan cacah sampai 10.000.",
+  "video": {
+    "youtubeId": "5rc5QXbDHKo",
+    "title": "Bagian 1: Bilangan Cacah sampai 10.000 (Hal. 1-11)"
+  },
+  "videos": [
+    { "youtubeId": "5rc5QXbDHKo", "title": "Bagian 1: Bilangan Cacah sampai 10.000 (Hal. 1-11)", "source": "Rajin Belajar" },
+    { "youtubeId": "R3_2TVdM1TI", "title": "Bagian 2: Membandingkan Bilangan (Hal. 12-16)", "source": "Rajin Belajar" },
+    { "youtubeId": "2iiMrXYAI6g", "title": "Bagian 3: Nilai Tempat (Hal. 16-24)", "source": "Rajin Belajar" },
+    { "youtubeId": "gbuv7dRAnLM", "title": "Bagian 4: Komposisi dan Dekomposisi (Hal. 24-28)", "source": "Rajin Belajar" },
+    { "youtubeId": "AdwqlsHdzu8", "title": "Bagian 5: Penjumlahan (Hal. 28-34)", "source": "Rajin Belajar" },
+    { "youtubeId": "iDmCfOeTMto", "title": "Bagian 6: Pengurangan (Hal. 34-39)", "source": "Rajin Belajar" },
+    { "youtubeId": "SZbGSGejkSE", "title": "Bagian 7: Perkalian (Hal. 39-43)", "source": "Rajin Belajar" },
+    { "youtubeId": "jF33nxAh2Wg", "title": "Bagian 8: Pembagian (Hal. 44-47)", "source": "Rajin Belajar" },
+    { "youtubeId": "MNEbJ54x14Q", "title": "Bagian 9: Faktor, Kelipatan, dan Uji Kompetensi (Hal. 48-54)", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas IV (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-IV.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bilangan cacah sampai 10.000 tersusun dari nilai tempat ribuan, ratusan, puluhan, dan satuan. Setiap angka memiliki nilai sesuai posisinya."
+    },
+    {
+      "type": "heading",
+      "text": "Nilai Tempat"
+    },
+    {
+      "type": "example",
+      "title": "Contoh nilai tempat",
+      "text": "Pada bilangan 6.245: angka 6 menempati ribuan (6.000), angka 2 menempati ratusan (200), angka 4 menempati puluhan (40), dan angka 5 menempati satuan (5)."
+    },
+    {
+      "type": "heading",
+      "text": "Membandingkan dan Mengurutkan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bandingkan angka pada nilai tempat paling besar terlebih dahulu.",
+        "Jika angkanya sama, lanjutkan ke nilai tempat berikutnya.",
+        "Gunakan tanda >, <, atau = untuk membandingkan."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Operasi Hitung"
+    },
+    {
+      "type": "example",
+      "title": "Contoh operasi hitung",
+      "text": "1.250 + 2.375 = 3.625; 3.000 - 1.275 = 1.725; 24 x 15 = 360; dan 144 : 12 = 12."
+    },
+    {
+      "type": "tip",
+      "text": "Periksa hasil pengurangan dengan penjumlahan, dan hasil pembagian dengan perkalian."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k4b1-q1",
+      "question": "Bilangan 5.472 dibaca...",
+      "options": ["lima ribu empat ratus tujuh puluh dua", "lima ratus empat puluh tujuh dua", "lima ribu empat tujuh puluh dua"],
+      "correctIndex": 0,
+      "explanation": "5.472 terdiri dari 5 ribuan, 4 ratusan, 7 puluhan, dan 2 satuan, sehingga dibaca lima ribu empat ratus tujuh puluh dua."
+    },
+    {
+      "id": "k4b1-q2",
+      "question": "Pada bilangan 7.089, angka 7 menempati nilai tempat...",
+      "options": ["ribuan", "ratusan", "puluhan"],
+      "correctIndex": 0,
+      "explanation": "Angka 7 adalah angka pertama pada bilangan empat digit, sehingga menempati ribuan."
+    },
+    {
+      "id": "k4b1-q3",
+      "question": "Nilai angka 8 pada bilangan 2.384 adalah...",
+      "options": ["8", "80", "800"],
+      "correctIndex": 1,
+      "explanation": "Pada 2.384, angka 8 menempati puluhan, sehingga nilainya 80."
+    },
+    {
+      "id": "k4b1-q4",
+      "question": "4.000 + 300 + 20 + 5 sama dengan...",
+      "options": ["4.325", "4.235", "4.523"],
+      "correctIndex": 0,
+      "explanation": "4.000 + 300 = 4.300; ditambah 20 menjadi 4.320; ditambah 5 menjadi 4.325."
+    },
+    {
+      "id": "k4b1-q5",
+      "question": "Bilangan terbesar di antara 4.099, 4.909, dan 4.990 adalah...",
+      "options": ["4.099", "4.909", "4.990"],
+      "correctIndex": 2,
+      "explanation": "Ribuan sama-sama 4. Ratusan 9 paling besar pada 4.990, sehingga 4.990 adalah yang terbesar."
+    },
+    {
+      "id": "k4b1-q6",
+      "question": "Urutan dari yang terkecil: 3.450, 3.405, 3.540 adalah...",
+      "options": ["3.405, 3.450, 3.540", "3.450, 3.405, 3.540", "3.540, 3.450, 3.405"],
+      "correctIndex": 0,
+      "explanation": "3.405 paling kecil, lalu 3.450, lalu 3.540."
+    },
+    {
+      "id": "k4b1-q7",
+      "question": "2.750 + 1.480 = ...",
+      "options": ["4.230", "4.130", "3.230"],
+      "correctIndex": 0,
+      "explanation": "2.750 + 1.480 = 4.230."
+    },
+    {
+      "id": "k4b1-q8",
+      "question": "5.000 - 2.365 = ...",
+      "options": ["2.635", "2.735", "3.635"],
+      "correctIndex": 0,
+      "explanation": "5.000 - 2.365 = 2.635."
+    },
+    {
+      "id": "k4b1-q9",
+      "question": "25 x 16 = ...",
+      "options": ["400", "300", "450"],
+      "correctIndex": 0,
+      "explanation": "25 x 16 = 25 x (10 + 6) = 250 + 150 = 400."
+    },
+    {
+      "id": "k4b1-q10",
+      "question": "168 : 14 = ...",
+      "options": ["12", "14", "16"],
+      "correctIndex": 0,
+      "explanation": "14 x 12 = 168, sehingga 168 : 14 = 12."
+    }
+  ]
+}

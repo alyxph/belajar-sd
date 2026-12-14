@@ -34,7 +34,11 @@ const question = z
   });
 
 const chapters = defineCollection({
-  loader: glob({ pattern: '**/*.json', base: './src/content/chapters' }),
+  loader: glob({
+    pattern: '**/*.json',
+    base: './src/content/chapters',
+    generateId: ({ entry }) => entry.replace(/\.json$/, ''),
+  }),
   schema: z.object({
     grade: z.number().int().min(1).max(6),
     subjectId: z.enum([

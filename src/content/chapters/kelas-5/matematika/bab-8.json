@@ -1,0 +1,138 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-8",
+  "number": 8,
+  "title": "Data",
+  "description": "Mengumpulkan, menyajikan, dan membaca data dalam bentuk tabel, piktogram, dan diagram batang.",
+  "video": {
+    "youtubeId": "pRchUFQUB00",
+    "title": "Bagian 1: Mengumpulkan Data (Hal. 235-247)"
+  },
+  "videos": [
+    { "youtubeId": "pRchUFQUB00", "title": "Bagian 1: Mengumpulkan Data (Hal. 235-247)", "source": "Rajin Belajar" },
+    { "youtubeId": "xGwVbDn4nKw", "title": "Bagian 2: Piktogram (Hal. 248-252)", "source": "Rajin Belajar" },
+    { "youtubeId": "sIKbdT40Vys", "title": "Bagian 3: Diagram Batang (Hal. 252-257)", "source": "Rajin Belajar" },
+    { "youtubeId": "a2mNf7zsoAA", "title": "Bagian 4: Diagram Batang (Hal. 257-261)", "source": "Rajin Belajar" },
+    { "youtubeId": "94e0hyKJOqc", "title": "Bagian 5: Diagram Batang (Hal. 261-265)", "source": "Rajin Belajar" },
+    { "youtubeId": "5uWXEjqiL-I", "title": "Bagian 6: Diagram Batang (Hal. 266-268)", "source": "Rajin Belajar" },
+    { "youtubeId": "Spqr1Ln5jqY", "title": "Bagian 7: Uji Kompetensi (Hal. 269-272)", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Data adalah kumpulan informasi atau keterangan yang diperoleh dari pengamatan, wawancara, atau pengukuran. Data dapat disajikan dalam tabel, piktogram, dan diagram batang."
+    },
+    {
+      "type": "heading",
+      "text": "Mengumpulkan Data"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Tentukan pertanyaan atau hal yang ingin diketahui.",
+        "Kumpulkan data dengan bertanya, mengamati, atau mencatat.",
+        "Hitung banyak data untuk setiap kategori.",
+        "Sajikan data agar mudah dibaca."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Piktogram"
+    },
+    {
+      "type": "example",
+      "title": "Contoh piktogram",
+      "text": "Jika 1 simbol mewakili 4 siswa, maka 6 simbol mewakili 6 x 4 = 24 siswa."
+    },
+    {
+      "type": "heading",
+      "text": "Diagram Batang"
+    },
+    {
+      "type": "paragraph",
+      "text": "Diagram batang menggunakan batang untuk menunjukkan banyak data pada setiap kategori. Sumbu mendatar berisi kategori, sedangkan sumbu tegak berisi banyak data."
+    },
+    {
+      "type": "tip",
+      "text": "Baca kunci piktogram dan skala sumbu dengan teliti sebelum menghitung jumlah atau selisih data."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b8-q1",
+      "question": "Diagram yang menggunakan simbol atau gambar untuk mewakili data disebut...",
+      "options": ["piktogram", "diagram garis", "diagram lingkaran"],
+      "correctIndex": 0,
+      "explanation": "Piktogram menggunakan simbol atau gambar untuk menyajikan data."
+    },
+    {
+      "id": "k5b8-q2",
+      "question": "Pada diagram batang, data paling banyak ditunjukkan oleh...",
+      "options": ["batang paling tinggi", "batang paling rendah", "batang paling lebar"],
+      "correctIndex": 0,
+      "explanation": "Semakin tinggi batang, semakin banyak data yang ditunjukkan."
+    },
+    {
+      "id": "k5b8-q3",
+      "question": "Data nilai: 7, 8, 8, 9, 10. Nilai yang paling sering muncul adalah...",
+      "options": ["8", "7", "10"],
+      "correctIndex": 0,
+      "explanation": "Nilai 8 muncul dua kali, sedangkan nilai lain muncul satu kali."
+    },
+    {
+      "id": "k5b8-q4",
+      "question": "Data banyak buku: 5, 8, 6, 9. Jumlah seluruh data adalah...",
+      "options": ["28", "27", "29"],
+      "correctIndex": 0,
+      "explanation": "5 + 8 + 6 + 9 = 28."
+    },
+    {
+      "id": "k5b8-q5",
+      "question": "Jika data tertinggi 9 dan terendah 5, selisihnya adalah...",
+      "options": ["4", "5", "14"],
+      "correctIndex": 0,
+      "explanation": "9 - 5 = 4."
+    },
+    {
+      "id": "k5b8-q6",
+      "question": "Jika 1 simbol mewakili 4 siswa dan terdapat 6 simbol, jumlah siswa adalah...",
+      "options": ["24", "10", "12"],
+      "correctIndex": 0,
+      "explanation": "6 x 4 = 24 siswa."
+    },
+    {
+      "id": "k5b8-q7",
+      "question": "Tabel data berfungsi untuk...",
+      "options": ["menyajikan data dalam baris dan kolom", "mengukur sudut", "menghitung keliling"],
+      "correctIndex": 0,
+      "explanation": "Tabel menyajikan data dalam baris dan kolom agar mudah dibaca."
+    },
+    {
+      "id": "k5b8-q8",
+      "question": "Pada diagram batang, kategori data biasanya ditulis pada...",
+      "options": ["sumbu mendatar", "sumbu tegak", "judul diagram"],
+      "correctIndex": 0,
+      "explanation": "Kategori data ditulis pada sumbu mendatar, sedangkan banyak data pada sumbu tegak."
+    },
+    {
+      "id": "k5b8-q9",
+      "question": "Cara mengumpulkan data dengan bertanya langsung kepada responden disebut...",
+      "options": ["wawancara", "menghitung keliling", "mengukur sudut"],
+      "correctIndex": 0,
+      "explanation": "Wawancara adalah cara mengumpulkan data dengan bertanya langsung."
+    },
+    {
+      "id": "k5b8-q10",
+      "question": "Data kegemaran: sepak bola 10 siswa, bulu tangkis 7 siswa, renang 5 siswa. Selisih sepak bola dan renang adalah...",
+      "options": ["5", "3", "2"],
+      "correctIndex": 0,
+      "explanation": "10 - 5 = 5 siswa."
+    }
+  ]
+}

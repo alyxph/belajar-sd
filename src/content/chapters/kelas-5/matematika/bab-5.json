@@ -1,0 +1,128 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-5",
+  "number": 5,
+  "title": "Luas Daerah Bangun Datar",
+  "description": "Menentukan luas persegi, persegi panjang, segitiga, jajar genjang, trapesium, belah ketupat, layang-layang, dan bangun gabungan.",
+  "video": {
+    "youtubeId": "__ghahA6KTo",
+    "title": "Luas Bangun Datar - Materi Matematika Kelas 5 Kurikulum Merdeka"
+  },
+  "videos": [
+    { "youtubeId": "__ghahA6KTo", "title": "Luas Bangun Datar - Materi Matematika Kelas 5 Kurikulum Merdeka", "source": "Guru Belajar86 Media" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Luas daerah bangun datar adalah besar daerah yang ditutupi bangun tersebut. Luas diukur dalam satuan persegi, seperti cm2 dan m2."
+    },
+    {
+      "type": "heading",
+      "text": "Rumus Luas"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Persegi: L = sisi x sisi.",
+        "Persegi panjang: L = panjang x lebar.",
+        "Segitiga: L = 1/2 x alas x tinggi.",
+        "Jajar genjang: L = alas x tinggi.",
+        "Trapesium: L = 1/2 x (jumlah sisi sejajar) x tinggi.",
+        "Belah ketupat: L = 1/2 x diagonal 1 x diagonal 2.",
+        "Layang-layang: L = 1/2 x diagonal 1 x diagonal 2."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh luas segitiga",
+      "text": "Segitiga dengan alas 10 cm dan tinggi 6 cm memiliki luas 1/2 x 10 x 6 = 30 cm2."
+    },
+    {
+      "type": "example",
+      "title": "Contoh luas trapesium",
+      "text": "Trapesium dengan sisi sejajar 6 cm dan 10 cm serta tinggi 4 cm memiliki luas 1/2 x (6 + 10) x 4 = 32 cm2."
+    },
+    {
+      "type": "tip",
+      "text": "Tinggi pada segitiga dan jajar genjang harus tegak lurus terhadap alas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b5-q1",
+      "question": "Luas persegi dengan panjang sisi 8 cm adalah...",
+      "options": ["64 cm2", "32 cm2", "16 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = sisi x sisi = 8 x 8 = 64 cm2."
+    },
+    {
+      "id": "k5b5-q2",
+      "question": "Luas persegi panjang dengan panjang 12 cm dan lebar 7 cm adalah...",
+      "options": ["84 cm2", "38 cm2", "42 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 12 x 7 = 84 cm2."
+    },
+    {
+      "id": "k5b5-q3",
+      "question": "Luas segitiga dengan alas 10 cm dan tinggi 6 cm adalah...",
+      "options": ["30 cm2", "60 cm2", "16 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 1/2 x 10 x 6 = 30 cm2."
+    },
+    {
+      "id": "k5b5-q4",
+      "question": "Luas jajar genjang dengan alas 8 cm dan tinggi 5 cm adalah...",
+      "options": ["40 cm2", "20 cm2", "13 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = alas x tinggi = 8 x 5 = 40 cm2."
+    },
+    {
+      "id": "k5b5-q5",
+      "question": "Luas trapesium dengan sisi sejajar 6 cm dan 10 cm serta tinggi 4 cm adalah...",
+      "options": ["32 cm2", "64 cm2", "24 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 1/2 x (6 + 10) x 4 = 1/2 x 16 x 4 = 32 cm2."
+    },
+    {
+      "id": "k5b5-q6",
+      "question": "Luas belah ketupat dengan diagonal 12 cm dan 8 cm adalah...",
+      "options": ["48 cm2", "96 cm2", "20 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 1/2 x 12 x 8 = 48 cm2."
+    },
+    {
+      "id": "k5b5-q7",
+      "question": "Luas layang-layang dengan diagonal 10 cm dan 6 cm adalah...",
+      "options": ["30 cm2", "60 cm2", "16 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 1/2 x 10 x 6 = 30 cm2."
+    },
+    {
+      "id": "k5b5-q8",
+      "question": "Luas persegi panjang dengan panjang 20 cm dan lebar 15 cm adalah...",
+      "options": ["300 cm2", "70 cm2", "150 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 20 x 15 = 300 cm2."
+    },
+    {
+      "id": "k5b5-q9",
+      "question": "Luas segitiga dengan alas 14 cm dan tinggi 9 cm adalah...",
+      "options": ["63 cm2", "126 cm2", "23 cm2"],
+      "correctIndex": 0,
+      "explanation": "L = 1/2 x 14 x 9 = 63 cm2."
+    },
+    {
+      "id": "k5b5-q10",
+      "question": "Bangun gabungan terdiri dari persegi 4 cm x 4 cm dan persegi panjang 6 cm x 3 cm. Luas seluruhnya adalah...",
+      "options": ["34 cm2", "28 cm2", "40 cm2"],
+      "correctIndex": 0,
+      "explanation": "Luas persegi 4 x 4 = 16 cm2 dan luas persegi panjang 6 x 3 = 18 cm2. Jumlahnya 34 cm2."
+    }
+  ]
+}

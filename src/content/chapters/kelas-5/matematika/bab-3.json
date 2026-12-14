@@ -1,0 +1,139 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-3",
+  "number": 3,
+  "title": "Bilangan Pecahan",
+  "description": "Membandingkan, mengurutkan, menjumlahkan, dan mengurangkan bilangan pecahan berpenyebut sama maupun berbeda.",
+  "video": {
+    "youtubeId": "yXndkj0yL9U",
+    "title": "Bagian 1: Membandingkan dan Mengurutkan Pecahan (Hal. 63-75)"
+  },
+  "videos": [
+    { "youtubeId": "yXndkj0yL9U", "title": "Bagian 1: Membandingkan dan Mengurutkan Pecahan (Hal. 63-75)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "qI9D4V8cMg8", "title": "Bagian 2: Penjumlahan Pecahan (Hal. 76-80)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "rq-dOwnL5tE", "title": "Bagian 3: Penjumlahan Pecahan (Hal. 80-84)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "QwAhHqerJTk", "title": "Bagian 4: Penjumlahan Pecahan (Hal. 85-88)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "4KGDkfHCTYs", "title": "Bagian 5: Pengurangan Pecahan (Hal. 91-98)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "5sAK8lfWbuU", "title": "Bagian 6: Pengurangan Pecahan (Hal. 98-101)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "p9kqfBD8Lzw", "title": "Ayo Berlatih dan Kunci Jawaban (Hal. 101-102)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "wYtkbP62wOc", "title": "Uji Kompetensi dan Kunci Jawaban (Hal. 102-103)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Pecahan menyatakan bagian dari keseluruhan. Untuk membandingkan pecahan, perhatikan pembilang dan penyebutnya."
+    },
+    {
+      "type": "heading",
+      "text": "Membandingkan Pecahan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Jika penyebut sama, pecahan dengan pembilang lebih besar bernilai lebih besar.",
+        "Jika penyebut berbeda, samakan penyebut menggunakan KPK.",
+        "Setelah penyebut sama, bandingkan pembilangnya."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Penjumlahan dan Pengurangan"
+    },
+    {
+      "type": "paragraph",
+      "text": "Untuk pecahan berpenyebut sama, jumlahkan atau kurangkan pembilangnya. Untuk penyebut berbeda, samakan penyebut terlebih dahulu."
+    },
+    {
+      "type": "example",
+      "title": "Contoh penjumlahan",
+      "text": "2/5 + 1/3 = 6/15 + 5/15 = 11/15."
+    },
+    {
+      "type": "example",
+      "title": "Contoh pengurangan",
+      "text": "3/4 - 1/2 = 3/4 - 2/4 = 1/4."
+    },
+    {
+      "type": "tip",
+      "text": "Sederhanakan hasil akhir jika pembilang dan penyebut masih memiliki faktor persekutuan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b3-q1",
+      "question": "Pecahan yang lebih besar antara 3/8 dan 5/8 adalah...",
+      "options": ["5/8", "3/8", "Sama besar"],
+      "correctIndex": 0,
+      "explanation": "Penyebut sama, sehingga pembilang 5 lebih besar daripada 3."
+    },
+    {
+      "id": "k5b3-q2",
+      "question": "Pecahan yang lebih besar antara 1/2 dan 1/3 adalah...",
+      "options": ["1/2", "1/3", "Sama besar"],
+      "correctIndex": 0,
+      "explanation": "1/2 = 3/6 dan 1/3 = 2/6, sehingga 1/2 lebih besar."
+    },
+    {
+      "id": "k5b3-q3",
+      "question": "2/5 + 1/5 = ...",
+      "options": ["3/5", "3/10", "2/10"],
+      "correctIndex": 0,
+      "explanation": "Penyebut sama, jumlahkan pembilangnya: 2 + 1 = 3, sehingga hasilnya 3/5."
+    },
+    {
+      "id": "k5b3-q4",
+      "question": "3/4 - 1/4 = ...",
+      "options": ["1/2", "2/8", "1/4"],
+      "correctIndex": 0,
+      "explanation": "3/4 - 1/4 = 2/4 = 1/2."
+    },
+    {
+      "id": "k5b3-q5",
+      "question": "1/2 + 1/4 = ...",
+      "options": ["3/4", "2/6", "1/6"],
+      "correctIndex": 0,
+      "explanation": "1/2 = 2/4, sehingga 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "k5b3-q6",
+      "question": "2/3 + 1/6 = ...",
+      "options": ["5/6", "3/9", "1/2"],
+      "correctIndex": 0,
+      "explanation": "2/3 = 4/6, sehingga 4/6 + 1/6 = 5/6."
+    },
+    {
+      "id": "k5b3-q7",
+      "question": "5/6 - 1/3 = ...",
+      "options": ["1/2", "4/3", "2/3"],
+      "correctIndex": 0,
+      "explanation": "1/3 = 2/6, sehingga 5/6 - 2/6 = 3/6 = 1/2."
+    },
+    {
+      "id": "k5b3-q8",
+      "question": "Urutan dari yang terkecil: 1/2, 2/5, 3/10 adalah...",
+      "options": ["3/10, 2/5, 1/2", "1/2, 2/5, 3/10", "2/5, 3/10, 1/2"],
+      "correctIndex": 0,
+      "explanation": "3/10 = 0,3; 2/5 = 0,4; 1/2 = 0,5, sehingga urutannya 3/10, 2/5, 1/2."
+    },
+    {
+      "id": "k5b3-q9",
+      "question": "1 1/2 + 1/2 = ...",
+      "options": ["2", "1", "2 1/2"],
+      "correctIndex": 0,
+      "explanation": "1 1/2 + 1/2 = 1 + 1 = 2."
+    },
+    {
+      "id": "k5b3-q10",
+      "question": "1 - 3/8 = ...",
+      "options": ["5/8", "3/8", "4/8"],
+      "correctIndex": 0,
+      "explanation": "1 = 8/8, sehingga 8/8 - 3/8 = 5/8."
+    }
+  ]
+}

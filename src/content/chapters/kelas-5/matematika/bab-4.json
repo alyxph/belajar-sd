@@ -1,0 +1,130 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-4",
+  "number": 4,
+  "title": "Keliling Bangun Datar",
+  "description": "Menentukan keliling segitiga, segi empat, segi banyak, dan bangun gabungan.",
+  "video": {
+    "youtubeId": "eg71Fc7Q43c",
+    "title": "Bagian 1: Keliling Bangun Datar (Hal. 104-114)"
+  },
+  "videos": [
+    { "youtubeId": "eg71Fc7Q43c", "title": "Bagian 1: Keliling Bangun Datar (Hal. 104-114)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "3hz_K-Pw7RY", "title": "Bagian 2: Keliling Segitiga (Hal. 115-117)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "bCyrPCxqiK4", "title": "Bagian 3: Keliling Segi Empat (Hal. 117-121)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "Dm8l7G0BX4w", "title": "Bagian 4: Keliling Segi Banyak (Hal. 122-124)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "yoPIq5b_KAs", "title": "Bagian 5: Keliling Bangun Gabungan (Hal. 125-128)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "XMvyrr6a6D4", "title": "Uji Kompetensi dan Kunci Jawaban (Hal. 130)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Keliling bangun datar adalah jumlah panjang semua sisi yang membatasi bangun tersebut."
+    },
+    {
+      "type": "heading",
+      "text": "Rumus Keliling"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Persegi: K = 4 x sisi.",
+        "Persegi panjang: K = 2 x (panjang + lebar).",
+        "Segitiga: K = sisi + sisi + sisi.",
+        "Segi banyak: jumlahkan semua panjang sisinya."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh keliling persegi panjang",
+      "text": "Persegi panjang dengan panjang 12 cm dan lebar 8 cm memiliki keliling 2 x (12 + 8) = 2 x 20 = 40 cm."
+    },
+    {
+      "type": "example",
+      "title": "Contoh keliling segitiga",
+      "text": "Segitiga dengan panjang sisi 5 cm, 7 cm, dan 9 cm memiliki keliling 5 + 7 + 9 = 21 cm."
+    },
+    {
+      "type": "tip",
+      "text": "Untuk bangun gabungan, jumlahkan hanya sisi-sisi yang menjadi batas luar bangun."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b4-q1",
+      "question": "Keliling persegi dengan panjang sisi 9 cm adalah...",
+      "options": ["36 cm", "18 cm", "81 cm"],
+      "correctIndex": 0,
+      "explanation": "Keliling persegi = 4 x sisi = 4 x 9 = 36 cm."
+    },
+    {
+      "id": "k5b4-q2",
+      "question": "Keliling persegi panjang dengan panjang 12 cm dan lebar 8 cm adalah...",
+      "options": ["40 cm", "20 cm", "96 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 2 x (12 + 8) = 2 x 20 = 40 cm."
+    },
+    {
+      "id": "k5b4-q3",
+      "question": "Keliling segitiga dengan sisi 5 cm, 7 cm, dan 9 cm adalah...",
+      "options": ["21 cm", "20 cm", "23 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 5 + 7 + 9 = 21 cm."
+    },
+    {
+      "id": "k5b4-q4",
+      "question": "Keliling sebuah persegi 64 cm. Panjang sisinya adalah...",
+      "options": ["16 cm", "8 cm", "32 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 4 x sisi, sehingga sisi = 64 : 4 = 16 cm."
+    },
+    {
+      "id": "k5b4-q5",
+      "question": "Persegi panjang memiliki keliling 30 cm dan panjang 10 cm. Lebarnya adalah...",
+      "options": ["5 cm", "10 cm", "15 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 2 x (p + l), sehingga 30 = 2 x (10 + l). 10 + l = 15, maka l = 5 cm."
+    },
+    {
+      "id": "k5b4-q6",
+      "question": "Keliling segitiga sama sisi dengan panjang sisi 11 cm adalah...",
+      "options": ["33 cm", "22 cm", "44 cm"],
+      "correctIndex": 0,
+      "explanation": "Ketiga sisinya sama, sehingga K = 11 + 11 + 11 = 33 cm."
+    },
+    {
+      "id": "k5b4-q7",
+      "question": "Keliling segi banyak dengan panjang sisi 3 cm, 4 cm, 5 cm, dan 6 cm adalah...",
+      "options": ["18 cm", "15 cm", "20 cm"],
+      "correctIndex": 0,
+      "explanation": "Jumlahkan semua sisi: 3 + 4 + 5 + 6 = 18 cm."
+    },
+    {
+      "id": "k5b4-q8",
+      "question": "Keliling persegi panjang dengan panjang 15 cm dan lebar 10 cm adalah...",
+      "options": ["50 cm", "25 cm", "150 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 2 x (15 + 10) = 2 x 25 = 50 cm."
+    },
+    {
+      "id": "k5b4-q9",
+      "question": "Keliling persegi dengan panjang sisi 12 cm adalah...",
+      "options": ["48 cm", "24 cm", "144 cm"],
+      "correctIndex": 0,
+      "explanation": "K = 4 x 12 = 48 cm."
+    },
+    {
+      "id": "k5b4-q10",
+      "question": "Kebun berbentuk persegi panjang berukuran 20 m x 15 m akan dipasang pagar di sekelilingnya. Panjang pagar yang dibutuhkan adalah...",
+      "options": ["70 m", "35 m", "300 m"],
+      "correctIndex": 0,
+      "explanation": "Panjang pagar sama dengan keliling: 2 x (20 + 15) = 2 x 35 = 70 m."
+    }
+  ]
+}

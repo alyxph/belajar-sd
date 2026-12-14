@@ -1,0 +1,133 @@
+{
+  "grade": 6,
+  "subjectId": "matematika",
+  "slug": "bab-4",
+  "number": 4,
+  "title": "Peluang",
+  "description": "Memahami skala peluang dan membandingkan peluang suatu kejadian dalam kehidupan sehari-hari.",
+  "video": {
+    "youtubeId": "n80gmqGbQ3E",
+    "title": "Skala Peluang (Hal. 105-109)"
+  },
+  "videos": [
+    { "youtubeId": "n80gmqGbQ3E", "title": "Skala Peluang (Hal. 105-109)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas VI (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_VI.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Peluang adalah kemungkinan terjadinya suatu kejadian. Nilai peluang berada antara 0 dan 1."
+    },
+    {
+      "type": "heading",
+      "text": "Skala Peluang"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Peluang 0 berarti kejadian mustahil terjadi.",
+        "Peluang 1 berarti kejadian pasti terjadi.",
+        "Semakin besar nilai peluang, semakin besar kemungkinan kejadian itu terjadi.",
+        "Peluang dapat dinyatakan dalam pecahan, desimal, atau persen."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Menghitung Peluang"
+    },
+    {
+      "type": "example",
+      "title": "Contoh peluang",
+      "text": "Peluang muncul gambar pada pelemparan koin adalah 1/2 karena ada 2 kemungkinan hasil, yaitu gambar dan angka."
+    },
+    {
+      "type": "example",
+      "title": "Contoh peluang dadu",
+      "text": "Peluang muncul angka 4 pada pelemparan dadu adalah 1/6 karena dadu memiliki 6 sisi."
+    },
+    {
+      "type": "paragraph",
+      "text": "Peluang suatu kejadian = banyak kejadian yang diinginkan : banyak seluruh kemungkinan."
+    },
+    {
+      "type": "tip",
+      "text": "Periksa apakah jumlah seluruh kemungkinan sudah dihitung dengan benar sebelum menentukan peluang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k6b4-q1",
+      "question": "Peluang suatu kejadian yang pasti terjadi adalah...",
+      "options": ["1", "0", "1/2"],
+      "correctIndex": 0,
+      "explanation": "Kejadian pasti memiliki peluang 1."
+    },
+    {
+      "id": "k6b4-q2",
+      "question": "Peluang suatu kejadian yang mustahil terjadi adalah...",
+      "options": ["0", "1", "1/2"],
+      "correctIndex": 0,
+      "explanation": "Kejadian mustahil memiliki peluang 0."
+    },
+    {
+      "id": "k6b4-q3",
+      "question": "Peluang muncul gambar pada pelemparan sebuah koin adalah...",
+      "options": ["1/2", "1/4", "1"],
+      "correctIndex": 0,
+      "explanation": "Ada 2 kemungkinan, yaitu gambar dan angka, sehingga peluang gambar 1/2."
+    },
+    {
+      "id": "k6b4-q4",
+      "question": "Peluang muncul angka genap pada pelemparan dadu adalah...",
+      "options": ["1/2", "1/3", "1/6"],
+      "correctIndex": 0,
+      "explanation": "Angka genap pada dadu adalah 2, 4, dan 6, sehingga peluangnya 3/6 = 1/2."
+    },
+    {
+      "id": "k6b4-q5",
+      "question": "Peluang muncul angka 4 pada pelemparan dadu adalah...",
+      "options": ["1/6", "1/3", "1/2"],
+      "correctIndex": 0,
+      "explanation": "Dadu memiliki 6 sisi dan hanya satu sisi bernomor 4, sehingga peluangnya 1/6."
+    },
+    {
+      "id": "k6b4-q6",
+      "question": "Dalam sebuah kantong terdapat 3 bola merah dan 2 bola biru. Peluang terambil bola merah adalah...",
+      "options": ["3/5", "2/5", "3/2"],
+      "correctIndex": 0,
+      "explanation": "Jumlah bola 5 dan bola merah 3, sehingga peluangnya 3/5."
+    },
+    {
+      "id": "k6b4-q7",
+      "question": "Dalam sebuah kantong terdapat 5 bola putih dan 5 bola hitam. Peluang terambil bola putih adalah...",
+      "options": ["1/2", "1/5", "5/5"],
+      "correctIndex": 0,
+      "explanation": "Jumlah bola 10 dan bola putih 5, sehingga peluangnya 5/10 = 1/2."
+    },
+    {
+      "id": "k6b4-q8",
+      "question": "Kantong A berisi 4 bola merah dan 1 bola biru. Kejadian yang lebih mungkin terjadi adalah...",
+      "options": ["terambil bola merah", "terambil bola biru", "keduanya sama mungkin"],
+      "correctIndex": 0,
+      "explanation": "Bola merah lebih banyak, sehingga peluang terambil bola merah lebih besar."
+    },
+    {
+      "id": "k6b4-q9",
+      "question": "Peluang 0,75 sama dengan...",
+      "options": ["3/4", "1/4", "7/5"],
+      "correctIndex": 0,
+      "explanation": "0,75 = 75/100 = 3/4."
+    },
+    {
+      "id": "k6b4-q10",
+      "question": "Peluang muncul angka lebih dari 4 pada pelemparan dadu adalah...",
+      "options": ["1/3", "1/2", "1/6"],
+      "correctIndex": 0,
+      "explanation": "Angka lebih dari 4 adalah 5 dan 6, sehingga peluangnya 2/6 = 1/3."
+    }
+  ]
+}

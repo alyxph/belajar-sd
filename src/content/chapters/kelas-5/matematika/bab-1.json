@@ -1,0 +1,137 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-1",
+  "number": 1,
+  "title": "Bilangan Cacah Sampai 100.000",
+  "description": "Membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, dan melakukan operasi hitung bilangan cacah sampai 100.000.",
+  "video": {
+    "youtubeId": "0njciXbFPdo",
+    "title": "Bagian 1: Bilangan Cacah sampai 100.000 (Hal. 1-9)"
+  },
+  "videos": [
+    { "youtubeId": "0njciXbFPdo", "title": "Bagian 1: Bilangan Cacah sampai 100.000 (Hal. 1-9)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "nvT0QdowdN4", "title": "Bagian 2: Membandingkan dan Mengurutkan (Hal. 10-15)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "cV-C88io1gM", "title": "Bagian 3: Komposisi dan Dekomposisi (Hal. 15-17)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "W7FvfJrHpUI", "title": "Bagian 4: Operasi Hitung (Hal. 17-21)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "pxUPxCsfkvo", "title": "Bagian 5: Operasi Hitung (Hal. 21-25)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "pLjMdCy58lE", "title": "Uji Kompetensi dan Kunci Jawaban (Hal. 27-28)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bilangan cacah sampai 100.000 tersusun dari nilai tempat puluh ribuan, ribuan, ratusan, puluhan, dan satuan."
+    },
+    {
+      "type": "example",
+      "title": "Contoh nilai tempat",
+      "text": "Pada bilangan 45.372: angka 4 menempati puluh ribuan (40.000), angka 5 menempati ribuan (5.000), angka 3 menempati ratusan (300), angka 7 menempati puluhan (70), dan angka 2 menempati satuan (2)."
+    },
+    {
+      "type": "heading",
+      "text": "Membandingkan dan Mengurutkan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bandingkan angka pada nilai tempat paling besar terlebih dahulu.",
+        "Jika sama, lanjutkan ke nilai tempat berikutnya.",
+        "Gunakan tanda >, <, atau = sesuai hasil perbandingan."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Operasi Hitung"
+    },
+    {
+      "type": "paragraph",
+      "text": "Penjumlahan dan pengurangan dilakukan dengan menyusun angka sesuai nilai tempat. Perkalian dan pembagian dapat diselesaikan dengan cara bersusun atau pembagian panjang."
+    },
+    {
+      "type": "example",
+      "title": "Contoh operasi hitung",
+      "text": "24.500 + 18.750 = 43.250; 60.000 - 27.350 = 32.650; 125 x 24 = 3.000; dan 1.440 : 12 = 120."
+    },
+    {
+      "type": "tip",
+      "text": "Gunakan hasil perkalian untuk memeriksa pembagian, dan penjumlahan untuk memeriksa pengurangan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b1-q1",
+      "question": "Bilangan 47.325 dibaca...",
+      "options": ["empat puluh tujuh ribu tiga ratus dua puluh lima", "empat tujuh ribu tiga ratus dua lima", "empat puluh tujuh tiga ratus dua puluh lima"],
+      "correctIndex": 0,
+      "explanation": "47.325 terdiri dari 47 ribuan, 3 ratusan, 2 puluhan, dan 5 satuan."
+    },
+    {
+      "id": "k5b1-q2",
+      "question": "Pada bilangan 68.412, angka 8 menempati nilai tempat...",
+      "options": ["ribuan", "puluh ribuan", "ratusan"],
+      "correctIndex": 0,
+      "explanation": "68.412: 6 puluh ribuan, 8 ribuan, 4 ratusan, 1 puluhan, dan 2 satuan."
+    },
+    {
+      "id": "k5b1-q3",
+      "question": "Nilai angka 5 pada bilangan 52.709 adalah...",
+      "options": ["50.000", "5.000", "500"],
+      "correctIndex": 0,
+      "explanation": "Angka 5 menempati puluh ribuan, sehingga nilainya 50.000."
+    },
+    {
+      "id": "k5b1-q4",
+      "question": "30.000 + 4.000 + 500 + 20 + 7 = ...",
+      "options": ["34.527", "34.257", "30.427"],
+      "correctIndex": 0,
+      "explanation": "30.000 + 4.000 = 34.000; ditambah 500 menjadi 34.500; ditambah 20 menjadi 34.520; ditambah 7 menjadi 34.527."
+    },
+    {
+      "id": "k5b1-q5",
+      "question": "Bilangan terbesar di antara 56.789, 56.879, dan 56.978 adalah...",
+      "options": ["56.978", "56.879", "56.789"],
+      "correctIndex": 0,
+      "explanation": "Puluh ribuan dan ribuan sama. Ratusan 9 paling besar pada 56.978."
+    },
+    {
+      "id": "k5b1-q6",
+      "question": "Urutan dari yang terkecil: 43.210, 43.120, 43.012 adalah...",
+      "options": ["43.012, 43.120, 43.210", "43.120, 43.012, 43.210", "43.210, 43.120, 43.012"],
+      "correctIndex": 0,
+      "explanation": "43.012 paling kecil, lalu 43.120, lalu 43.210."
+    },
+    {
+      "id": "k5b1-q7",
+      "question": "24.500 + 18.750 = ...",
+      "options": ["43.250", "42.250", "43.150"],
+      "correctIndex": 0,
+      "explanation": "24.500 + 18.750 = 43.250."
+    },
+    {
+      "id": "k5b1-q8",
+      "question": "60.000 - 27.350 = ...",
+      "options": ["32.650", "33.650", "32.750"],
+      "correctIndex": 0,
+      "explanation": "60.000 - 27.350 = 32.650."
+    },
+    {
+      "id": "k5b1-q9",
+      "question": "125 x 24 = ...",
+      "options": ["3.000", "2.500", "3.500"],
+      "correctIndex": 0,
+      "explanation": "125 x 24 = 125 x 20 + 125 x 4 = 2.500 + 500 = 3.000."
+    },
+    {
+      "id": "k5b1-q10",
+      "question": "1.440 : 12 = ...",
+      "options": ["120", "110", "140"],
+      "correctIndex": 0,
+      "explanation": "12 x 120 = 1.440, sehingga 1.440 : 12 = 120."
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-9",
+  "number": 9,
+  "title": "Bilangan Cacah Sampai 1.000.000",
+  "description": "Membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, dan menguraikan bilangan cacah sampai 1.000.000.",
+  "video": {
+    "youtubeId": "nZR9v-BUU6U",
+    "title": "Bagian 1: Bilangan Cacah sampai 1.000.000 (Hal. 273-282)"
+  },
+  "videos": [
+    { "youtubeId": "nZR9v-BUU6U", "title": "Bagian 1: Bilangan Cacah sampai 1.000.000 (Hal. 273-282)", "source": "Rajin Belajar" },
+    { "youtubeId": "rL-IeNVu_7U", "title": "Bagian 2: Bilangan Cacah sampai 1.000.000 (Hal. 283-286)", "source": "Rajin Belajar" },
+    { "youtubeId": "rT0sK6H65QE", "title": "Bagian 3: Bilangan Cacah sampai 1.000.000 (Hal. 284-288)", "source": "Rajin Belajar" },
+    { "youtubeId": "HhPxVAboTiI", "title": "Bagian 4: Bilangan Cacah sampai 1.000.000 (Hal. 288-290)", "source": "Rajin Belajar" },
+    { "youtubeId": "vY75siggDJA", "title": "Bagian 5: Bilangan Cacah sampai 1.000.000 (Hal. 291-292)", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bilangan cacah sampai 1.000.000 memiliki nilai tempat ratus ribuan, puluh ribuan, ribuan, ratusan, puluhan, dan satuan."
+    },
+    {
+      "type": "example",
+      "title": "Contoh nilai tempat",
+      "text": "Pada bilangan 324.569: angka 3 menempati ratus ribuan (300.000), angka 2 menempati puluh ribuan (20.000), angka 4 menempati ribuan (4.000), angka 5 menempati ratusan (500), angka 6 menempati puluhan (60), dan angka 9 menempati satuan (9)."
+    },
+    {
+      "type": "heading",
+      "text": "Membaca dan Menulis"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bacalah bilangan dari nilai tempat paling besar. Tuliskan titik sebagai pemisah ribuan setiap tiga angka dari kanan, misalnya 324.569."
+    },
+    {
+      "type": "heading",
+      "text": "Membandingkan dan Mengurutkan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Bandingkan angka ratus ribuan terlebih dahulu.",
+        "Jika sama, bandingkan puluh ribuan, lalu ribuan, dan seterusnya.",
+        "Urutkan dari nilai terkecil atau terbesar sesuai perintah."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh dekomposisi",
+      "text": "543.215 = 500.000 + 40.000 + 3.000 + 200 + 10 + 5."
+    },
+    {
+      "type": "tip",
+      "text": "Hati-hati menuliskan angka 0 pada nilai tempat yang kosong, misalnya 604.020."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b9-q1",
+      "question": "Bilangan 324.569 dibaca...",
+      "options": ["tiga ratus dua puluh empat ribu lima ratus enam puluh sembilan", "tiga dua empat ribu lima ratus enam puluh sembilan", "tiga ratus dua puluh empat lima ratus enam puluh sembilan"],
+      "correctIndex": 0,
+      "explanation": "324.569 dibaca tiga ratus dua puluh empat ribu lima ratus enam puluh sembilan."
+    },
+    {
+      "id": "k5b9-q2",
+      "question": "Pada bilangan 623.450, angka 6 menempati nilai tempat...",
+      "options": ["ratus ribuan", "puluh ribuan", "ribuan"],
+      "correctIndex": 0,
+      "explanation": "623.450 memiliki 6 ratus ribuan, 2 puluh ribuan, 3 ribuan, 4 ratusan, 5 puluhan, dan 0 satuan."
+    },
+    {
+      "id": "k5b9-q3",
+      "question": "Nilai angka 5 pada bilangan 508.200 adalah...",
+      "options": ["500.000", "50.000", "5.000"],
+      "correctIndex": 0,
+      "explanation": "Angka 5 menempati ratus ribuan, sehingga nilainya 500.000."
+    },
+    {
+      "id": "k5b9-q4",
+      "question": "500.000 + 40.000 + 3.000 + 200 + 10 + 5 = ...",
+      "options": ["543.215", "543.125", "540.325"],
+      "correctIndex": 0,
+      "explanation": "Jumlahnya 543.215."
+    },
+    {
+      "id": "k5b9-q5",
+      "question": "Bilangan terbesar di antara 278.900, 287.900, dan 279.800 adalah...",
+      "options": ["287.900", "279.800", "278.900"],
+      "correctIndex": 0,
+      "explanation": "Ratus ribuan sama-sama 2, tetapi puluh ribuan 8 paling besar pada 287.900."
+    },
+    {
+      "id": "k5b9-q6",
+      "question": "Urutan dari yang terkecil: 312.450, 312.045, 312.405 adalah...",
+      "options": ["312.045, 312.405, 312.450", "312.405, 312.045, 312.450", "312.450, 312.405, 312.045"],
+      "correctIndex": 0,
+      "explanation": "312.045 paling kecil, lalu 312.405, lalu 312.450."
+    },
+    {
+      "id": "k5b9-q7",
+      "question": "725.000 - 148.500 = ...",
+      "options": ["576.500", "586.500", "576.000"],
+      "correctIndex": 0,
+      "explanation": "725.000 - 148.500 = 576.500."
+    },
+    {
+      "id": "k5b9-q8",
+      "question": "245.000 + 378.000 = ...",
+      "options": ["623.000", "523.000", "613.000"],
+      "correctIndex": 0,
+      "explanation": "245.000 + 378.000 = 623.000."
+    },
+    {
+      "id": "k5b9-q9",
+      "question": "1.000.000 - 250.000 = ...",
+      "options": ["750.000", "850.000", "650.000"],
+      "correctIndex": 0,
+      "explanation": "1.000.000 - 250.000 = 750.000."
+    },
+    {
+      "id": "k5b9-q10",
+      "question": "6 ratus ribuan + 4 ribuan + 2 puluhan = ...",
+      "options": ["604.020", "640.020", "604.200"],
+      "correctIndex": 0,
+      "explanation": "6 ratus ribuan = 600.000; 4 ribuan = 4.000; 2 puluhan = 20. Jumlahnya 604.020."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "grade": 6,
+  "subjectId": "matematika",
+  "slug": "bab-1",
+  "number": 1,
+  "title": "Pecahan dan Desimal",
+  "description": "Melakukan perkalian dan pembagian pecahan, mengubah pecahan menjadi desimal, serta membandingkan dan mengurutkan desimal.",
+  "video": {
+    "youtubeId": "chQCR4wMhVM",
+    "title": "Perkalian Bilangan Asli dengan Pecahan (Hal. 1-12)"
+  },
+  "videos": [
+    { "youtubeId": "chQCR4wMhVM", "title": "Perkalian Bilangan Asli dengan Pecahan (Hal. 1-12)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "EkhTJbH_jek", "title": "Perkalian Pecahan dengan Bilangan Asli (Hal. 13-15)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "-NzR7t0ZtgY", "title": "Latihan Soal dan Pembahasan (Hal. 15-16)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "ys3H_DW91-o", "title": "Pembagian Pecahan dengan Bilangan Asli (Hal. 16-21)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "rt8O5x1Iuz4", "title": "Pembagian Bilangan Asli dengan Pecahan (Hal. 21-27)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "3pbwLxrADaU", "title": "Latihan Soal dan Pembahasan (Hal. 28-29)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "YzJv2BqjnkY", "title": "Mengubah Pecahan menjadi Desimal (Hal. 29-35)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "fr-tgaGbIRI", "title": "Membandingkan dan Mengurutkan Desimal (Hal. 35-40)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "JFTdYZuz4DI", "title": "Latihan Soal dan Pembahasan (Hal. 40-42)", "source": "BIMBEL ONLINE" },
+    { "youtubeId": "h5c3wS41KcI", "title": "Uji Kompetensi dan Pembahasan (Hal. 42-43)", "source": "BIMBEL ONLINE" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas VI (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika_BS_KLS_VI.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Pecahan dapat dikalikan dan dibagi dengan bilangan asli maupun pecahan lain. Hasilnya dapat disederhanakan atau diubah menjadi bilangan desimal."
+    },
+    {
+      "type": "heading",
+      "text": "Perkalian Pecahan"
+    },
+    {
+      "type": "example",
+      "title": "Contoh perkalian",
+      "text": "2/3 x 4 = (2 x 4)/3 = 8/3 = 2 2/3. Pecahan juga dapat dikalikan dengan pecahan lain dengan mengalikan pembilang dan penyebutnya."
+    },
+    {
+      "type": "heading",
+      "text": "Pembagian Pecahan"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Pecahan dibagi bilangan asli: a/b : n = a/(b x n).",
+        "Bilangan asli dibagi pecahan: n : a/b = n x b/a.",
+        "Membagi dengan pecahan sama dengan mengalikan dengan kebalikannya."
+      ]
+    },
+    {
+      "type": "example",
+      "title": "Contoh pembagian",
+      "text": "3/4 : 2 = 3/8. Sedangkan 6 : 2/3 = 6 x 3/2 = 18/2 = 9."
+    },
+    {
+      "type": "heading",
+      "text": "Pecahan dan Desimal"
+    },
+    {
+      "type": "paragraph",
+      "text": "Pecahan dapat diubah menjadi desimal dengan membagi pembilang oleh penyebut. Untuk membandingkan desimal, bandingkan angka pada nilai tempat yang sama dari kiri."
+    },
+    {
+      "type": "example",
+      "title": "Contoh desimal",
+      "text": "3/4 = 0,75; 1/5 = 0,2; dan 0,6 = 0,60."
+    },
+    {
+      "type": "tip",
+      "text": "Sederhanakan pecahan sebelum menghitung agar perkalian dan pembagian lebih mudah."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k6b1-q1",
+      "question": "2/3 x 4 = ...",
+      "options": ["8/3", "6/3", "2/12"],
+      "correctIndex": 0,
+      "explanation": "2/3 x 4 = (2 x 4)/3 = 8/3 = 2 2/3."
+    },
+    {
+      "id": "k6b1-q2",
+      "question": "3/4 x 8 = ...",
+      "options": ["6", "3", "8"],
+      "correctIndex": 0,
+      "explanation": "3/4 x 8 = (3 x 8)/4 = 24/4 = 6."
+    },
+    {
+      "id": "k6b1-q3",
+      "question": "1/2 : 3 = ...",
+      "options": ["1/6", "3/2", "1/5"],
+      "correctIndex": 0,
+      "explanation": "1/2 : 3 = 1/(2 x 3) = 1/6."
+    },
+    {
+      "id": "k6b1-q4",
+      "question": "3/5 : 2 = ...",
+      "options": ["3/10", "6/5", "3/7"],
+      "correctIndex": 0,
+      "explanation": "3/5 : 2 = 3/(5 x 2) = 3/10."
+    },
+    {
+      "id": "k6b1-q5",
+      "question": "4 : 1/2 = ...",
+      "options": ["8", "2", "4"],
+      "correctIndex": 0,
+      "explanation": "4 : 1/2 = 4 x 2/1 = 8."
+    },
+    {
+      "id": "k6b1-q6",
+      "question": "6 : 2/3 = ...",
+      "options": ["9", "4", "12"],
+      "correctIndex": 0,
+      "explanation": "6 : 2/3 = 6 x 3/2 = 18/2 = 9."
+    },
+    {
+      "id": "k6b1-q7",
+      "question": "Pecahan 3/4 jika diubah menjadi desimal adalah...",
+      "options": ["0,75", "0,34", "0,43"],
+      "correctIndex": 0,
+      "explanation": "3 : 4 = 0,75."
+    },
+    {
+      "id": "k6b1-q8",
+      "question": "Pecahan 1/5 jika diubah menjadi desimal adalah...",
+      "options": ["0,2", "0,5", "0,15"],
+      "correctIndex": 0,
+      "explanation": "1 : 5 = 0,2."
+    },
+    {
+      "id": "k6b1-q9",
+      "question": "Bilangan 0,6 dan 0,60 memiliki nilai...",
+      "options": ["sama", "0,6 lebih besar", "0,60 lebih besar"],
+      "correctIndex": 0,
+      "explanation": "Angka 0 pada tempat perseratusan tidak mengubah nilai, sehingga 0,6 = 0,60."
+    },
+    {
+      "id": "k6b1-q10",
+      "question": "Urutan dari yang terkecil: 0,5; 0,45; 0,405 adalah...",
+      "options": ["0,405; 0,45; 0,5", "0,45; 0,405; 0,5", "0,5; 0,45; 0,405"],
+      "correctIndex": 0,
+      "explanation": "Bandingkan persepuluhan, lalu perseratusan: 0,405 paling kecil, lalu 0,45, lalu 0,5."
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "grade": 5,
+  "subjectId": "matematika",
+  "slug": "bab-7",
+  "number": 7,
+  "title": "Membandingkan Ciri-Ciri Bangun Datar",
+  "description": "Membandingkan ciri-ciri segitiga dan segi empat berdasarkan sisi, sudut, dan sifat-sifatnya.",
+  "video": {
+    "youtubeId": "4v3uFfToaDE",
+    "title": "Bagian 1: Ciri-Ciri Segitiga"
+  },
+  "videos": [
+    { "youtubeId": "4v3uFfToaDE", "title": "Bagian 1: Ciri-Ciri Segitiga", "source": "Rajin Belajar" },
+    { "youtubeId": "urvE4m-J2pw", "title": "Bagian 2: Ciri-Ciri Segitiga", "source": "Rajin Belajar" },
+    { "youtubeId": "OCq2OuF2Ccs", "title": "Bagian 3: Ciri-Ciri Segitiga", "source": "Rajin Belajar" },
+    { "youtubeId": "fvgJfKt4boc", "title": "Bagian 4: Ciri-Ciri Segitiga", "source": "Rajin Belajar" },
+    { "youtubeId": "8UvJXqxJH-g", "title": "Bagian 5: Ciri-Ciri Segi Empat", "source": "Rajin Belajar" },
+    { "youtubeId": "boul-dqk4BE", "title": "Bagian 6: Ciri-Ciri Segi Empat", "source": "Rajin Belajar" },
+    { "youtubeId": "x20Zbctj-do", "title": "Bagian 7: Ciri-Ciri Segi Empat", "source": "Rajin Belajar" },
+    { "youtubeId": "hKlDMFgGA5k", "title": "Latihan Soal Membandingkan Ciri Bangun Datar", "source": "Rajin Belajar" }
+  ],
+  "book": {
+    "title": "Buku Siswa Matematika Kelas V (Kurikulum Merdeka)",
+    "pdfPath": "https://static-sc.cloudapp.web.id/content/pdf/bukuteks/kurikulum21/Matematika-BS-KLS-V.pdf",
+    "source": "SIBI Kemendikdasmen"
+  },
+  "summary": [
+    {
+      "type": "paragraph",
+      "text": "Bangun datar dapat dibandingkan berdasarkan banyak sisi, panjang sisi, besar sudut, dan sifat simetrinya."
+    },
+    {
+      "type": "heading",
+      "text": "Segitiga"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Segitiga sama sisi: ketiga sisi sama panjang dan ketiga sudutnya 60o.",
+        "Segitiga sama kaki: dua sisi sama panjang dan dua sudut sama besar.",
+        "Segitiga sembarang: ketiga sisinya berbeda panjang.",
+        "Segitiga siku-siku: memiliki satu sudut 90o."
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Segi Empat"
+    },
+    {
+      "type": "list",
+      "items": [
+        "Persegi: 4 sisi sama panjang, 4 sudut siku-siku, dan 4 sumbu simetri.",
+        "Persegi panjang: sisi berhadapan sama panjang, 4 sudut siku-siku, dan 2 sumbu simetri.",
+        "Jajar genjang: sisi berhadapan sejajar dan sama panjang, sudut berhadapan sama besar.",
+        "Trapesium: memiliki sepasang sisi sejajar.",
+        "Belah ketupat: 4 sisi sama panjang, diagonal berpotongan tegak lurus.",
+        "Layang-layang: 2 pasang sisi berdekatan sama panjang."
+      ]
+    },
+    {
+      "type": "tip",
+      "text": "Bandingkan bangun berdasarkan sifat yang pasti, bukan hanya dari posisi gambarnya."
+    }
+  ],
+  "questions": [
+    {
+      "id": "k5b7-q1",
+      "question": "Segitiga sama sisi memiliki...",
+      "options": ["3 sisi sama panjang dan 3 sudut 60o", "2 sisi sama panjang", "3 sisi berbeda panjang"],
+      "correctIndex": 0,
+      "explanation": "Segitiga sama sisi memiliki tiga sisi sama panjang dan tiga sudut yang sama besar, yaitu 60o."
+    },
+    {
+      "id": "k5b7-q2",
+      "question": "Segitiga sama kaki memiliki... sisi sama panjang.",
+      "options": ["2", "3", "1"],
+      "correctIndex": 0,
+      "explanation": "Pada segitiga sama kaki, dua sisinya sama panjang."
+    },
+    {
+      "id": "k5b7-q3",
+      "question": "Perbedaan utama persegi dan persegi panjang adalah...",
+      "options": ["persegi memiliki 4 sisi sama panjang, persegi panjang hanya sisi berhadapan yang sama", "persegi memiliki 3 sisi", "persegi panjang tidak memiliki sudut siku-siku"],
+      "correctIndex": 0,
+      "explanation": "Persegi memiliki empat sisi sama panjang, sedangkan persegi panjang hanya sisi berhadapan yang sama panjang."
+    },
+    {
+      "id": "k5b7-q4",
+      "question": "Bangun yang memiliki sisi berhadapan sejajar dan sama panjang serta sudut berhadapan sama besar adalah...",
+      "options": ["jajar genjang", "trapesium", "layang-layang"],
+      "correctIndex": 0,
+      "explanation": "Jajar genjang memiliki sisi berhadapan sejajar dan sama panjang serta sudut berhadapan sama besar."
+    },
+    {
+      "id": "k5b7-q5",
+      "question": "Bangun yang memiliki sepasang sisi sejajar adalah...",
+      "options": ["trapesium", "persegi", "belah ketupat"],
+      "correctIndex": 0,
+      "explanation": "Ciri khas trapesium adalah memiliki sepasang sisi sejajar."
+    },
+    {
+      "id": "k5b7-q6",
+      "question": "Belah ketupat memiliki...",
+      "options": ["4 sisi sama panjang dan diagonal tegak lurus", "2 pasang sisi berdekatan sama panjang", "sepasang sisi sejajar"],
+      "correctIndex": 0,
+      "explanation": "Belah ketupat memiliki empat sisi sama panjang dan diagonal yang berpotongan tegak lurus."
+    },
+    {
+      "id": "k5b7-q7",
+      "question": "Layang-layang memiliki...",
+      "options": ["2 pasang sisi berdekatan sama panjang", "4 sisi sama panjang", "3 sisi sama panjang"],
+      "correctIndex": 0,
+      "explanation": "Layang-layang memiliki dua pasang sisi berdekatan yang sama panjang."
+    },
+    {
+      "id": "k5b7-q8",
+      "question": "Segitiga yang memiliki satu sudut 90o disebut segitiga...",
+      "options": ["siku-siku", "sama sisi", "sama kaki"],
+      "correctIndex": 0,
+      "explanation": "Segitiga siku-siku memiliki satu sudut yang besarnya 90o."
+    },
+    {
+      "id": "k5b7-q9",
+      "question": "Bangun datar yang memiliki 4 sumbu simetri adalah...",
+      "options": ["persegi", "persegi panjang", "jajar genjang"],
+      "correctIndex": 0,
+      "explanation": "Persegi memiliki 4 sumbu simetri, sedangkan persegi panjang memiliki 2."
+    },
+    {
+      "id": "k5b7-q10",
+      "question": "Bangun yang memiliki 4 sisi sama panjang tetapi sudutnya tidak harus siku-siku adalah...",
+      "options": ["belah ketupat", "persegi panjang", "trapesium"],
+      "correctIndex": 0,
+      "explanation": "Belah ketupat memiliki 4 sisi sama panjang, tetapi sudutnya tidak harus 90o."
+    }
+  ]
+}
